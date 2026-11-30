@@ -1,0 +1,82 @@
+{
+  "release": "https://github.com/DenisUkranian/erdos-506-circles/releases/tag/v1.0.3",
+  "tag_commit": "dbb0aa5f8b96d43a0b21df913f0b77a68708e058",
+  "utc": "2026-11-30T19:17:41.993301+00:00",
+  "status": "FAILED",
+  "method": "Unauthenticated direct HTTP GET of each public browser_download_url, followed by local byte count and SHA256 comparison with both frozen manifest and GitHub API digest",
+  "elapsed_seconds": 8.933,
+  "assets": [
+    {
+      "name": "ASSET_SHA256SUMS.txt",
+      "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/ASSET_SHA256SUMS.txt",
+      "status": "FAILED",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "authenticated": false,
+      "seconds": 8.926
+    },
+    {
+      "name": "Erdos506.zip",
+      "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/Erdos506.zip",
+      "status": "FAILED",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "authenticated": false,
+      "seconds": 8.927
+    },
+    {
+      "name": "Erdos506.zip.sha256",
+      "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/Erdos506.zip.sha256",
+      "status": "FAILED",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "authenticated": false,
+      "seconds": 0.003
+    },
+    {
+      "name": "Erdos506_AUDIT_v1.0.3.zip",
+      "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/Erdos506_AUDIT_v1.0.3.zip",
+      "status": "FAILED",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "authenticated": false,
+      "seconds": 0.002
+    },
+    {
+      "name": "Erdos506_AUDIT_v1.0.3.zip.sha256",
+      "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/Erdos506_AUDIT_v1.0.3.zip.sha256",
+      "status": "FAILED",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "authenticated": false,
+      "seconds": 0.003
+    },
+    {
+      "name": "arxiv-source.zip",
+      "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/arxiv-source.zip",
+      "status": "FAILED",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "authenticated": false,
+      "seconds": 8.927
+    },
+    {
+      "name": "erdos506_computational_supplement.pdf",
+      "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/erdos506_computational_supplement.pdf",
+      "status": "FAILED",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "authenticated": false,
+      "seconds": 0.002
+    },
+    {
+      "name": "erdos506_preprint.pdf",
+      "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/erdos506_preprint.pdf",
+      "status": "FAILED",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "authenticated": false,
+      "seconds": 0.001
+    },
+    {
+      "name": "supplement-source.zip",
+      "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/supplement-source.zip",
+      "status": "FAILED",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "authenticated": false,
+      "seconds": 0.001
+    }
+  ]
+}

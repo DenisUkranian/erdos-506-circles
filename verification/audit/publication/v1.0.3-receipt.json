@@ -1,0 +1,110 @@
+{
+  "version": "v1.0.3",
+  "release": {
+    "id": 463827634,
+    "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/tag/v1.0.3",
+    "published_at": "2026-11-30T19:15:56Z",
+    "draft": false,
+    "prerelease": false,
+    "latest": true,
+    "tag_commit": "dbb0aa5f8b96d43a0b21df913f0b77a68708e058"
+  },
+  "workflow": {
+    "id": 46492788183,
+    "url": "https://github.com/DenisUkranian/erdos-506-circles/actions/runs/46492788183",
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "dbb0aa5f8b96d43a0b21df913f0b77a68708e058",
+    "scope": "Deterministic rebuild, frozen asset manifest, repository quick/structural audit, fresh complete n12 proof, positive n14 trace, release creation, release download and byte checks, historical correction notices"
+  },
+  "public_api_asset_digests": {
+    "status": "PASSED",
+    "count": 9,
+    "assets": [
+      {
+        "name": "arxiv-source.zip",
+        "size": 22737,
+        "digest": "sha256:88b6d4310be91d91802e01df674a1d3055883c858da7391e3e190a28cc004b3b",
+        "expected_sha256": "88b6d4310be91d91802e01df674a1d3055883c858da7391e3e190a28cc004b3b",
+        "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/arxiv-source.zip"
+      },
+      {
+        "name": "ASSET_SHA256SUMS.txt",
+        "size": 719,
+        "digest": "sha256:5b5b4188751969a43c8c13a40526ad6bea0591df2f446d145acf0c56725e9f6c",
+        "expected_sha256": "5b5b4188751969a43c8c13a40526ad6bea0591df2f446d145acf0c56725e9f6c",
+        "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/ASSET_SHA256SUMS.txt"
+      },
+      {
+        "name": "Erdos506.zip",
+        "size": 14134351,
+        "digest": "sha256:851dbe38d070b2df1f877a4409eefb5a2933d586a7fa8511f58083c9851536fd",
+        "expected_sha256": "851dbe38d070b2df1f877a4409eefb5a2933d586a7fa8511f58083c9851536fd",
+        "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/Erdos506.zip"
+      },
+      {
+        "name": "Erdos506.zip.sha256",
+        "size": 79,
+        "digest": "sha256:72ffdf430d4d1b900f83c9e99cfd7b0574f0128f836dc17a2debfd60177a508b",
+        "expected_sha256": "72ffdf430d4d1b900f83c9e99cfd7b0574f0128f836dc17a2debfd60177a508b",
+        "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/Erdos506.zip.sha256"
+      },
+      {
+        "name": "Erdos506_AUDIT_v1.0.3.zip",
+        "size": 249233,
+        "digest": "sha256:0a6e410bb68fd5e07725bc4e13585de1956223449d31ecaeb64d428648b26833",
+        "expected_sha256": "0a6e410bb68fd5e07725bc4e13585de1956223449d31ecaeb64d428648b26833",
+        "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/Erdos506_AUDIT_v1.0.3.zip"
+      },
+      {
+        "name": "Erdos506_AUDIT_v1.0.3.zip.sha256",
+        "size": 92,
+        "digest": "sha256:e23b13862eb362cc7891b401e44024a3738327bbc412201954a0a2b954604a66",
+        "expected_sha256": "e23b13862eb362cc7891b401e44024a3738327bbc412201954a0a2b954604a66",
+        "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/Erdos506_AUDIT_v1.0.3.zip.sha256"
+      },
+      {
+        "name": "erdos506_computational_supplement.pdf",
+        "size": 285004,
+        "digest": "sha256:9513408a5004b9e089a6932b8472f3208962853c6c85ea63ddea4564378c8738",
+        "expected_sha256": "9513408a5004b9e089a6932b8472f3208962853c6c85ea63ddea4564378c8738",
+        "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/erdos506_computational_supplement.pdf"
+      },
+      {
+        "name": "erdos506_preprint.pdf",
+        "size": 386052,
+        "digest": "sha256:0f9cdcccb58c6e74e78b4a53baa172d02f93f1ab95b9b4d8586988fda194303e",
+        "expected_sha256": "0f9cdcccb58c6e74e78b4a53baa172d02f93f1ab95b9b4d8586988fda194303e",
+        "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/erdos506_preprint.pdf"
+      },
+      {
+        "name": "supplement-source.zip",
+        "size": 11015,
+        "digest": "sha256:c4042550326c12554657943cdb0999f3703266f29a72b5a8c76fcfa2ab57da22",
+        "expected_sha256": "c4042550326c12554657943cdb0999f3703266f29a72b5a8c76fcfa2ab57da22",
+        "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/supplement-source.zip"
+      }
+    ]
+  },
+  "historical_preservation": {
+    "status": "PASSED",
+    "tags": {
+      "v1.0.0": "2c0ac1483d63747884b0735998e5c4d736f1f153",
+      "v1.0.2": "0fecffaecd3a53999aaef1b8a23a4665088af938"
+    },
+    "release_names_unchanged": true,
+    "asset_ids_names_sizes_and_digests_unchanged": true,
+    "correction_notices_present": true,
+    "old_assets_replaced": false
+  },
+  "downloaded_byte_verification_in_github_actions": {
+    "status": "PASSED",
+    "step": "Download and compare public release bytes"
+  },
+  "direct_unauthenticated_download_into_workspace": {
+    "status": "BLOCKED_BY_ENVIRONMENT",
+    "reason": "All attempted requests failed at the network proxy with Tunnel connection failed: 403 Forbidden; the execution tool also reported network approval cancelled. No local consumer download success is claimed.",
+    "evidence": "workspace-download-attempt.json"
+  },
+  "canonical_archive_sha256": "851dbe38d070b2df1f877a4409eefb5a2933d586a7fa8511f58083c9851536fd"
+}

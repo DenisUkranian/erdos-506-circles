@@ -1,11 +1,31 @@
 # Publication status
 
-The correction dated 30 November 2026 is version `v1.0.3`. It preserves the repository name, manuscript titles, existing source paths, and standard release asset names. The canonical archive SHA-256 is `851dbe38d070b2df1f877a4409eefb5a2933d586a7fa8511f58083c9851536fd`.
+**Release [v1.0.3](https://github.com/DenisUkranian/erdos-506-circles/releases/tag/v1.0.3) was published successfully on 30 November 2026.** It is public, not a draft or prerelease, and is the Latest release.
 
-Publication is performed by `.github/workflows/publish-v1.0.3.yml` from the frozen reviewed source and asset set. The workflow authenticates its immutable predecessor, rebuilds the archive, checks the asset manifest, runs integrity/structural checks, publishes the new version, and compares newly downloaded public bytes. Its successful completion is the publication receipt; a failure must not be described as a completed upload.
+- Release ID: `463827634`.
+- Immutable tag target: `dbb0aa5f8b96d43a0b21df913f0b77a68708e058`.
+- Reviewed source tree: `3075d2d042ce54ab020ad7fb298d67a4c9360b5d`.
+- Published assets: nine, with the existing standard filenames retained.
+- Canonical `Erdos506.zip`: 14,134,351 bytes; SHA-256 `851dbe38d070b2df1f877a4409eefb5a2933d586a7fa8511f58083c9851536fd`.
+- `ASSET_SHA256SUMS.txt` SHA-256: `5b5b4188751969a43c8c13a40526ad6bea0591df2f446d145acf0c56725e9f6c`.
 
-The mathematical and computational checks completed before publication are in [FINAL_RELEASE_AUDIT.md](FINAL_RELEASE_AUDIT.md). They are distinct from the publication workflow’s packaging checks. The formal proof is independently attributed to Rafał Wrona and is replayed through the pinned sources in `verification/lean/`.
+## Successful publication checks
 
-Historical `v1.0.0` and `v1.0.2` tags and assets remain unchanged. Those old URLs preserve access to the original versions and their checksums; they do not identify the corrected proof. The correction notice and current README direct readers to the new release.
+[GitHub Actions run 46492788183](https://github.com/DenisUkranian/erdos-506-circles/actions/runs/46492788183) completed successfully. It rebuilt the archive and source ZIPs from the committed inputs, matched the frozen asset manifest, ran the quick and structural checks, reran the complete corrected n12 proof, verified the positive n14 pseudoline trace, published the release, downloaded all release assets, and matched their byte checksums.
+
+After publication, a separate GitHub API read confirmed that all nine public asset digests and sizes match the frozen local bytes and that the release is Latest. The mathematical audit completed before publication is documented separately in [FINAL_RELEASE_AUDIT.md](FINAL_RELEASE_AUDIT.md); the publication workflow does not claim to rerun the entire Lean development or all finite cases.
+
+The attempted additional unauthenticated download into the audit workspace was blocked by its network proxy (`403 Forbidden`; the execution tool reported network approval cancelled). No independent workspace consumer-download success is claimed. This limitation is separate from the successful actual release download and checksum verification in GitHub Actions and the matching public API digests.
+
+The machine-readable [publication receipt](verification/audit/publication/v1.0.3-receipt.json) records these distinct checks and includes the unsuccessful workspace attempt for transparency.
+
+## Existing links and historical objects
+
+The repository name, manuscript titles, original source paths, and existing standard PDF/archive names are unchanged. Both historical release pages now carry a prominent link to the correction; their titles, tags, asset IDs, filenames, sizes, and digest values were checked unchanged.
+
+- `v1.0.0` remains at `2c0ac1483d63747884b0735998e5c4d736f1f153`.
+- `v1.0.2` remains at `0fecffaecd3a53999aaef1b8a23a4665088af938`.
+
+An old version-pinned URL still identifies the original historical bytes. It has not been silently repointed to the corrected proof. For an always-current archive link, use [releases/latest/download/Erdos506.zip](https://github.com/DenisUkranian/erdos-506-circles/releases/latest/download/Erdos506.zip).
 
 The original solo manuscript’s arXiv submission and a Zenodo deposit are not claimed here. The later coauthored paper is [arXiv:2610.18918](https://arxiv.org/abs/2610.18918), with its own scope and authorship. Journal peer review and adjudicated priority are not claimed.

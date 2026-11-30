@@ -33,6 +33,8 @@ The corrected release is [`v1.0.3`](https://github.com/DenisUkranian/erdos-506-c
 - [`arxiv-source.zip`](https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/arxiv-source.zip) and [`supplement-source.zip`](https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/supplement-source.zip);
 - [`Erdos506_AUDIT_v1.0.3.zip`](https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/Erdos506_AUDIT_v1.0.3.zip), its checksum, and [`ASSET_SHA256SUMS.txt`](ASSET_SHA256SUMS.txt).
 
+A stable link to the current archive is [releases/latest/download/Erdos506.zip](https://github.com/DenisUkranian/erdos-506-circles/releases/latest/download/Erdos506.zip).
+
 The repository name, manuscript titles, original paths, historical tags, and historical release assets are preserved. Old links remain valid for their historical bytes. In particular, a link pinned to `v1.0.2` does not silently become a link to the corrected proof. The current editable [manuscript](paper/main.tex) and [supplement](paper/supplement.tex) explain the correction.
 
 ## Verification
