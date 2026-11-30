@@ -1,0 +1,83 @@
+name: Complete Lean proof
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - formalization/**
+      - '!formalization/validation/*.json'
+      - '!formalization/validation/*.log'
+      - '!formalization/validation/*.md'
+      - '!formalization/validation/*.txt'
+      - .github/workflows/lean-complete.yml
+  pull_request:
+    paths:
+      - formalization/**
+      - '!formalization/validation/*.json'
+      - '!formalization/validation/*.log'
+      - '!formalization/validation/*.md'
+      - '!formalization/validation/*.txt'
+      - .github/workflows/lean-complete.yml
+  workflow_dispatch:
+    inputs:
+      fresh_kernel_replay:
+        description: Replay the complete imported environment into an empty Lean kernel environment
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: erdos506-complete-lean-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  LEAN_NUM_THREADS: '2'
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONNOUSERSITE: '1'
+
+jobs:
+  complete-proof:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install the pinned Lean toolchain
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --show-error --silent --location --retry 3 \
+            https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            --output "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain leanprover/lean4:v4.30.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Restore only pinned dependency caches
+        uses: actions/cache@v4
+        with:
+          path: formalization/.lake/packages
+          key: ${{ runner.os }}-lean430-c5ea00351c28e24afc9f0f84379aa41082b1188f-canonical-v1
+      - name: Build every included proof dependency and audit the public theorem
+        shell: bash
+        working-directory: formalization
+        run: |
+          set -euo pipefail
+          python3 verify.py --prepare --jobs 2 2>&1 | tee "$RUNNER_TEMP/erdos506-complete-lean.log"
+      - name: Fresh kernel replay of the complete public endpoint
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.fresh_kernel_replay }}
+        shell: bash
+        working-directory: formalization
+        run: |
+          set -euo pipefail
+          python3 verify.py --jobs 1 --fresh 2>&1 | tee "$RUNNER_TEMP/erdos506-fresh-kernel.log"
+      - name: Preserve the current run's proof-checking evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: complete-lean-verification-${{ github.sha }}
+          if-no-files-found: warn
+          path: |
+            formalization/runs/
+            ${{ runner.temp }}/erdos506-complete-lean.log
+            ${{ runner.temp }}/erdos506-fresh-kernel.log

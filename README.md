@@ -2,6 +2,7 @@
 
 [![status](https://img.shields.io/badge/status-corrected%20public%20preprint-blue)](#status)
 [![verification](https://img.shields.io/badge/verification-exact%20replay%20%2B%20Lean-brightgreen)](#verification)
+[![Complete Lean proof](https://github.com/DenisUkranian/erdos-506-circles/actions/workflows/lean-complete.yml/badge.svg)](https://github.com/DenisUkranian/erdos-506-circles/actions/workflows/lean-complete.yml)
 [![release](https://img.shields.io/badge/release-v1.0.3-blue)](https://github.com/DenisUkranian/erdos-506-circles/releases/tag/v1.0.3)
 
 This repository accompanies the preprint **“The Minimum Number of Circles Determined by Planar Point Sets under the Elliott–Purdy–Smith Convention”** by **Denis Paliy** (Independent researcher, Kyiv, Ukraine).
@@ -12,11 +13,28 @@ This repository accompanies the preprint **“The Minimum Number of Circles Dete
 
 [Project page with the nine-point circle construction](https://denisukranian.github.io/erdos-506-circles/).
 
+## Complete Lean proof in this repository
+
+The complete original-problem proof is now included in [`formalization/`](formalization/README.md): the full dependency chain of Rafał Wrona's independently authored geometric proof, an explicit Euclidean public theorem, and reproducible verification. A separate checkout of the proof author's repository is no longer needed for this mathematical proof. The historical `verification/lean/` reproduction bundle remains available unchanged.
+
+The public theorem [`Erdos506.Complete.problem506`](formalization/Erdos506/CompleteSolution.lean) proves the **exact minimum for every `n >= 4`**, including a lower bound for every admissible real point set and an attaining configuration at every size. It explicitly counts distinct positive-radius circles through at least three selected points. Additional theorems prove that the counted circle set is finite and that the finite-set and geometric definitions agree.
+
+With Python 3.11+, Git, and `elan` installed, run:
+
+```bash
+cd formalization
+python3 verify.py --prepare --jobs 1
+```
+
+The toolchain and all dependencies are pinned. After preparation, `python3 verify.py --jobs 1` runs against the local dependencies. The verifier builds the full proof from the included Lean sources and checks the actual transitive axioms of all public statements. The optional `--fresh` flag additionally replays the final imported environment through an empty Lean kernel environment. See the [proof map](formalization/PROOF_MAP.md), [source provenance](formalization/PROVENANCE.md), and [verification instructions](formalization/README.md).
+
+The underlying geometric proof is credited to **Rafał Wrona**, under Apache 2.0. The integration and new semantic bridges do not change authorship of that proof or retroactively certify the withdrawn historical computational argument.
+
 ## Result
 
 For distinct planar points that are neither all collinear nor all concyclic, counting proper Euclidean circles containing at least three selected points:
 
-- `f(8) = 17`;
+- `f(4) = 3`, `f(5) = 5`, `f(6) = 8`, `f(7) = 11`, and `f(8) = 17`;
 - for every `n >= 9`, `f(n) = 1 + C(n-1,2) - floor((n-1)/2)`.
 
 In particular, `f(12) = 51`, `f(13) = 61`, and `f(14) = 73`.
@@ -63,7 +81,7 @@ The quick checks establish integrity and check retained certificates at their st
 
 ## Independent Lean verification
 
-The separately authored formalization is [Rafał Wrona’s review package](https://github.com/rafalwronapl/erdos506-review-package-2026-08-16/tree/f647646e77e48c10cf7928d5203214b520537506), pinned to commit `f647646e77e48c10cf7928d5203214b520537506`, Lean 4.30.0, and the recorded Mathlib revision. Eight disclosed import-only changes make the build practical; all original theorem statements and proof bodies are unchanged.
+The separately authored formalization originates in [Rafał Wrona’s review package](https://github.com/rafalwronapl/erdos506-review-package-2026-08-16/tree/f647646e77e48c10cf7928d5203214b520537506), pinned to commit `f647646e77e48c10cf7928d5203214b520537506`, Lean 4.30.0, and the recorded Mathlib revision. The complete canonical dependency chain is included in [`formalization/`](formalization/README.md). Eight disclosed import changes and modification notices make the integration explicit; all original theorem statements and proof bodies are unchanged. The new `CompleteSolution` interface adds proved semantic bridges and a fully expanded public statement.
 
 The checked endpoints include the exact minimum for every `n >= 4`, an independently written literal Euclidean formula, the twelve-point lower bound and restored-centre inequality, and a literal fourteen-point lower bound. The transitive axiom audit lists only `propext`, `Classical.choice`, and `Quot.sound`; there is no `sorryAx` or extra geometric assumption. Source pins, wrappers, commands, and successful outputs are in [verification/lean/](verification/lean/).
 
@@ -73,7 +91,8 @@ This verifies those formal statements and proof terms. It does not certify every
 
 - `paper/` — manuscript and supplement sources, with unchanged names;
 - `verification/n12/` — corrected twelve-point source, certificates, and complete proof;
-- `verification/lean/` — pinned independent formal replay and statement wrappers;
+- `formalization/` — complete Lean proof sources, original-problem endpoints, proof map, and verifier;
+- `verification/lean/` — historical pinned independent formal replay and statement wrappers;
 - `verification/audit/` — evidence, regression controls, and scope records;
 - `tools/build_repaired_archive.py` — deterministic reconstruction from the immutable predecessor and reviewed overrides;
 - `CITATION.cff`, `codemeta.json`, `.zenodo.json` — release metadata;
