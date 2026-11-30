@@ -1,0 +1,68 @@
+Erdos506.Complete.selectedPoints_finite (P : Set Erdos506.Complete.Plane) (hP : P.Finite)
+  (c : EuclideanGeometry.Sphere Erdos506.Complete.Plane) : {p | p ∈ P ∧ p ∈ c}.Finite
+'Erdos506.Complete.selectedPoints_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos506.Complete.richSphere_radius_positive (P : Set Erdos506.Complete.Plane) (hP : P.Finite)
+  (c : EuclideanGeometry.Sphere Erdos506.Complete.Plane) (hc : 3 ≤ {p | p ∈ P ∧ p ∈ c}.ncard) : 0 < c.radius
+'Erdos506.Complete.richSphere_radius_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos506.Complete.richSpheres_finite (P : Set Erdos506.Complete.Plane) (hP : P.Finite) :
+  {c | 3 ≤ {p | p ∈ P ∧ p ∈ c}.ncard}.Finite
+'Erdos506.Complete.richSpheres_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos506.Complete.circles_eq_richSpheres (P : Set Erdos506.Complete.Plane) (hP : P.Finite) :
+  Erdos506.Complete.circles P = {c | 3 ≤ {p | p ∈ P ∧ p ∈ c}.ncard}
+'Erdos506.Complete.circles_eq_richSpheres' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos506.Complete.circles_finite (P : Set Erdos506.Complete.Plane) (hP : P.Finite) :
+  (Erdos506.Complete.circles P).Finite
+'Erdos506.Complete.circles_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos506.Complete.circleCount_eq_canonical (P : Set Erdos506.Complete.Plane) (hP : P.Finite) :
+  Erdos506.Complete.circleCount P = Erdos506.numCircles P
+'Erdos506.Complete.circleCount_eq_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos506.Complete.cospherical_iff_contained_in_properCircle (P : Set Erdos506.Complete.Plane) (hP : P.Finite)
+  (hcard : 3 ≤ P.ncard) : EuclideanGeometry.Cospherical P ↔ ∃ c, 0 < c.radius ∧ P ⊆ Metric.sphere c.center c.radius
+'Erdos506.Complete.cospherical_iff_contained_in_properCircle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos506.Complete.minimum_eq_v1Target (n : ℕ) : Erdos506.Complete.minimum n = Erdos506.v1Target n
+'Erdos506.Complete.minimum_eq_v1Target' does not depend on any axioms
+Erdos506.Complete.exactMinimum_finset (n : ℕ) (hn : 4 ≤ n) :
+  IsLeast
+    {k | ∃ P, P.card = n ∧ ¬Collinear ℝ ↑P ∧ ¬EuclideanGeometry.Cospherical ↑P ∧ Erdos506.Complete.circleCount ↑P = k}
+    (Erdos506.Complete.minimum n)
+'Erdos506.Complete.exactMinimum_finset' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos506.Complete.attainableCounts_eq_finset (n : ℕ) :
+  Erdos506.Complete.attainableCounts n =
+    {k | ∃ P, P.card = n ∧ ¬Collinear ℝ ↑P ∧ ¬EuclideanGeometry.Cospherical ↑P ∧ Erdos506.Complete.circleCount ↑P = k}
+'Erdos506.Complete.attainableCounts_eq_finset' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos506.Complete.exactMinimum (n : ℕ) (hn : 4 ≤ n) :
+  IsLeast (Erdos506.Complete.attainableCounts n) (Erdos506.Complete.minimum n)
+'Erdos506.Complete.exactMinimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos506.Complete.problem506 (n : ℕ) (hn : 4 ≤ n) :
+  IsLeast
+    {k |
+      ∃ P,
+        P.Finite ∧
+          P.ncard = n ∧
+            ¬Collinear ℝ P ∧
+              ¬EuclideanGeometry.Cospherical P ∧ {c | 0 < c.radius ∧ 3 ≤ {p | p ∈ P ∧ p ∈ c}.ncard}.ncard = k}
+    (if n = 6 then 8 else if n = 7 then 11 else if n = 8 then 17 else 1 + (n - 1).choose 2 - (n - 1) / 2)
+'Erdos506.Complete.problem506' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos506.Complete.universalLowerBound (n : ℕ) (hn : 4 ≤ n) (P : Set Erdos506.Complete.Plane)
+  (hP : Erdos506.Complete.Admissible n P) : Erdos506.Complete.minimum n ≤ Erdos506.Complete.circleCount P
+'Erdos506.Complete.universalLowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos506.Complete.attainingConfiguration (n : ℕ) (hn : 4 ≤ n) :
+  ∃ P, Erdos506.Complete.Admissible n P ∧ Erdos506.Complete.circleCount P = Erdos506.Complete.minimum n
+'Erdos506.Complete.attainingConfiguration' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos506.Complete.uniformMinimum (n : ℕ) (hn : 9 ≤ n) :
+  IsLeast (Erdos506.Complete.attainableCounts n) (1 + (n - 1).choose 2 - (n - 1) / 2)
+'Erdos506.Complete.uniformMinimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos506.Complete.smallMinimumValues :
+  IsLeast (Erdos506.Complete.attainableCounts 4) 3 ∧
+    IsLeast (Erdos506.Complete.attainableCounts 5) 5 ∧
+      IsLeast (Erdos506.Complete.attainableCounts 6) 8 ∧
+        IsLeast (Erdos506.Complete.attainableCounts 7) 11 ∧ IsLeast (Erdos506.Complete.attainableCounts 8) 17
+'Erdos506.Complete.smallMinimumValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos506.Complete.exceptionEight : IsLeast (Erdos506.Complete.attainableCounts 8) 17
+'Erdos506.Complete.exceptionEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos506.Complete.minimumTwelve : IsLeast (Erdos506.Complete.attainableCounts 12) 51
+'Erdos506.Complete.minimumTwelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos506.Complete.minimumThirteen : IsLeast (Erdos506.Complete.attainableCounts 13) 61
+'Erdos506.Complete.minimumThirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos506.Complete.minimumFourteen : IsLeast (Erdos506.Complete.attainableCounts 14) 73
+'Erdos506.Complete.minimumFourteen' depends on axioms: [propext, Classical.choice, Quot.sound]

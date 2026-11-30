@@ -1,0 +1,2 @@
+/workspace/scratch/29bd2341b9b2/formal506/negative-controls/ProofHole.lean:3:8: error: declaration uses `sorry`
+'Erdos506NegativeControl.forgedResult' depends on axioms: [sorryAx]

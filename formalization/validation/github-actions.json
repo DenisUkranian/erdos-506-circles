@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "status": "passed",
+  "repository": "DenisUkranian/erdos-506-circles",
+  "source_commit": "5d89602b80f3000c2e966fff99eba2a9ea715bce",
+  "source_manifest_sha256": "f905a2ce2acc3eca9f8717711df2795ce9121a73935daf1bc80761c508c2992f",
+  "source_manifest_note": "Digest of the committed source-input manifest at the checked commit; the live verifier validates those inputs before reporting success.",
+  "workflow_run": {
+    "id": 46505033349,
+    "url": "https://github.com/DenisUkranian/erdos-506-circles/actions/runs/46505033349",
+    "status": "completed",
+    "conclusion": "success",
+    "event": "push",
+    "head_branch": "main",
+    "head_sha": "5d89602b80f3000c2e966fff99eba2a9ea715bce",
+    "created_at": "2026-11-30T20:20:26Z",
+    "updated_at": "2026-11-30T20:42:01Z"
+  },
+  "job": {
+    "id": 142152890454,
+    "name": "complete-proof",
+    "status": "completed",
+    "conclusion": "success",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2
+      },
+      {
+        "name": "Install the pinned Lean toolchain",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3
+      },
+      {
+        "name": "Restore only pinned dependency caches",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 4
+      },
+      {
+        "name": "Build every included proof dependency and audit the public theorem",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 5
+      },
+      {
+        "name": "Fresh kernel replay of the complete public endpoint",
+        "status": "completed",
+        "conclusion": "skipped",
+        "number": 6
+      },
+      {
+        "name": "Preserve the current run's proof-checking evidence",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7
+      },
+      {
+        "name": "Post Restore only pinned dependency caches",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 13
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 14
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 15
+      }
+    ]
+  },
+  "command": [
+    "python3",
+    "verify.py",
+    "--prepare",
+    "--jobs",
+    "2"
+  ],
+  "live_success_marker": "ERDOS506_COMPLETE_FORMALIZATION=PASSED",
+  "job_log": "github-actions.log",
+  "project_build_cache_restored": false,
+  "dependency_cache_path": "formalization/.lake/packages",
+  "complete_root_fresh_replay": "not_requested_and_skipped",
+  "artifacts": [
+    {
+      "id": 15420449628,
+      "name": "complete-lean-verification-5d89602b80f3000c2e966fff99eba2a9ea715bce",
+      "size_in_bytes": 23709,
+      "url": "https://api.github.com/repos/DenisUkranian/erdos-506-circles/actions/artifacts/15420449628",
+      "archive_download_url": "https://api.github.com/repos/DenisUkranian/erdos-506-circles/actions/artifacts/15420449628/zip",
+      "expired": false,
+      "created_at": "2026-11-30T20:41:43Z",
+      "expires_at": "2027-02-28T20:20:26Z",
+      "updated_at": "2026-11-30T20:41:43Z",
+      "digest": "sha256:7ef843bb918ba3c93da2217abdf810909db97c1a36c26c9effd8dee86bc4f801",
+      "workflow_run": {
+        "id": 46505033349,
+        "repository_id": 1344206520,
+        "head_repository_id": 1344206520,
+        "head_branch": "main",
+        "head_sha": "5d89602b80f3000c2e966fff99eba2a9ea715bce"
+      }
+    }
+  ],
+  "binary_artifact_downloaded_locally": false,
+  "binary_artifact_note": "Artifact metadata and server digest were read through GitHub. This receipt does not claim a local download or byte comparison of the artifact ZIP.",
+  "job_log_sha256": "b637d43cfc5e3967ba195079dd761b0f12cc96f81a43742e209ca725b56212dd"
+}
