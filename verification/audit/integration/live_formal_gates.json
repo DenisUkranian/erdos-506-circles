@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "scope": "Dispatcher integration only; explicit mock formal/SAT processes are not proof evidence.",
+  "checks": [
+    {
+      "case": "verify.py:missing_source",
+      "expected_success": false,
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Full verification requires --lean-source PATH (or ERDOS506_LEAN_SOURCE). The legacy n=14 computational certificate is withdrawn; see formal/README.md for the pinned independent Lean replacement.\n"
+    },
+    {
+      "case": "verify.py:python_optimized",
+      "expected_success": false,
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Verification requires Python assertions; do not use -O or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "case": "verify_fresh_critical.py:missing_source",
+      "expected_success": false,
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Fresh critical verification requires --lean-source PATH (or ERDOS506_LEAN_SOURCE). The legacy n=14 computation is withdrawn; see formal/README.md.\n"
+    },
+    {
+      "case": "verify_fresh_critical.py:python_optimized",
+      "expected_success": false,
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Verification requires Python assertions; do not use -O or PYTHONOPTIMIZE.\n"
+    },
+    {
+      "case": "full_formal_helper:zero_exit_without_marker",
+      "expected_success": false,
+      "returncode": 1,
+      "stdout": "+ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /tmp/e506_formal_gate_qvxf2vuw/formal/verify.py --source /tmp/e506_formal_gate_qvxf2vuw/prepared_source --work-dir /tmp/e506_formal_gate_qvxf2vuw/worktree --fresh\nCompleted. Evidence: retained transcript\n",
+      "stderr": "formal verification did not emit the required live success marker\n"
+    },
+    {
+      "case": "fresh_critical:zero_exit_without_marker",
+      "expected_success": false,
+      "returncode": 1,
+      "stdout": "+ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /tmp/e506_formal_gate_qvxf2vuw/formal/verify.py --source /tmp/e506_formal_gate_qvxf2vuw/prepared_source --work-dir /tmp/e506_formal_gate_qvxf2vuw/worktree --fresh\nCompleted. Evidence: retained transcript\n",
+      "stderr": "Missing live success marker: ERDOS506_FORMAL_REPLAY=PASSED\n"
+    },
+    {
+      "case": "full_formal_helper:nonzero_exit_with_marker",
+      "expected_success": false,
+      "returncode": 1,
+      "stdout": "+ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /tmp/e506_formal_gate_qvxf2vuw/formal/verify.py --source /tmp/e506_formal_gate_qvxf2vuw/prepared_source --work-dir /tmp/e506_formal_gate_qvxf2vuw/worktree --fresh\nERDOS506_FORMAL_REPLAY=PASSED\n",
+      "stderr": "formal verification failed rc=7\n"
+    },
+    {
+      "case": "fresh_critical:nonzero_exit_with_marker",
+      "expected_success": false,
+      "returncode": 1,
+      "stdout": "+ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /tmp/e506_formal_gate_qvxf2vuw/formal/verify.py --source /tmp/e506_formal_gate_qvxf2vuw/prepared_source --work-dir /tmp/e506_formal_gate_qvxf2vuw/worktree --fresh\nERDOS506_FORMAL_REPLAY=PASSED\n",
+      "stderr": "Command failed with exit 7: ['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3', '-B', '/tmp/e506_formal_gate_qvxf2vuw/formal/verify.py', '--source', '/tmp/e506_formal_gate_qvxf2vuw/prepared_source', '--work-dir', '/tmp/e506_formal_gate_qvxf2vuw/worktree', '--fresh']\n"
+    },
+    {
+      "case": "full_formal_helper:wrong_marker_line",
+      "expected_success": false,
+      "returncode": 1,
+      "stdout": "+ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /tmp/e506_formal_gate_qvxf2vuw/formal/verify.py --source /tmp/e506_formal_gate_qvxf2vuw/prepared_source --work-dir /tmp/e506_formal_gate_qvxf2vuw/worktree --fresh\nXERDOS506_FORMAL_REPLAY=PASSED\n",
+      "stderr": "formal verification did not emit the required live success marker\n"
+    },
+    {
+      "case": "fresh_critical:wrong_marker_line",
+      "expected_success": false,
+      "returncode": 1,
+      "stdout": "+ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /tmp/e506_formal_gate_qvxf2vuw/formal/verify.py --source /tmp/e506_formal_gate_qvxf2vuw/prepared_source --work-dir /tmp/e506_formal_gate_qvxf2vuw/worktree --fresh\nXERDOS506_FORMAL_REPLAY=PASSED\n",
+      "stderr": "Missing live success marker: ERDOS506_FORMAL_REPLAY=PASSED\n"
+    },
+    {
+      "case": "full_formal_helper:missing_formal_bundle",
+      "expected_success": false,
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "missing formal verifier: /tmp/e506_formal_gate_qvxf2vuw/formal/verify.py\n"
+    },
+    {
+      "case": "fresh_critical:missing_formal_bundle",
+      "expected_success": false,
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Missing formal verifier: /tmp/e506_formal_gate_qvxf2vuw/formal/verify.py\n"
+    },
+    {
+      "case": "full_formal_helper:explicit_forwarding",
+      "expected_success": true,
+      "returncode": 0,
+      "stdout": "+ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /tmp/e506_formal_gate_qvxf2vuw/formal/verify.py --source /tmp/e506_formal_gate_qvxf2vuw/prepared_source --work-dir /tmp/e506_formal_gate_qvxf2vuw/worktree --fresh\nERDOS506_FORMAL_REPLAY=PASSED\n",
+      "stderr": ""
+    },
+    {
+      "case": "fresh_critical:explicit_forwarding_and_dispatch",
+      "expected_success": true,
+      "returncode": 0,
+      "stdout": "+ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /tmp/e506_formal_gate_qvxf2vuw/formal/verify.py --source /tmp/e506_formal_gate_qvxf2vuw/prepared_source --work-dir /tmp/e506_formal_gate_qvxf2vuw/worktree --fresh\nERDOS506_FORMAL_REPLAY=PASSED\n+ bash run_independent_proof.sh\nErdos #506 n=9 independent proof audit: PASSED; f(9)=25\n+ bash run_independent_proof.sh\nErdos #506 n=10 full replay: PASSED; f(10)=33\nN14_PROOF=INDEPENDENT_LEAN_ENDPOINT; withdrawn legacy computation is not dispatched\nERDOS506_FRESH_CRITICAL_REPLAY=PASSED\n",
+      "stderr": ""
+    },
+    {
+      "case": "fresh_critical:environment_forwarding",
+      "expected_success": true,
+      "returncode": 0,
+      "stdout": "+ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /tmp/e506_formal_gate_qvxf2vuw/formal/verify.py --source /tmp/e506_formal_gate_qvxf2vuw/prepared_source --work-dir /tmp/e506_formal_gate_qvxf2vuw/worktree\nERDOS506_FORMAL_REPLAY=PASSED\n+ bash run_independent_proof.sh\nErdos #506 n=9 independent proof audit: PASSED; f(9)=25\n+ bash run_independent_proof.sh\nErdos #506 n=10 full replay: PASSED; f(10)=33\nN14_PROOF=INDEPENDENT_LEAN_ENDPOINT; withdrawn legacy computation is not dispatched\nERDOS506_FRESH_CRITICAL_REPLAY=PASSED\n",
+      "stderr": ""
+    }
+  ]
+}

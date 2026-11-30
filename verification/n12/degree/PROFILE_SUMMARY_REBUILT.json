@@ -1,0 +1,341 @@
+[
+  {
+    "B": 67,
+    "profile": [
+      28,
+      33,
+      6,
+      0
+    ],
+    "vectors_by_rep": [
+      0
+    ],
+    "total": 0
+  },
+  {
+    "B": 67,
+    "profile": [
+      30,
+      30,
+      7,
+      0
+    ],
+    "vectors_by_rep": [
+      5
+    ],
+    "total": 5
+  },
+  {
+    "B": 67,
+    "profile": [
+      32,
+      27,
+      8,
+      0
+    ],
+    "vectors_by_rep": [
+      70
+    ],
+    "total": 70
+  },
+  {
+    "B": 67,
+    "profile": [
+      34,
+      24,
+      9,
+      0
+    ],
+    "vectors_by_rep": [
+      218
+    ],
+    "total": 218
+  },
+  {
+    "B": 67,
+    "profile": [
+      36,
+      21,
+      10,
+      0
+    ],
+    "vectors_by_rep": [
+      230
+    ],
+    "total": 230
+  },
+  {
+    "B": 67,
+    "profile": [
+      38,
+      18,
+      11,
+      0
+    ],
+    "vectors_by_rep": [
+      71
+    ],
+    "total": 71
+  },
+  {
+    "B": 67,
+    "profile": [
+      40,
+      15,
+      12,
+      0
+    ],
+    "vectors_by_rep": [
+      7
+    ],
+    "total": 7
+  },
+  {
+    "B": 68,
+    "profile": [
+      28,
+      38,
+      0,
+      2
+    ],
+    "vectors_by_rep": [
+      1,
+      1,
+      1
+    ],
+    "total": 3
+  },
+  {
+    "B": 68,
+    "profile": [
+      30,
+      35,
+      1,
+      2
+    ],
+    "vectors_by_rep": [
+      16,
+      0,
+      0
+    ],
+    "total": 16
+  },
+  {
+    "B": 68,
+    "profile": [
+      32,
+      32,
+      2,
+      2
+    ],
+    "vectors_by_rep": [
+      320,
+      85,
+      0
+    ],
+    "total": 405
+  },
+  {
+    "B": 68,
+    "profile": [
+      34,
+      29,
+      3,
+      2
+    ],
+    "vectors_by_rep": [
+      728,
+      120,
+      0
+    ],
+    "total": 848
+  },
+  {
+    "B": 68,
+    "profile": [
+      36,
+      26,
+      4,
+      2
+    ],
+    "vectors_by_rep": [
+      342,
+      474,
+      448
+    ],
+    "total": 1264
+  },
+  {
+    "B": 68,
+    "profile": [
+      38,
+      23,
+      5,
+      2
+    ],
+    "vectors_by_rep": [
+      30,
+      66,
+      84
+    ],
+    "total": 180
+  },
+  {
+    "B": 68,
+    "profile": [
+      40,
+      20,
+      6,
+      2
+    ],
+    "vectors_by_rep": [
+      0,
+      0,
+      0
+    ],
+    "total": 0
+  },
+  {
+    "B": 69,
+    "profile": [
+      26,
+      41,
+      1,
+      1
+    ],
+    "vectors_by_rep": [
+      0
+    ],
+    "total": 0
+  },
+  {
+    "B": 69,
+    "profile": [
+      28,
+      38,
+      2,
+      1
+    ],
+    "vectors_by_rep": [
+      0
+    ],
+    "total": 0
+  },
+  {
+    "B": 69,
+    "profile": [
+      30,
+      35,
+      3,
+      1
+    ],
+    "vectors_by_rep": [
+      0
+    ],
+    "total": 0
+  },
+  {
+    "B": 69,
+    "profile": [
+      32,
+      32,
+      4,
+      1
+    ],
+    "vectors_by_rep": [
+      660
+    ],
+    "total": 660
+  },
+  {
+    "B": 69,
+    "profile": [
+      34,
+      29,
+      5,
+      1
+    ],
+    "vectors_by_rep": [
+      4724
+    ],
+    "total": 4724
+  },
+  {
+    "B": 69,
+    "profile": [
+      36,
+      26,
+      6,
+      1
+    ],
+    "vectors_by_rep": [
+      12738
+    ],
+    "total": 12738
+  },
+  {
+    "B": 69,
+    "profile": [
+      38,
+      23,
+      7,
+      1
+    ],
+    "vectors_by_rep": [
+      12021
+    ],
+    "total": 12021
+  },
+  {
+    "B": 69,
+    "profile": [
+      40,
+      20,
+      8,
+      1
+    ],
+    "vectors_by_rep": [
+      4090
+    ],
+    "total": 4090
+  },
+  {
+    "B": 69,
+    "profile": [
+      42,
+      17,
+      9,
+      1
+    ],
+    "vectors_by_rep": [
+      300
+    ],
+    "total": 300
+  },
+  {
+    "B": 69,
+    "profile": [
+      44,
+      14,
+      10,
+      1
+    ],
+    "vectors_by_rep": [
+      0
+    ],
+    "total": 0
+  },
+  {
+    "B": 69,
+    "profile": [
+      46,
+      11,
+      11,
+      1
+    ],
+    "vectors_by_rep": [
+      0
+    ],
+    "total": 0
+  }
+]

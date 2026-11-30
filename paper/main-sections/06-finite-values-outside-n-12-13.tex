@@ -1,6 +1,6 @@
 \section{Finite values outside $n=12,13$}
 
-The verification bundle contains separate complete or review-ready proof packages for $n=8,9,10,11,14,15,16$.  Their role in this manuscript is summarized in \cref{tab:finite}.  Each package has its own proof note, source code, exact inputs, manifest and replay command.
+The bundle has computational packages for $n=8,9,10,11,15,16$.  Each has proof notes, exact inputs, manifests and replay commands.  The fourteen-point result now uses the checked independent Lean proof described below; its predecessor computational certificate is withdrawn.  Their roles are summarized in \cref{tab:finite}.
 
 \begin{table}[ht]
 \centering
@@ -14,7 +14,7 @@ $n$ & $f(n)$ & Principal ingredients \\
 9  & 25 & exact block DFS; exceptional metric packet obstruction \\
 10 & 33 & carrier collapse; exact $5+5$ and $6+4$ classifications \\
 11 & 41 & complete profile chain; projective and radical-center terminals \\
-14 & 73 & incidence reductions; pseudoline searches; exact profile terminals \\
+14 & 73 & independent Lean proof; predecessor computation withdrawn \\
 15 & 85 & exact orbit enumeration; rational duals; simplicial terminal \\
 16 & 99 & weighted inversion; rich-line cap; six seven-circle obstruction \\
 \bottomrule
@@ -23,3 +23,21 @@ $n$ & $f(n)$ & Principal ingredients \\
 
 The finite packages use published line-arrangement inputs only in their stated forms.  Notably, eleven projective lines cannot have seventeen triple points \cite{dumnicki2016}, and the small-line classification work of K\"uhne, Szemberg and Tutaj-Gasi\'nska supplies additional extremal exclusions \cite{kuhne2024}.  The archive records an external-input ledger and avoids silently strengthening any cited theorem.
 
+
+\paragraph{Correction for fourteen points.}
+The former local $\sigma=1$ search counted its initial root crossings twice.
+All 86 negative outputs were therefore forced by an inconsistent event
+budget.  A corrected search and an independent checker produce a positive
+pseudoline witness with $t=(11,9,5,1,0)$ and defect one.  Straight-line
+realizability of that witness is not asserted.  Separate quota searches also
+lacked a justified enumeration of their root orders.  The old local
+exclusion and its downstream finite terminals are not used as a proof here.
+
+The replacement is the independently developed formal proof
+\cite{wronaformal2026}.  The audited endpoint states directly that every
+fourteen-point finite subset of the real Euclidean plane that is neither
+collinear nor cospherical determines at least 73 proper circles.  Its
+geometric-principle parameters are discharged internally.  The usual
+construction gives equality.  The exact source pin, disclosed import-only
+patch, statement bridge and successful axiom audit accompany the release;
+this does not retroactively certify the withdrawn Python/C++ route.

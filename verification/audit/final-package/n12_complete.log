@@ -1,0 +1,798 @@
+N12_PHASE_START=manifest
+N12_MANIFEST=PASSED files=304
+N12_PHASE_START=compile_local_solver
+
+N12_PHASE_START=local_classification
+N12_LOCAL_CLASSIFICATION=PASSED candidates=120 YES=97 NO=23 no_root_jobs=514 sec=31.561
+N12_PHASE_START=degree_regeneration
+N12_DEGREE_REGENERATION=PASSED profiles=25 nonempty_profiles=18 total_vectors=37850 general_vectors=37840 special_vectors=10
+N12_PHASE_START=additional_local_row_relevance
+{
+  "arithmetic_local_rows": 129,
+  "additional_high_rows": 32,
+  "aggregate_survivor_profiles": [
+    [
+      69,
+      36,
+      26,
+      6,
+      1
+    ]
+  ],
+  "survivors_after_pair_moment": 0,
+  "status": "PASS",
+  "scope": "Other omitted high local rows are excluded by exact aggregate identities and pair moment; this does not close the 33,367 additional branches caused by the genuinely omitted (7,8,4,0)."
+}
+N12_PHASE_START=restored_frontier
+N12_RESTORED_MELCHIOR=PASSED profiles=25 tables=39 degree_vectors=37850 fixed_order_terminals=0
+N12_PHASE_START=complete_domain
+{
+  "status": "N12_COMPLETE_DOMAIN_PASSED",
+  "scope": "Complete arithmetic reduction from the stated carrier/incidence/classification inputs; the two remaining geometric/completion terminals must be run separately.",
+  "external_inputs": [
+    "real Melchior inequality",
+    "Langer incidence lower bound 52 for the inverted eleven points",
+    "eleven-line Melchior-equality classification with multiplicities at most five"
+  ],
+  "local_inputs": [
+    "23 freshly classified rooted NO types",
+    "four elementary real-projective geometric local exclusions"
+  ],
+  "carrier_bounds": {
+    "7": 61,
+    "8": 73,
+    "9": 85,
+    "10": 76,
+    "11": 51
+  },
+  "basic_local_rows": 155,
+  "retained_local_rows": 129,
+  "raw_profiles": 920,
+  "aggregate_profiles": [
+    {
+      "B": 64,
+      "profile": [
+        28,
+        28,
+        8,
+        0
+      ],
+      "sigma_sum": 8,
+      "kappa_bound": 14
+    },
+    {
+      "B": 64,
+      "profile": [
+        30,
+        25,
+        9,
+        0
+      ],
+      "sigma_sum": 9,
+      "kappa_bound": 15
+    },
+    {
+      "B": 64,
+      "profile": [
+        32,
+        22,
+        10,
+        0
+      ],
+      "sigma_sum": 10,
+      "kappa_bound": 16
+    },
+    {
+      "B": 65,
+      "profile": [
+        24,
+        39,
+        0,
+        2
+      ],
+      "sigma_sum": 12,
+      "kappa_bound": 9
+    },
+    {
+      "B": 66,
+      "profile": [
+        28,
+        33,
+        4,
+        1
+      ],
+      "sigma_sum": 16,
+      "kappa_bound": 4
+    },
+    {
+      "B": 66,
+      "profile": [
+        30,
+        30,
+        5,
+        1
+      ],
+      "sigma_sum": 17,
+      "kappa_bound": 5
+    },
+    {
+      "B": 66,
+      "profile": [
+        32,
+        27,
+        6,
+        1
+      ],
+      "sigma_sum": 18,
+      "kappa_bound": 6
+    },
+    {
+      "B": 66,
+      "profile": [
+        34,
+        24,
+        7,
+        1
+      ],
+      "sigma_sum": 19,
+      "kappa_bound": 7
+    },
+    {
+      "B": 66,
+      "profile": [
+        36,
+        21,
+        8,
+        1
+      ],
+      "sigma_sum": 20,
+      "kappa_bound": 8
+    },
+    {
+      "B": 67,
+      "profile": [
+        30,
+        30,
+        7,
+        0
+      ],
+      "sigma_sum": 19,
+      "kappa_bound": -2
+    },
+    {
+      "B": 67,
+      "profile": [
+        32,
+        27,
+        8,
+        0
+      ],
+      "sigma_sum": 20,
+      "kappa_bound": -1
+    },
+    {
+      "B": 67,
+      "profile": [
+        34,
+        24,
+        9,
+        0
+      ],
+      "sigma_sum": 21,
+      "kappa_bound": 0
+    },
+    {
+      "B": 67,
+      "profile": [
+        36,
+        21,
+        10,
+        0
+      ],
+      "sigma_sum": 22,
+      "kappa_bound": 1
+    },
+    {
+      "B": 67,
+      "profile": [
+        38,
+        18,
+        11,
+        0
+      ],
+      "sigma_sum": 23,
+      "kappa_bound": 2
+    },
+    {
+      "B": 67,
+      "profile": [
+        40,
+        15,
+        12,
+        0
+      ],
+      "sigma_sum": 24,
+      "kappa_bound": 3
+    },
+    {
+      "B": 68,
+      "profile": [
+        28,
+        38,
+        0,
+        2
+      ],
+      "sigma_sum": 24,
+      "kappa_bound": -6
+    },
+    {
+      "B": 68,
+      "profile": [
+        30,
+        35,
+        1,
+        2
+      ],
+      "sigma_sum": 25,
+      "kappa_bound": -5
+    },
+    {
+      "B": 68,
+      "profile": [
+        32,
+        32,
+        2,
+        2
+      ],
+      "sigma_sum": 26,
+      "kappa_bound": -4
+    },
+    {
+      "B": 68,
+      "profile": [
+        34,
+        29,
+        3,
+        2
+      ],
+      "sigma_sum": 27,
+      "kappa_bound": -3
+    },
+    {
+      "B": 68,
+      "profile": [
+        36,
+        26,
+        4,
+        2
+      ],
+      "sigma_sum": 28,
+      "kappa_bound": -2
+    },
+    {
+      "B": 68,
+      "profile": [
+        38,
+        23,
+        5,
+        2
+      ],
+      "sigma_sum": 29,
+      "kappa_bound": -1
+    },
+    {
+      "B": 69,
+      "profile": [
+        28,
+        38,
+        2,
+        1
+      ],
+      "sigma_sum": 26,
+      "kappa_bound": -13
+    },
+    {
+      "B": 69,
+      "profile": [
+        30,
+        35,
+        3,
+        1
+      ],
+      "sigma_sum": 27,
+      "kappa_bound": -12
+    },
+    {
+      "B": 69,
+      "profile": [
+        32,
+        32,
+        4,
+        1
+      ],
+      "sigma_sum": 28,
+      "kappa_bound": -11
+    },
+    {
+      "B": 69,
+      "profile": [
+        34,
+        29,
+        5,
+        1
+      ],
+      "sigma_sum": 29,
+      "kappa_bound": -10
+    },
+    {
+      "B": 69,
+      "profile": [
+        36,
+        26,
+        6,
+        1
+      ],
+      "sigma_sum": 30,
+      "kappa_bound": -9
+    },
+    {
+      "B": 69,
+      "profile": [
+        38,
+        23,
+        7,
+        1
+      ],
+      "sigma_sum": 31,
+      "kappa_bound": -8
+    },
+    {
+      "B": 69,
+      "profile": [
+        40,
+        20,
+        8,
+        1
+      ],
+      "sigma_sum": 32,
+      "kappa_bound": -7
+    },
+    {
+      "B": 69,
+      "profile": [
+        42,
+        17,
+        9,
+        1
+      ],
+      "sigma_sum": 33,
+      "kappa_bound": -6
+    },
+    {
+      "B": 70,
+      "profile": [
+        28,
+        38,
+        4,
+        0
+      ],
+      "sigma_sum": 28,
+      "kappa_bound": -20
+    },
+    {
+      "B": 70,
+      "profile": [
+        30,
+        35,
+        5,
+        0
+      ],
+      "sigma_sum": 29,
+      "kappa_bound": -19
+    },
+    {
+      "B": 70,
+      "profile": [
+        32,
+        32,
+        6,
+        0
+      ],
+      "sigma_sum": 30,
+      "kappa_bound": -18
+    },
+    {
+      "B": 70,
+      "profile": [
+        34,
+        29,
+        7,
+        0
+      ],
+      "sigma_sum": 31,
+      "kappa_bound": -17
+    },
+    {
+      "B": 70,
+      "profile": [
+        36,
+        26,
+        8,
+        0
+      ],
+      "sigma_sum": 32,
+      "kappa_bound": -16
+    },
+    {
+      "B": 70,
+      "profile": [
+        36,
+        31,
+        0,
+        3
+      ],
+      "sigma_sum": 36,
+      "kappa_bound": -12
+    },
+    {
+      "B": 70,
+      "profile": [
+        38,
+        23,
+        9,
+        0
+      ],
+      "sigma_sum": 33,
+      "kappa_bound": -15
+    },
+    {
+      "B": 70,
+      "profile": [
+        38,
+        28,
+        1,
+        3
+      ],
+      "sigma_sum": 37,
+      "kappa_bound": -11
+    },
+    {
+      "B": 70,
+      "profile": [
+        40,
+        20,
+        10,
+        0
+      ],
+      "sigma_sum": 34,
+      "kappa_bound": -14
+    },
+    {
+      "B": 70,
+      "profile": [
+        40,
+        25,
+        2,
+        3
+      ],
+      "sigma_sum": 38,
+      "kappa_bound": -10
+    },
+    {
+      "B": 70,
+      "profile": [
+        42,
+        17,
+        11,
+        0
+      ],
+      "sigma_sum": 35,
+      "kappa_bound": -13
+    },
+    {
+      "B": 70,
+      "profile": [
+        44,
+        14,
+        12,
+        0
+      ],
+      "sigma_sum": 36,
+      "kappa_bound": -12
+    },
+    {
+      "B": 70,
+      "profile": [
+        46,
+        11,
+        13,
+        0
+      ],
+      "sigma_sum": 37,
+      "kappa_bound": -11
+    }
+  ],
+  "tagged_profiles": [
+    {
+      "B": 64,
+      "profile": [
+        28,
+        28,
+        8,
+        0
+      ],
+      "sigma_sum": 8,
+      "kappa_bound": 14,
+      "tagged_survivors": []
+    },
+    {
+      "B": 64,
+      "profile": [
+        30,
+        25,
+        9,
+        0
+      ],
+      "sigma_sum": 9,
+      "kappa_bound": 15,
+      "tagged_survivors": []
+    },
+    {
+      "B": 64,
+      "profile": [
+        32,
+        22,
+        10,
+        0
+      ],
+      "sigma_sum": 10,
+      "kappa_bound": 16,
+      "tagged_survivors": []
+    },
+    {
+      "B": 65,
+      "profile": [
+        24,
+        39,
+        0,
+        2
+      ],
+      "sigma_sum": 12,
+      "kappa_bound": 9,
+      "tagged_survivors": [
+        {
+          "e": 0,
+          "l4": 0,
+          "l5": 0,
+          "local_tagged_choices": 31
+        },
+        {
+          "e": 1,
+          "l4": 0,
+          "l5": 0,
+          "local_tagged_choices": 4
+        }
+      ]
+    },
+    {
+      "B": 66,
+      "profile": [
+        28,
+        33,
+        4,
+        1
+      ],
+      "sigma_sum": 16,
+      "kappa_bound": 4,
+      "tagged_survivors": []
+    },
+    {
+      "B": 66,
+      "profile": [
+        30,
+        30,
+        5,
+        1
+      ],
+      "sigma_sum": 17,
+      "kappa_bound": 5,
+      "tagged_survivors": []
+    },
+    {
+      "B": 66,
+      "profile": [
+        32,
+        27,
+        6,
+        1
+      ],
+      "sigma_sum": 18,
+      "kappa_bound": 6,
+      "tagged_survivors": [
+        {
+          "e": 0,
+          "l4": 0,
+          "l5": 0,
+          "local_tagged_choices": 64
+        }
+      ]
+    },
+    {
+      "B": 66,
+      "profile": [
+        34,
+        24,
+        7,
+        1
+      ],
+      "sigma_sum": 19,
+      "kappa_bound": 7,
+      "tagged_survivors": []
+    },
+    {
+      "B": 66,
+      "profile": [
+        36,
+        21,
+        8,
+        1
+      ],
+      "sigma_sum": 20,
+      "kappa_bound": 8,
+      "tagged_survivors": []
+    },
+    {
+      "B": 67,
+      "profile": [
+        34,
+        24,
+        9,
+        0
+      ],
+      "sigma_sum": 21,
+      "kappa_bound": 0,
+      "tagged_survivors": []
+    },
+    {
+      "B": 67,
+      "profile": [
+        36,
+        21,
+        10,
+        0
+      ],
+      "sigma_sum": 22,
+      "kappa_bound": 1,
+      "tagged_survivors": []
+    },
+    {
+      "B": 67,
+      "profile": [
+        38,
+        18,
+        11,
+        0
+      ],
+      "sigma_sum": 23,
+      "kappa_bound": 2,
+      "tagged_survivors": []
+    },
+    {
+      "B": 67,
+      "profile": [
+        40,
+        15,
+        12,
+        0
+      ],
+      "sigma_sum": 24,
+      "kappa_bound": 3,
+      "tagged_survivors": []
+    }
+  ],
+  "remaining_profiles": [
+    {
+      "B": 65,
+      "profile": [
+        24,
+        39,
+        0,
+        2
+      ],
+      "sigma_sum": 12,
+      "kappa_bound": 9,
+      "tagged_survivors": [
+        {
+          "e": 0,
+          "l4": 0,
+          "l5": 0,
+          "local_tagged_choices": 31
+        },
+        {
+          "e": 1,
+          "l4": 0,
+          "l5": 0,
+          "local_tagged_choices": 4
+        }
+      ]
+    },
+    {
+      "B": 66,
+      "profile": [
+        32,
+        27,
+        6,
+        1
+      ],
+      "sigma_sum": 18,
+      "kappa_bound": 6,
+      "tagged_survivors": [
+        {
+          "e": 0,
+          "l4": 0,
+          "l5": 0,
+          "local_tagged_choices": 64
+        }
+      ]
+    }
+  ]
+}
+N12_PHASE_START=complete_terminals
+{
+  "source_sha256": {
+    "foundation/03_B65_COMPLETE/verify_n12_B65_five_fourpack.cpp": "5d4d4cfe7579a42c55a1bc791b6e23daf819c9e0235b8b12d747dc4d896d1ba1",
+    "foundation/03_B65_COMPLETE/verify_n12_B65_geometric_terminal.py": "ab7a56d4983110cd0c2d5c40a7688e77f0e1065e1fb96a5b86c5142730b91dd8",
+    "foundation/04_B66_FRONTIER/verify_n12_B66_carrier_five_fourpack.cpp": "c38475c19cbf3c01626d258db6b1e53626b17b30d92554b4d5ad6e3bd125fc97",
+    "foundation/04_B66_FRONTIER/verify_n12_B66_exact_completions.cpp": "29e49d47d15b2a53071d90de5492bf44386af3f27d84fe6c27b65043d8f53db3",
+    "foundation/04_B66_FRONTIER/verify_n12_B66_completion_tables.py": "6d553c746ac0bc8eb3c8b4691775aba00f323d4d65223e97d3dda7539973ed86"
+  },
+  "B65": {
+    "carrier_cases": [
+      {
+        "intersection": 0,
+        "systems": 1,
+        "survivors": 1
+      },
+      {
+        "intersection": 1,
+        "systems": 1,
+        "survivors": 0
+      },
+      {
+        "intersection": 2,
+        "systems": 1,
+        "survivors": 0
+      }
+    ],
+    "chord_tables": 4,
+    "perfect_matching_orbits": 1,
+    "edge_partitions": 360,
+    "partition_orbits": 4,
+    "admissible_carrier_types": 1,
+    "gluings": 36,
+    "maximum_line_layers": 12,
+    "each_maximum_layer": {
+      "triple_lines": 12,
+      "four_point_lines": 3
+    },
+    "independent_sos": "12p=3(2t^2-3t+1)^2+(3t-1)^2+8",
+    "status": "PASS"
+  },
+  "B66": {
+    "five_families": 31923,
+    "locally_feasible": 8351,
+    "surviving_families": 8,
+    "exact_completions": 74,
+    "line_clique_distribution": {
+      "14": 20,
+      "15": 54
+    },
+    "required_line_clique": 16,
+    "independent_python_audit": "PASS",
+    "status": "PASS"
+  },
+  "status": "N12_COMPLETE_TERMINALS_PASSED"
+}
+N12_PHASE_START=upper_bound
+N12_UPPER_BOUND=PASSED distinct_points=12 proper_circles=51 rich_lines=5 exact_rational_arithmetic=1
+ERDOS506_N12_COMPLETE=PASSED f12=51 proof=restored_melchior_complete_domain

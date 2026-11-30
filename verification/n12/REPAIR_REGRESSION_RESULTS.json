@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "results": {
+    "omitted_simplicial_row_rejected": "Expected 97 distinct local rows",
+    "retired_fixed_order_engines": [
+      {
+        "source": "exact/B67/verify_n12_B67_k12_fixed.cpp",
+        "returncode": 64,
+        "stderr": "NONCERTIFYING_LEGACY_ENGINE: fixed initial wire order does not prove nonexistence; run run_full.sh for the restored-Melchior proof."
+      },
+      {
+        "source": "exact/B68/verify_n12_B68_r0_components.cpp",
+        "returncode": 64,
+        "stderr": "NONCERTIFYING_LEGACY_ENGINE: fixed initial wire order does not prove nonexistence; run run_full.sh for the restored-Melchior proof."
+      },
+      {
+        "source": "exact/B68/verify_n12_B68_r2_root.cpp",
+        "returncode": 64,
+        "stderr": "NONCERTIFYING_LEGACY_ENGINE: fixed initial wire order does not prove nonexistence; run run_full.sh for the restored-Melchior proof."
+      }
+    ]
+  }
+}

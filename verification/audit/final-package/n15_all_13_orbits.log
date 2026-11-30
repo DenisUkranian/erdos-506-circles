@@ -1,0 +1,16 @@
+allow5=221
+t=17 orbit=0 candidate4=42 exact4pack=2 nodes4=847560 nodesL=2 line32=0
+t=16 orbit=0 candidate4=45 exact4pack=0 nodes4=805375 nodesL=0 line32=0
+t=16 orbit=1 candidate4=50 exact4pack=144 nodes4=11500623 nodesL=144 line32=0
+t=15 orbit=0 candidate4=63 exact4pack=0 nodes4=19053795 nodesL=0 line32=0
+t=14 orbit=0 candidate4=77 exact4pack=0 nodes4=1039714 nodesL=0 line32=0
+t=14 orbit=1 candidate4=59 exact4pack=0 nodes4=129 nodesL=0 line32=0
+t=14 orbit=2 candidate4=41 exact4pack=0 nodes4=1 nodesL=0 line32=0
+t=14 orbit=3 candidate4=33 exact4pack=0 nodes4=1 nodesL=0 line32=0
+t=14 orbit=4 candidate4=51 exact4pack=0 nodes4=9 nodesL=0 line32=0
+t=14 orbit=5 candidate4=25 exact4pack=0 nodes4=1 nodesL=0 line32=0
+t=14 orbit=6 candidate4=65 exact4pack=0 nodes4=23147675 nodesL=0 line32=0
+t=14 orbit=7 candidate4=33 exact4pack=0 nodes4=1 nodesL=0 line32=0
+t=14 orbit=8 candidate4=53 exact4pack=0 nodes4=1 nodesL=0 line32=0
+total_nodes4=56394885 total_nodesL=146 elapsed=37.710
+Erdos 506 h6 D0 all 13 five-family orbit terminals: PASSED

@@ -1,0 +1,7 @@
+{
+  "carrier_endpoint_n_minus_1": true,
+  "carrier_endpoint_half": true,
+  "carrier_second_derivative": true,
+  "global_difference_factorization": true,
+  "n15_integrality": true
+}

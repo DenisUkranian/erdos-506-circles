@@ -1,0 +1,55 @@
+{
+  "source_sha256": {
+    "foundation/03_B65_COMPLETE/verify_n12_B65_five_fourpack.cpp": "5d4d4cfe7579a42c55a1bc791b6e23daf819c9e0235b8b12d747dc4d896d1ba1",
+    "foundation/03_B65_COMPLETE/verify_n12_B65_geometric_terminal.py": "ab7a56d4983110cd0c2d5c40a7688e77f0e1065e1fb96a5b86c5142730b91dd8",
+    "foundation/04_B66_FRONTIER/verify_n12_B66_carrier_five_fourpack.cpp": "c38475c19cbf3c01626d258db6b1e53626b17b30d92554b4d5ad6e3bd125fc97",
+    "foundation/04_B66_FRONTIER/verify_n12_B66_exact_completions.cpp": "29e49d47d15b2a53071d90de5492bf44386af3f27d84fe6c27b65043d8f53db3",
+    "foundation/04_B66_FRONTIER/verify_n12_B66_completion_tables.py": "6d553c746ac0bc8eb3c8b4691775aba00f323d4d65223e97d3dda7539973ed86"
+  },
+  "B65": {
+    "carrier_cases": [
+      {
+        "intersection": 0,
+        "systems": 1,
+        "survivors": 1
+      },
+      {
+        "intersection": 1,
+        "systems": 1,
+        "survivors": 0
+      },
+      {
+        "intersection": 2,
+        "systems": 1,
+        "survivors": 0
+      }
+    ],
+    "chord_tables": 4,
+    "perfect_matching_orbits": 1,
+    "edge_partitions": 360,
+    "partition_orbits": 4,
+    "admissible_carrier_types": 1,
+    "gluings": 36,
+    "maximum_line_layers": 12,
+    "each_maximum_layer": {
+      "triple_lines": 12,
+      "four_point_lines": 3
+    },
+    "independent_sos": "12p=3(2t^2-3t+1)^2+(3t-1)^2+8",
+    "status": "PASS"
+  },
+  "B66": {
+    "five_families": 31923,
+    "locally_feasible": 8351,
+    "surviving_families": 8,
+    "exact_completions": 74,
+    "line_clique_distribution": {
+      "14": 20,
+      "15": 54
+    },
+    "required_line_clique": 16,
+    "independent_python_audit": "PASS",
+    "status": "PASS"
+  },
+  "status": "N12_COMPLETE_TERMINALS_PASSED"
+}

@@ -1,0 +1,29 @@
+{
+  "description": "Selected successful stages from the original full execution history. An intermediate failed wrapper draft was corrected before the listed successful final invocation.",
+  "stages": [
+    {
+      "stage": "build-canonical-import-patch",
+      "exit_code": 0,
+      "seconds": 992.62,
+      "finished_utc": "2026-11-30T18:28:00.187104+00:00",
+      "command": [
+        "lake",
+        "build",
+        "Erdos506.Canonical"
+      ]
+    },
+    {
+      "stage": "full-independent-statement-axioms-corrected",
+      "exit_code": 0,
+      "seconds": 10.02,
+      "finished_utc": "2026-11-30T18:31:19.471890+00:00",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "IndependentEndpointAudit.lean"
+      ]
+    }
+  ]
+}

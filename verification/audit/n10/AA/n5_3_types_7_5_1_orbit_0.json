@@ -1,0 +1,26 @@
+{
+  "kind": "AA",
+  "name": "n5_3_types_7_5_1_orbit_0",
+  "ok": true,
+  "arguments": [
+    "--num-five-circles",
+    "3",
+    "--num-four-blocks",
+    "16",
+    "--num-four-lines",
+    "0",
+    "--num-lines",
+    "13",
+    "--line-type-counts",
+    "7",
+    "5",
+    "1",
+    "--unused-aa-edges",
+    "01",
+    "02",
+    "03"
+  ],
+  "elapsed_seconds": 131.679,
+  "solver_output": "status unsatisfiable\nelapsed_seconds 130.097\n",
+  "cnf_sha256": "6cb4fc24402c6b38d0bf34184117c380114d46f32d80fd8259dc197fc57a0bbb"
+}

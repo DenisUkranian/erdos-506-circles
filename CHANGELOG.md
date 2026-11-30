@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.0.3 — substantive proof correction (30 November 2026)
+
+- replaced the invalid twelve-point proof path with a full-domain argument and fresh terminal checks;
+- restored the omitted real local row, regenerated 39 tables and 37,850 vectors;
+- withdrew the flawed fourteen-point sigma-one and root-order computational certificate;
+- added a reproducible check of Rafał Wrona’s independent full Lean proof and literal Euclidean statements;
+- hardened solver and orbit-file failures and corrected executable-mode extraction;
+- rebuilt the manuscript and supplement with explicit errata;
+- preserved existing names, paths, and historical release bytes.
+
+The mathematical values remain unchanged. The old versions’ successful execution markers did not validate the defective proof steps; see `ERRATA.md`.
+
 ## 1.0.2 — reproducibility correction
 
 - fixed the `n=14` all-286 runner invocation;

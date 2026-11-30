@@ -1,75 +1,67 @@
-# Final release audit — v1.0.2
+# Final release audit — v1.0.3
 
-GitHub Release [`v1.0.2`](https://github.com/DenisUkranian/erdos-506-circles/releases/tag/v1.0.2) was published on 28 August 2026 from the frozen, pre-verified asset set. It is public, is neither a draft nor a pre-release, and is the repository's Latest release. Tag `v1.0.2` resolves to commit `0fecffaecd3a53999aaef1b8a23a4665088af938`.
+Date: 30 November 2026. The corrected archive is `Erdos506.zip`, SHA-256 `851dbe38d070b2df1f877a4409eefb5a2933d586a7fa8511f58083c9851536fd`.
 
-## Corrected verification archive
+## Conclusion and correction boundary
 
-This patch release changes reproducibility and package hygiene, not the mathematical inputs or claimed values. It:
+The audit found substantive proof defects in the predecessor: a missing real local row and an invalid fixed-order exclusion for twelve points, and an inconsistent event budget plus uncovered root orders in the fourteen-point computational route. Its old successful execution markers did not prove those steps. [ERRATA.md](ERRATA.md) records exact witnesses, affected dependencies, and the repair.
 
-- fixes the `n=14` all-286 runner invocation;
-- vendors and checksums `cadical-wasm@0.1.2` for offline `n=10` replay;
-- vendors and checksums SymPy 1.14.0 and mpmath 1.3.0;
-- restores executable modes required by nested proof runners;
-- marks the stale `n=13` WIP snapshot explicitly historical and inactive;
-- makes the full verifier execute the complete `n=10` and extended `n=14` paths.
+The new twelve-point argument proves the lower bound through a full stated domain and fresh terminals, with an exact construction giving equality. The old fourteen-point top-level certificate is withdrawn; an actually compiled, independently authored Lean proof supplies its mathematical conclusion and the full exact minimum. No numerical counterexample to the formula was found. The audit does not assign an empirically unsupported probability of correctness.
 
-Canonical object:
+## Completed mathematical and computational checks
 
-```text
-100316dcf37b1f424cf93df9e36ab539a3e97c3fdb05c87d641fd181bffd6298  Erdos506.zip
-```
+| Component | Completed verification | Scope and limitation |
+|---|---|---|
+| Twelve-point local repair | 120 candidate rows, 97 allowable rows, 23 excluded rows, all 514 negative rooted jobs; exact real witness for the formerly omitted row | Local allowable witnesses concern pseudolines; Euclidean realizability is claimed only where separately proved |
+| Twelve-point complete lower bound | All 920 initial profiles; exact reduction 920 → 42 → 13 → 2; fresh B65/B66 terminals | Uses the explicitly stated Melchior, Langer, and Cuntz inputs and reproduced elementary exclusions |
+| Twelve-point terminals | B65 carrier intersections, 360 chord partitions, four orbits, 36 gluings, line layers, and an independent positive quartic identity; B66 31,923 families and all 74 completions checked | The invalid fixed-order engines are not called |
+| Twelve-point equality | Exact rational construction: 12 distinct points, 51 proper circles, five rich lines | Exact arithmetic, not floating-point sampling |
+| Corrected historical n12 frontier | All 39 tables regenerated: 37,850 vectors; 37,324 excluded by the restored-centre budget and 526 by the residue inequality | Additional compatibility coverage; the main proof no longer assumes that old frontier reduction |
+| Independent Lean mathematics | Canonical exact theorem for every n ≥ 4, separately written literal Euclidean formula, n12 lower bound and restored-centre inequality, n14 lower bound 73, count bridge and constructions | Standard transitive axioms only; not a formal verification of the Python/C++ archive |
+| Eight and nine points | Independent exact eight-point construction count; fresh nine-point branches in the initial full run | See raw initial-run and independent-geometry evidence |
+| Ten points | All 61 AA and 61 AB canonical WASM cases completed: 40 AA in the first run, then 21 AA plus 61 AB in the recorded continuation; source hashes and all 82 continuation CNF hashes retained | Computational UNSAT replay; no new independent SAT proof-certificate checker is claimed |
+| Eleven points | Fresh execution of all three canonical phases: B48–B53, B54–B55, B56 | Exact package replay, together with the independent formal statement |
+| Thirteen points | B80, B81, B82 retained-certificate/source checks; B83 audit with fresh small enumeration and exact projective terminal checks | The original billion-node searches were not all regenerated; this is not a fresh exhaustive replay of every exploratory search |
+| Fourteen-point old computation | Its old extended runner was reproduced, then shown to be noncertifying; positive pseudoline trace independently checked | Old PASS log is retained only as historical execution evidence; the trace is not asserted to be straight-line realizable |
+| Fifteen points | Fresh five-phase independent runner; real-data replay after orbit-reader hardening; missing/empty/truncated/malformed inputs rejected | Enumeration unchanged; exact expected orbit counts enforced |
+| Sixteen and all n ≥ 17 | Canonical exact verification and independent algebra/dual checks | Analytic proof inputs and independent Lean endpoint are distinguished from finite computation |
 
-## Pre-publication fail-closed gate
+The first full predecessor run was deliberately interrupted to prioritize the proof defects and formal verification. Its outputs are preserved, and later continuation runs are separately identified. This report does not misdescribe a collection of completed component checks as one uninterrupted new invocation of the old full dispatcher.
 
-Attempt 1 of [workflow run 32986694903](https://github.com/DenisUkranian/erdos-506-circles/actions/runs/32986694903), at commit `0fecffaecd3a53999aaef1b8a23a4665088af938`, passed:
+## Independent formal evidence
 
-- deterministic preliminary, CAS-vendor, and final archive builds;
-- preservation of executable bits for all shell runners;
-- offline checks of the vendored SAT and symbolic-computation dependencies;
-- ZIP and manifest integrity checks;
-- `ERDOS506_QUICK_AUDIT=PASSED`;
-- `ERDOS506_V102_AUDIT=PASSED`;
-- `ERDOS506_FULL_REPLAY=PASSED`;
-- all 61 AA and 61 AB branches for `n=10`;
-- the complete `n=12` package;
-- active `n=13` packages for `B=80,81,82,83`;
-- the extended `n=14` replay, including all 286 labelled placements;
-- negative fail-closed tests using intentionally damaged archives;
-- preparation of the final asset set.
+Source: Rafał Wrona, `rafalwronapl/erdos506-review-package-2026-08-16`, commit `f647646e77e48c10cf7928d5203214b520537506`.
 
-The run's GitHub Release API step then failed with HTTP 403 because the workflow token lacked the required workflow-file permission. The overall workflow is therefore correctly marked as failed, and its public-download step was skipped. This publication-API failure occurred after, and was separate from, all proof and asset checks. Release `v1.0.2` was subsequently published manually from those exact prepared assets.
+Toolchain: Lean 4.30.0. Mathlib: `c5ea00351c28e24afc9f0f84379aa41082b1188f`. The reproduction script checks the pinned dependency revisions and exact allowed source changes. The eight changed upstream files differ only in imports; original theorem statements and proof bodies are byte-checked against the frozen Git objects.
 
-## Public release verification
-
-All nine uploaded assets are present. Each public GitHub API asset digest matches the asset's frozen pre-publication expected SHA-256. The released checksum manifest itself has SHA-256:
+The full Canonical build completed successfully, followed by the literal real-plane theorem and explicit n12/n14 wrappers. The portable reproduction CLI was then run successfully against the original source and the prepared isolated worktree. Eleven requested transitive axiom reports were checked, containing only:
 
 ```text
-e369239642db5cafb354b9a7f95cfa7b427e1ff92526510ab8cf0873751dae20  ASSET_SHA256SUMS.txt
+propext
+Classical.choice
+Quot.sound
 ```
 
-The manifest intentionally lists the other eight uploaded assets; it cannot include its own checksum without changing itself.
+The endpoint concerns actual finite subsets of `EuclideanSpace ℝ (Fin 2)`, Mathlib collinearity and cosphericity, positive-radius spheres containing at least three selected points, and the least possible count. The numerical expression is written independently in the audit wrapper. There is no `sorryAx`, finite-case solver-result assumption, or geometric-principle callback left in the final theorem's hypotheses.
 
-The exact frozen upload bytes identified by those digests were freshly unpacked and passed the quick and v1.0.2 structural audits. A direct post-publication browser download was blocked by the execution environment, so this report does not claim an independent consumer-side byte-download replay.
+`verification/lean/STATUS.json`, the source/patch manifests, successful raw logs, and live replay script record the exact formal scope. The optional additional `leanchecker --fresh` environment replay has its own status there and is not conflated with the successful build and axiom checks. It uses the same Lean kernel; it is not an independent kernel implementation.
 
-## External focused delta cross-check
+The formal proof belongs to its separately credited author. Its correctness does not retrospectively validate the defective computational model or certify every sentence of this manuscript. Human review of the intended statement and its relation to the formal definitions remains relevant.
 
-On 29 August 2026, Rafał Wrona published a [narrow delta cross-check](https://github.com/DenisUkranian/erdos-506-circles/issues/5#issuecomment-5461694383) against tag `v1.0.2`, commit `0fecffaecd3a53999aaef1b8a23a4665088af938`, and the canonical archive SHA-256 `100316dcf37b1f424cf93df9e36ab539a3e97c3fdb05c87d641fd181bffd6298`.
+## Failure-handling checks
 
-The report confirms, at its stated scope:
+The supported n12 path cannot issue its complete theorem marker from a frontier-only run. Retired fixed-order engines stop as noncertifying. The three old n14 proof entry points stop with exit code 64. The full archive dispatcher requires a real Lean invocation with a successful exit and current exact success marker; it rejects missing source, failure, or marker omission. Optimized Python execution is rejected by the supported integrity/proof entrypoints.
 
-- the vendored `cadical-wasm@0.1.2` environment and all 61 AA plus 61 AB `n=10` branches completed offline;
-- the unmodified `v1.0.2` `n=14` runner completed the 86 sigma-one regenerations, `B=96`, and all 286 labelled placements;
-- the active `n=13` path consistently uses `B80..B83`, with the older WIP material historical and inactive;
-- no statement-equivalence gap was identified in the count-preservation bridge under the explicit exact-triple-partition lemma.
+The n14 quota process wrapper rejects `/bin/false`, timeout, unknown/malformed output, and unresolved results. This fixes process handling without claiming to repair its separate mathematical coverage gap. The n15 input reader checks file presence, parse completeness, uniqueness, index range, family size, and exact orbit counts. The actual data pass and negative controls fail.
 
-The reviewer explicitly characterizes this as a replay and focused packaging/semantics cross-check, not a new independent audit of the entire proof. The full Euclidean-to-abstract encoding is not packaged as a single standalone Lean theorem.
+See [`verification/audit/`](verification/audit/) for raw execution and regression records. In particular, `remaining/n14_extended.log` is expressly noncertifying despite its old printed marker.
 
-## Manuscript-artifact boundary
+## Packaging, documents, and publication
 
-The manuscript PDFs and source ZIPs in `v1.0.2` are byte-identical to their `v1.0.0` counterparts. Their embedded release text therefore still identifies the historical `v1.0.0` archive and checksum. The `v1.0.2` release notes, checksum manifest, and repository metadata identify the corrected canonical verification object. Updating the embedded manuscript text would require rebuilt manuscript assets in a future release.
+Two independent builds of the corrected archive were byte-identical: 14,134,351 bytes with the SHA-256 above. The final bytes passed the repository quick check, v1.0.2 compatibility audit, v1.0.3 structural/negative-control audit, nested manifests, and executable-mode checks. The formal verifier extracted from those exact bytes was actually invoked against the pinned source and validated worktree; it returned exit 0 and the live formal success marker. Its successful transcript and full validation record are in `verification/audit/packaging/`. Final packaged n12 and strict-input n15 runs are recorded in `verification/audit/final-package/`.
 
-The top-level README in the immutable `v1.0.2` tag snapshot likewise retains the historical `v1.0.0` release link and checksum because the repository metadata were synchronized after tag creation. The published tag is intentionally not retargeted. This is a tag-level metadata limitation, not a change to the verified archive or its checksum.
+The manuscript and supplement retain their existing titles and paths. Their new PDFs are compiled from the corrected sources and visually inspected page by page; actual engine, page counts, and checksums are in [SOURCE_BUILD_AUDIT.md](SOURCE_BUILD_AUDIT.md). The deterministic source ZIPs and reviewed PDF bytes are identified by [ASSET_SHA256SUMS.txt](ASSET_SHA256SUMS.txt).
 
-## Status boundary
+The publication workflow rebuilds and authenticates the archive and source ZIPs, reruns quick/structural checks and the corrected n12 proof, publishes the new version without overwriting historical assets, then downloads the new public assets and compares every byte checksum. Its successful result is recorded separately from the mathematical audit. [PUBLICATION_STATUS.md](PUBLICATION_STATUS.md) describes that boundary.
 
-This is a public computer-assisted preprint and reproducible exact verification package. It is not a proof-assistant formalization and has not undergone journal peer review. Independent mathematical review, literature and priority assessment, and clean-room reimplementation remain invited.
+All previous repository paths remain in place; the removed nested `__pycache__` object was a generated Python cache, not a source or proof file. Historical release tags and asset bytes retain their original values and receive a correction notice. The [predecessor release audit](verification/audit/historical/FINAL_RELEASE_AUDIT_v102.md) remains a historical document and is superseded where the errata identify proof defects.

@@ -1,0 +1,139 @@
+{
+  "status": "PASSED",
+  "started_utc": "2026-11-30T18:02:44.387076+00:00",
+  "steps": [
+    {
+      "name": "run_phase_1_B48_B53",
+      "command": [
+        "bash",
+        "run_phase_1_B48_B53.sh"
+      ],
+      "cwd": "/workspace/scratch/29bd2341b9b2/repair506/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=11/01_COMPLETE_WORKING_PACKAGE",
+      "status": "PASSED",
+      "returncode": 0,
+      "elapsed_seconds": 53.704,
+      "marker_found": true
+    },
+    {
+      "name": "run_phase_2_B54_B55",
+      "command": [
+        "bash",
+        "run_phase_2_B54_B55.sh"
+      ],
+      "cwd": "/workspace/scratch/29bd2341b9b2/repair506/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=11/01_COMPLETE_WORKING_PACKAGE",
+      "status": "PASSED",
+      "returncode": 0,
+      "elapsed_seconds": 170.271,
+      "marker_found": true
+    },
+    {
+      "name": "run_phase_3_B56",
+      "command": [
+        "bash",
+        "run_phase_3_B56.sh"
+      ],
+      "cwd": "/workspace/scratch/29bd2341b9b2/repair506/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=11/01_COMPLETE_WORKING_PACKAGE",
+      "status": "PASSED",
+      "returncode": 0,
+      "elapsed_seconds": 96.335,
+      "marker_found": true
+    },
+    {
+      "name": "n14_extended",
+      "command": [
+        "bash",
+        "run_extended_final_n14.sh"
+      ],
+      "cwd": "/workspace/scratch/29bd2341b9b2/repair506/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=14/01_COMPLETE_WORKING_PACKAGE",
+      "status": "PASSED",
+      "returncode": 0,
+      "elapsed_seconds": 522.483,
+      "marker_found": true
+    },
+    {
+      "name": "n15_independent",
+      "command": [
+        "bash",
+        "run_independent_proof.sh"
+      ],
+      "cwd": "/workspace/scratch/29bd2341b9b2/repair506/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=15/01_COMPLETE_WORKING_PACKAGE",
+      "status": "PASSED",
+      "returncode": 0,
+      "elapsed_seconds": 123.684,
+      "marker_found": true
+    },
+    {
+      "name": "n16_exact",
+      "command": [
+        "python3",
+        "verify_erdos506_f16_99.py"
+      ],
+      "cwd": "/workspace/scratch/29bd2341b9b2/repair506/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=16/01_REVIEW_READY_PACKAGE",
+      "status": "PASSED",
+      "returncode": 0,
+      "elapsed_seconds": 0.031,
+      "marker_found": true
+    },
+    {
+      "name": "n17_uniform",
+      "command": [
+        "python3",
+        "verify_erdos506_global_n_ge_17.py"
+      ],
+      "cwd": "/workspace/scratch/29bd2341b9b2/repair506/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=17_and_above/01_REVIEW_READY_PACKAGE",
+      "status": "PASSED",
+      "returncode": 0,
+      "elapsed_seconds": 0.501,
+      "marker_found": true
+    },
+    {
+      "name": "B80",
+      "command": [
+        "bash",
+        "run_v76_audit.sh"
+      ],
+      "cwd": "/workspace/scratch/29bd2341b9b2/computation506/nested/B80/Erdos506_N13_B80_COMPLETE_2026-08-21_v76",
+      "status": "PASSED",
+      "returncode": 0,
+      "elapsed_seconds": 0.506,
+      "marker_found": true
+    },
+    {
+      "name": "B81",
+      "command": [
+        "python3",
+        "verify_v75.py"
+      ],
+      "cwd": "/workspace/scratch/29bd2341b9b2/computation506/nested/B81/Erdos506_N13_B81_COMPLETE_2026-08-21_v75",
+      "status": "PASSED",
+      "returncode": 0,
+      "elapsed_seconds": 0.243,
+      "marker_found": true
+    },
+    {
+      "name": "B82",
+      "command": [
+        "python3",
+        "verify_v74.py"
+      ],
+      "cwd": "/workspace/scratch/29bd2341b9b2/computation506/nested/B82/Erdos506_N13_B82_COMPLETE_2026-08-21_v74",
+      "status": "PASSED",
+      "returncode": 0,
+      "elapsed_seconds": 5.679,
+      "marker_found": true
+    },
+    {
+      "name": "B83",
+      "command": [
+        "bash",
+        "run_B83_complete_audit.sh"
+      ],
+      "cwd": "/workspace/scratch/29bd2341b9b2/computation506/nested/B83/Erdos506_N13_B83_COMPLETE_2026-08-20_v65",
+      "status": "PASSED",
+      "returncode": 0,
+      "elapsed_seconds": 31.106,
+      "marker_found": true
+    }
+  ],
+  "finished_utc": "2026-11-30T18:19:28.940984+00:00"
+}

@@ -1,0 +1,6 @@
+import Erdos506.Audit.N12Euclidean
+#check @IndependentN12.euclidean_lower_bound
+#print axioms Erdos506.Audit.n12_circleCount_ge_fifty_one
+#print axioms IndependentN12.numCircles_pointSet_eq_circleCount
+#print axioms IndependentN12.euclidean_lower_bound
+#print axioms Erdos506.Audit.n12_restored_kappa_nonnegative

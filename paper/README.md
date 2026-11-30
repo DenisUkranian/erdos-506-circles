@@ -1,37 +1,25 @@
 # Paper files
 
-Complete editable sources:
+The manuscript title and existing source paths are unchanged:
 
-- `main.tex` with the manuscript sections in `main-sections/`;
+- `main.tex`, with sections in `main-sections/`;
 - `supplement.tex`, the computational supplement and verification manual;
 - `references.bib`, machine-readable bibliography metadata.
 
-The following compiled files are distributed with GitHub Release [`v1.0.2`](https://github.com/DenisUkranian/erdos-506-circles/releases/tag/v1.0.2):
+The corrected [v1.0.3 release](https://github.com/DenisUkranian/erdos-506-circles/releases/tag/v1.0.3) keeps the asset names `erdos506_preprint.pdf`, `erdos506_computational_supplement.pdf`, `arxiv-source.zip`, and `supplement-source.zip`. Both documents now explain the twelve-point replacement proof, withdrawal of the old fourteen-point certificate, and independent formal proof. Historical release assets are preserved with their original bytes.
 
-- `erdos506_preprint.pdf`;
-- `erdos506_computational_supplement.pdf`;
-- `arxiv-source.zip`;
-- `supplement-source.zip`.
+The current proof archive is `Erdos506.zip`, SHA-256 `851dbe38d070b2df1f877a4409eefb5a2933d586a7fa8511f58083c9851536fd`. See [SOURCE_BUILD_AUDIT.md](../SOURCE_BUILD_AUDIT.md) for the actual PDF build and visual checks.
 
-These four manuscript assets are byte-identical to their `v1.0.0` counterparts and therefore retain historical `v1.0.0` release text and checksum references internally. The corrected canonical verification object is `Erdos506.zip` from `v1.0.2`, SHA-256 `100316dcf37b1f424cf93df9e36ab539a3e97c3fdb05c87d641fd181bffd6298`.
+## Reproducing source ZIPs
 
-Current release-asset checksums are recorded in `../ASSET_SHA256SUMS.txt`. Any update to the embedded manuscript release text requires rebuilding and publishing new manuscript assets in a future release.
-
-## Reproducing the manuscript source archives
-
-The published `arxiv-source.zip` was built from the manuscript text at [commit `ea1ba88`](https://github.com/DenisUkranian/erdos-506-circles/tree/ea1ba88c60387c3c61df681e9ebb7ef91be563e6). The editable manuscript on `main` includes one subsequent [clarification in the proof of the generalized-circle lemma](https://github.com/DenisUkranian/erdos-506-circles/commit/41a9e72dd3d9515ea7763abb84ed87e56ae4b1e6) that a line and a circle meet in at most two points. The supplement source is identical in both versions.
-
-From the repository root, these commands reconstruct both released ZIPs and compare them with the published checksums.
+From the repository root:
 
 ```bash
-set -eu
-build_dir=$(mktemp -d)
-git archive ea1ba88c60387c3c61df681e9ebb7ef91be563e6 paper | tar -x -C "$build_dir"
-paper_dir="$build_dir/paper"
-python3 tools/make_deterministic_zip.py --base "$paper_dir" --output "$build_dir/arxiv-source.zip" \
-  "$paper_dir/main.tex" "$paper_dir/main-sections" "$paper_dir/references.bib"
-python3 tools/make_deterministic_zip.py --base "$paper_dir" --output "$build_dir/supplement-source.zip" \
-  "$paper_dir/supplement.tex"
-awk '$2 == "arxiv-source.zip" || $2 == "supplement-source.zip"' ASSET_SHA256SUMS.txt > "$build_dir/source-sha256sums.txt"
-(cd "$build_dir" && sha256sum -c source-sha256sums.txt)
+python3 tools/make_deterministic_zip.py --base paper \
+  --output /tmp/arxiv-source.zip \
+  paper/main.tex paper/main-sections paper/references.bib
+python3 tools/make_deterministic_zip.py --base paper \
+  --output /tmp/supplement-source.zip paper/supplement.tex
 ```
+
+Compare with the corresponding entries of [ASSET_SHA256SUMS.txt](../ASSET_SHA256SUMS.txt). Compile the sources using a TeX installation with the standard packages named in their preambles; repeat until references are stable. PDF bytes can depend on the TeX installation, so source reproducibility and the published PDF checksums are stated separately.

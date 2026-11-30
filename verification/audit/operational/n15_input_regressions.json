@@ -1,0 +1,25 @@
+[
+  {
+    "case": "actual_13_orbits",
+    "returncode": 0,
+    "passed": true
+  },
+  {
+    "case": "missing",
+    "returncode": 6,
+    "stderr": "ERROR: cannot open required orbit file ./h6_D0_t17_orbit_reps.txt\n",
+    "rejected": true
+  },
+  {
+    "case": "empty",
+    "returncode": 6,
+    "stderr": "ERROR: incomplete orbit file ./h6_D0_t17_orbit_reps.txt, expected 1, read 0\n",
+    "rejected": true
+  },
+  {
+    "case": "truncated",
+    "returncode": 6,
+    "stderr": "ERROR: incomplete orbit file ./h6_D0_t16_orbit_reps.txt, expected 2, read 1\n",
+    "rejected": true
+  }
+]

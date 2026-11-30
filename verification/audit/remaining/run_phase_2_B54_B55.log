@@ -1,0 +1,81 @@
+m=9 seq=55544444433 defect=0 candidates_after_fixed=281
+nodes=1278481 leaves=64800 degreeLeaves=64800 packtests=64800 result=UNSAT
+Erdos506 n=11 B54 high5 m=9 seq=0: PASSED
+m=9 seq=55444444443 defect=1 candidates_after_fixed=281
+nodes=4171483 leaves=0 degreeLeaves=0 packtests=0 result=UNSAT
+Erdos506 n=11 B54 high5 m=9 seq=1: PASSED
+m=9 seq=54444444444 defect=2 candidates_after_fixed=281
+nodes=13536477 leaves=0 degreeLeaves=0 packtests=0 result=UNSAT
+Erdos506 n=11 B54 high5 m=9 seq=2: PASSED
+m=8 seq=55444333333 defect=0 candidates_after_fixed=281
+nodes=1213681 leaves=172800 degreeLeaves=57600 packtests=57600 result=UNSAT
+Erdos506 n=11 B54 high5 m=8 seq=0: PASSED
+m=8 seq=54444443332 defect=0 candidates_after_fixed=281
+nodes=1213681 leaves=172800 degreeLeaves=115200 packtests=115200 result=UNSAT
+Erdos506 n=11 B54 high5 m=8 seq=1: PASSED
+m=8 seq=54444433333 defect=1 candidates_after_fixed=281
+nodes=4119804 leaves=0 degreeLeaves=0 packtests=0 result=UNSAT
+Erdos506 n=11 B54 high5 m=8 seq=2: PASSED
+m=8 seq=44444444422 defect=0 candidates_after_fixed=281
+nodes=834241 leaves=0 degreeLeaves=0 packtests=0 result=UNSAT
+Erdos506 n=11 B54 high5 m=8 seq=3: PASSED
+m=8 seq=44444444332 defect=1 candidates_after_fixed=281
+nodes=3740364 leaves=0 degreeLeaves=0 packtests=0 result=UNSAT
+Erdos506 n=11 B54 high5 m=8 seq=4: PASSED
+m=8 seq=44444443333 defect=2 candidates_after_fixed=281
+nodes=13139498 leaves=345600 degreeLeaves=345600 packtests=345600 result=UNSAT
+Erdos506 n=11 B54 high5 m=8 seq=5: PASSED
+A common-core factor identity: PASSED
+C0 Bezout unit certificate: PASSED
+C1 two-factor branch reduction: PASSED
+C2 collision factor: PASSED
+Erdos #506 n=11 B=54 M5 A/C projective terminals: PASSED
+D0 rich-line cascade: PASSED
+metric minor 1 => H=0: PASSED
+H+K => J=b^2-3b+1=0: PASSED
+metric minor 2 + H+J => F=2ab-a-b=0: PASSED
+F+J => a=b-2; H=>c=b; B0=(b-1)^2 J=0: CONTRADICTION
+Erdos #506 n=11 B=54 M5 profile-D class D0 terminal: PASSED
+seconds= 2.206
+D2 line cascade => P=R=0: PASSED
+P-R = -2*b*r*(b-1)*(c-1)*(r-1) != 0 by distinctness
+Erdos #506 n=11 B=54 M5 profile-D class D2 terminal: PASSED
+seconds= 0.49
+D1 concurrency terminal: PASSED (P=xQ-1)
+D4 concurrency terminal: PASSED
+D5 concurrency terminal: PASSED
+D6 concurrency terminal: PASSED
+D7 concurrency terminal: PASSED
+D3 radical-center incidence terminal: PASSED
+Erdos #506 n=11 B=54 M5 remaining D radical-center terminals: PASSED
+seconds= 0.217
+orbit=8 slack=3 result=UNSAT profile=-1 targets=286 nodes=1255442 leaves=60 linechecks=420 sec=1.75159
+orbit=9 slack=3 result=UNSAT profile=-1 targets=286 nodes=27830676 leaves=72 linechecks=504 sec=28.0903
+orbit=10 slack=2 result=UNSAT profile=-1 targets=66 nodes=7014050 leaves=119 linechecks=833 sec=7.40645
+orbit=11 slack=3 result=UNSAT profile=-1 targets=286 nodes=1931835 leaves=64 linechecks=448 sec=2.28157
+orbit=0 slack=1 result=UNSAT profile=-1 targets=11 nodes=27622317 leaves=0 linechecks=0 sec=23.6964
+orbit=1 slack=1 result=UNSAT profile=-1 targets=11 nodes=46883 leaves=0 linechecks=0 sec=0.119035
+orbit=2 slack=1 result=UNSAT profile=-1 targets=11 nodes=176631 leaves=0 linechecks=0 sec=0.148932
+orbit=4 slack=1 result=UNSAT profile=-1 targets=11 nodes=147469 leaves=0 linechecks=0 sec=0.234166
+orbit=5 slack=1 result=UNSAT profile=-1 targets=11 nodes=8920285 leaves=0 linechecks=0 sec=11.1025
+orbit=6 slack=1 result=UNSAT profile=-1 targets=11 nodes=2176306 leaves=0 linechecks=0 sec=2.75288
+orbit=3 slack=1 result=UNSAT profile=-1 targets=1 nodes=27170398 leaves=0 linechecks=0 sec=20.0536
+H6 labelled partial Latin systems = 2412
+H7 labelled partial Latin systems = 756
+H6 symmetry orbits = 7
+H7-completion orbit counts per H6 orbit = [26, 46, 97, 81, 101, 9, 24]
+total (H6,H7) pair orbits = 384
+residual 4-block candidate histogram = {42: 82, 43: 93, 44: 117, 45: 57, 46: 27, 47: 4, 48: 4}
+exact residual DFS states = 72184 max per orbit = 520
+surviving residual 15-block completions = 0
+Erdos #506 n=11 B=54 M3 orbit3 common-deficit terminal: PASSED
+B=55 arithmetic profiles = 11
+after local inversion DP = 8
+two-6-block cross moments = {(29, 24, 0, 2): (0, 0), (31, 21, 1, 2): (5, 4), (33, 18, 2, 2): (10, 8), (35, 15, 3, 2): (15, 12), (37, 12, 4, 2): (20, 16), (39, 9, 5, 2): (25, 20), (41, 6, 6, 2): (30, 26), (43, 3, 7, 2): (1000000000, 1000000000)}
+5-block equality family maximum = 2
+fixed-support target-clique census = {'P0_r1': (100, 24, 24996), 'P0_r2': (116, 24, 12538), 'P1': (75, 21, 318), 'P2_share1': (42, 18, 1)}
+P2_disjoint 4-block candidates = 34 exact 18-cliques = 8
+allowed line profiles = [(15, 0, 0, 0), (16, 0, 0, 0), (14, 1, 0, 0)]
+all 8 final completions fail the rich-line budget
+Erdos #506 n=11 full B=55 terminal: PASSED
+PHASE 2 PASSED (see notes 09 and 11 for the explicit projective terminals)

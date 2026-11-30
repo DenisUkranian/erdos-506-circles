@@ -1,0 +1,574 @@
+{
+  "source_sha256": "27ebb3e68952831f26fbbadd36a843b24e8754cd8930db3392509ebbad1519ca",
+  "original_selftest_masks": [
+    7,
+    1792,
+    112,
+    73,
+    1168,
+    1057,
+    1034,
+    162,
+    1092,
+    529,
+    274,
+    552,
+    644,
+    292,
+    448,
+    28
+  ],
+  "old_to_new_labels": [
+    2,
+    0,
+    6,
+    3,
+    7,
+    8,
+    10,
+    4,
+    5,
+    1,
+    9
+  ],
+  "relabelled_star_masks": [
+    69,
+    546,
+    1408,
+    1036,
+    656,
+    772,
+    521,
+    273,
+    1600,
+    134,
+    161,
+    266,
+    82,
+    352,
+    1072,
+    200
+  ],
+  "satisfies_all_enumerated_star_constraints": true,
+  "unmodified_checker_original": true,
+  "unmodified_checker_relabelled": false,
+  "independent_valid_allowable_witness": true,
+  "initial_order": [
+    2,
+    0,
+    6,
+    3,
+    7,
+    8,
+    10,
+    4,
+    5,
+    1,
+    9
+  ],
+  "event_masks": [
+    69,
+    546,
+    1408,
+    1036,
+    656,
+    772,
+    20,
+    134,
+    36,
+    1025,
+    521,
+    273,
+    1600,
+    3,
+    161,
+    24,
+    266,
+    82,
+    40,
+    352,
+    200,
+    1026,
+    1072
+  ],
+  "steps": [
+    {
+      "vertices": [
+        0,
+        2,
+        6
+      ],
+      "position": 0,
+      "order_after": [
+        6,
+        0,
+        2,
+        3,
+        7,
+        8,
+        10,
+        4,
+        5,
+        1,
+        9
+      ]
+    },
+    {
+      "vertices": [
+        1,
+        5,
+        9
+      ],
+      "position": 8,
+      "order_after": [
+        6,
+        0,
+        2,
+        3,
+        7,
+        8,
+        10,
+        4,
+        9,
+        1,
+        5
+      ]
+    },
+    {
+      "vertices": [
+        7,
+        8,
+        10
+      ],
+      "position": 4,
+      "order_after": [
+        6,
+        0,
+        2,
+        3,
+        10,
+        8,
+        7,
+        4,
+        9,
+        1,
+        5
+      ]
+    },
+    {
+      "vertices": [
+        2,
+        3,
+        10
+      ],
+      "position": 2,
+      "order_after": [
+        6,
+        0,
+        10,
+        3,
+        2,
+        8,
+        7,
+        4,
+        9,
+        1,
+        5
+      ]
+    },
+    {
+      "vertices": [
+        4,
+        7,
+        9
+      ],
+      "position": 6,
+      "order_after": [
+        6,
+        0,
+        10,
+        3,
+        2,
+        8,
+        9,
+        4,
+        7,
+        1,
+        5
+      ]
+    },
+    {
+      "vertices": [
+        2,
+        8,
+        9
+      ],
+      "position": 4,
+      "order_after": [
+        6,
+        0,
+        10,
+        3,
+        9,
+        8,
+        2,
+        4,
+        7,
+        1,
+        5
+      ]
+    },
+    {
+      "vertices": [
+        2,
+        4
+      ],
+      "position": 6,
+      "order_after": [
+        6,
+        0,
+        10,
+        3,
+        9,
+        8,
+        4,
+        2,
+        7,
+        1,
+        5
+      ]
+    },
+    {
+      "vertices": [
+        1,
+        2,
+        7
+      ],
+      "position": 7,
+      "order_after": [
+        6,
+        0,
+        10,
+        3,
+        9,
+        8,
+        4,
+        1,
+        7,
+        2,
+        5
+      ]
+    },
+    {
+      "vertices": [
+        2,
+        5
+      ],
+      "position": 9,
+      "order_after": [
+        6,
+        0,
+        10,
+        3,
+        9,
+        8,
+        4,
+        1,
+        7,
+        5,
+        2
+      ]
+    },
+    {
+      "vertices": [
+        0,
+        10
+      ],
+      "position": 1,
+      "order_after": [
+        6,
+        10,
+        0,
+        3,
+        9,
+        8,
+        4,
+        1,
+        7,
+        5,
+        2
+      ]
+    },
+    {
+      "vertices": [
+        0,
+        3,
+        9
+      ],
+      "position": 2,
+      "order_after": [
+        6,
+        10,
+        9,
+        3,
+        0,
+        8,
+        4,
+        1,
+        7,
+        5,
+        2
+      ]
+    },
+    {
+      "vertices": [
+        0,
+        4,
+        8
+      ],
+      "position": 4,
+      "order_after": [
+        6,
+        10,
+        9,
+        3,
+        4,
+        8,
+        0,
+        1,
+        7,
+        5,
+        2
+      ]
+    },
+    {
+      "vertices": [
+        6,
+        9,
+        10
+      ],
+      "position": 0,
+      "order_after": [
+        9,
+        10,
+        6,
+        3,
+        4,
+        8,
+        0,
+        1,
+        7,
+        5,
+        2
+      ]
+    },
+    {
+      "vertices": [
+        0,
+        1
+      ],
+      "position": 6,
+      "order_after": [
+        9,
+        10,
+        6,
+        3,
+        4,
+        8,
+        1,
+        0,
+        7,
+        5,
+        2
+      ]
+    },
+    {
+      "vertices": [
+        0,
+        5,
+        7
+      ],
+      "position": 7,
+      "order_after": [
+        9,
+        10,
+        6,
+        3,
+        4,
+        8,
+        1,
+        5,
+        7,
+        0,
+        2
+      ]
+    },
+    {
+      "vertices": [
+        3,
+        4
+      ],
+      "position": 3,
+      "order_after": [
+        9,
+        10,
+        6,
+        4,
+        3,
+        8,
+        1,
+        5,
+        7,
+        0,
+        2
+      ]
+    },
+    {
+      "vertices": [
+        1,
+        3,
+        8
+      ],
+      "position": 4,
+      "order_after": [
+        9,
+        10,
+        6,
+        4,
+        1,
+        8,
+        3,
+        5,
+        7,
+        0,
+        2
+      ]
+    },
+    {
+      "vertices": [
+        1,
+        4,
+        6
+      ],
+      "position": 2,
+      "order_after": [
+        9,
+        10,
+        1,
+        4,
+        6,
+        8,
+        3,
+        5,
+        7,
+        0,
+        2
+      ]
+    },
+    {
+      "vertices": [
+        3,
+        5
+      ],
+      "position": 6,
+      "order_after": [
+        9,
+        10,
+        1,
+        4,
+        6,
+        8,
+        5,
+        3,
+        7,
+        0,
+        2
+      ]
+    },
+    {
+      "vertices": [
+        5,
+        6,
+        8
+      ],
+      "position": 4,
+      "order_after": [
+        9,
+        10,
+        1,
+        4,
+        5,
+        8,
+        6,
+        3,
+        7,
+        0,
+        2
+      ]
+    },
+    {
+      "vertices": [
+        3,
+        6,
+        7
+      ],
+      "position": 6,
+      "order_after": [
+        9,
+        10,
+        1,
+        4,
+        5,
+        8,
+        7,
+        3,
+        6,
+        0,
+        2
+      ]
+    },
+    {
+      "vertices": [
+        1,
+        10
+      ],
+      "position": 1,
+      "order_after": [
+        9,
+        1,
+        10,
+        4,
+        5,
+        8,
+        7,
+        3,
+        6,
+        0,
+        2
+      ]
+    },
+    {
+      "vertices": [
+        4,
+        5,
+        10
+      ],
+      "position": 2,
+      "order_after": [
+        9,
+        1,
+        5,
+        4,
+        10,
+        8,
+        7,
+        3,
+        6,
+        0,
+        2
+      ]
+    }
+  ],
+  "each_pair_crossed_once": 55,
+  "scope": "False-negative combinatorial terminal; not a 12-point Euclidean counterexample with fewer than 51 circles."
+}

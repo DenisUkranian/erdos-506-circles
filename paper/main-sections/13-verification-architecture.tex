@@ -1,24 +1,39 @@
 \section{Verification architecture}
 
-The canonical release is a compact nested archive rather than a dependency on an online service.  Its outer command is
+The release preserves the nested computational archive and adds a pinned
+formal replay.  The principal commands are
 \begin{verbatim}
-python3 verify.py          # quick integrity and retained-certificate audit
-python3 verify.py --full   # compile and replay all proof packages
+python3 verify.py
+python3 verify_v102.py
+python3 verify_v103.py
+python3 verify.py --full --lean-source /path/to/lean-checkout
 \end{verbatim}
-The verification layers are:
-\begin{enumerate}
-\item SHA-256 of the canonical archive;
-\item outer and nested ZIP integrity;
-\item package-local SHA-256 manifests;
-\item exact retained-certificate audits;
-\item recompilation and full finite regeneration where supported;
-\item theorem-value consistency checks.
-\end{enumerate}
-The full clean replay terminates with
+The quick command checks integrity and the corrected twelve-point finite
+certificate.  It is not a fresh verification of every mathematical input.
+The historical filename \texttt{verify\_v102.py} remains a compatibility
+entry point for the packaging checks.
+
+The full command first requires the independently developed Lean source at
+the exact revision recorded in \texttt{formal/README.md}.  It checks the
+source and dependency pins, applies only the disclosed import changes in an
+isolated worktree, builds the canonical theorem and explicit Euclidean
+statements, and rejects any additional axiom.  It then executes the active
+computational packages, including all 122 ten-point SAT branches and the
+complete corrected twelve-point proof.  The withdrawn fourteen-point
+computational runner is not dispatched.  Some thirteen-point packages audit
+retained exact certificates and exhaustive-output ledgers rather than repeat
+all large exploratory searches.
+
+A successful full execution ends with
 \begin{verbatim}
 ERDOS506_FULL_REPLAY=PASSED
 \end{verbatim}
-and requires only Python 3.10 or newer, GNU C++20, Bash, \texttt{sha256sum}, and standard ZIP tools.  No network access is used.  Timeouts, crashes, missing files and missing terminal markers are fail-closed and never interpreted as impossibility.
-
-The canonical release deliberately omits superseded working packages in which timeouts or incomplete case matrices had once been misclassified.  This audit history is important: a computer-assisted proof is only as strong as its completeness accounting and its treatment of failed computation.
-
+It requires Python, GNU C++20, Bash, ZIP utilities, Lean 4.30.0 and the pinned
+Mathlib project.  Computational dependencies are vendored.  The Lean source,
+toolchain and dependencies must be prepared separately; after preparation the
+replay does not need network access.  The source pins, archive and nested
+manifests, exact finite inputs, and axiom audit identify the trust boundary.
+A timeout, crash, missing input or unresolved result is a failure, never an
+impossibility certificate.  Historical source paths and logs remain available
+with explicit status notices; their existence is not evidence for the
+corrected theorem.

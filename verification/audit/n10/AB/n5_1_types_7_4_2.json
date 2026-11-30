@@ -1,0 +1,22 @@
+{
+  "kind": "AB",
+  "name": "n5_1_types_7_4_2",
+  "ok": true,
+  "arguments": [
+    "--num-five-circles",
+    "1",
+    "--num-four-blocks",
+    "22",
+    "--num-four-lines",
+    "0",
+    "--num-lines",
+    "13",
+    "--line-type-counts",
+    "7",
+    "4",
+    "2"
+  ],
+  "elapsed_seconds": 5.037,
+  "solver_output": "status unsatisfiable\nelapsed_seconds 3.885\n",
+  "cnf_sha256": "e062c7da1e940f87267a85a74c1d6407115f2b4502723de61ac14e8ecdfd3175"
+}

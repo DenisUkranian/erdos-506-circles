@@ -1,0 +1,16 @@
+{
+  "archive_sha256": "851dbe38d070b2df1f877a4409eefb5a2933d586a7fa8511f58083c9851536fd",
+  "archive_bytes": 14134351,
+  "two_independent_builds_byte_identical": true,
+  "repository_quick_exit": 0,
+  "live_formal_from_packaged_copy_exit": 0,
+  "live_formal_marker": "ERDOS506_FORMAL_REPLAY=PASSED",
+  "full_monolithic_dispatcher_rerun_claimed": false,
+  "cross_runtime_determinism": {
+    "root_python": "3.12",
+    "root_zlib": "1.3.2",
+    "alternate_python": "3.13.5",
+    "alternate_zlib": "1.3.1",
+    "byte_identical": true
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "archive_sha256": "851dbe38d070b2df1f877a4409eefb5a2933d586a7fa8511f58083c9851536fd",
+  "archive_bytes": 14134351,
+  "archive": "/workspace/scratch/29bd2341b9b2/repair506/dist/Erdos506.zip",
+  "fresh_extraction": "/workspace/scratch/29bd2341b9b2/repair506/final-package-check",
+  "scope": "Fresh final-package n12 complete replay and all 13 guarded n15 orbit terminals only.",
+  "stages": [
+    {
+      "name": "n12_complete",
+      "status": "PASS",
+      "command": [
+        "bash",
+        "run_full.sh",
+        "--regenerate"
+      ],
+      "cwd": "/workspace/scratch/29bd2341b9b2/repair506/final-package-check/n12/Erdos506_n12",
+      "log": "n12_complete.log",
+      "returncode": 0,
+      "elapsed_seconds": 105.513,
+      "required_marker": "ERDOS506_N12_COMPLETE=PASSED f12=51 proof=restored_melchior_complete_domain",
+      "marker_found": true
+    },
+    {
+      "name": "n15_compile",
+      "status": "PASS",
+      "command": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "/workspace/scratch/29bd2341b9b2/repair506/final-package-check/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=15/01_COMPLETE_WORKING_PACKAGE/recovered_m6_full_independent/verify_h6_D0_all_five_orbit_terminals.cpp",
+        "-o",
+        "/workspace/scratch/29bd2341b9b2/repair506/final-package-check/n15_all_orbits"
+      ],
+      "cwd": "/workspace/scratch/29bd2341b9b2/repair506/final-package-check/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=15/01_COMPLETE_WORKING_PACKAGE/recovered_m6_full_independent",
+      "log": "n15_compile.log",
+      "returncode": 0,
+      "elapsed_seconds": 3.378,
+      "required_marker": null,
+      "marker_found": true
+    },
+    {
+      "name": "n15_all_13_orbits",
+      "status": "PASS",
+      "command": [
+        "/workspace/scratch/29bd2341b9b2/repair506/final-package-check/n15_all_orbits"
+      ],
+      "cwd": "/workspace/scratch/29bd2341b9b2/repair506/final-package-check/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=15/01_COMPLETE_WORKING_PACKAGE/recovered_m6_full_independent",
+      "log": "n15_all_13_orbits.log",
+      "returncode": 0,
+      "elapsed_seconds": 37.723,
+      "required_marker": "Erdos 506 h6 D0 all 13 five-family orbit terminals: PASSED",
+      "marker_found": true
+    }
+  ],
+  "nested_sha256": {
+    "n12.zip": "401ab2599215139e73853e7898ac0016c17b715d85b7be15201112d67296e13d",
+    "base.zip": "701659ae999fb6404d8624fb8a9d38a84d8faba6ccb583d24119357c28675d6a"
+  },
+  "n15_source_sha256": "c3da0d32c298f0751933521d0da9b03c785503f6a0fc8976c9d85ef93348c33e",
+  "n15": {
+    "status": "PASS",
+    "canonical_orbit_counts": {
+      "17": 1,
+      "16": 2,
+      "15": 1,
+      "14": 9
+    },
+    "total_orbits": 13,
+    "all_line32": 0,
+    "source_compiled_from_final_archive": true
+  },
+  "n12": {
+    "status": "PASS",
+    "phases": 9,
+    "frontier_only": false,
+    "historical_fixed_order_terminals_used": false
+  },
+  "elapsed_seconds": 106.43
+}

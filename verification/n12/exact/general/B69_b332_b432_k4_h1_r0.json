@@ -1,0 +1,15 @@
+{
+  "name": "B69_b332_b432_k4_h1_r0",
+  "cases": 10,
+  "profile": [
+    32,
+    32,
+    4,
+    1
+  ],
+  "status": "SUPERSEDED_NONCERTIFYING",
+  "returncode": 0,
+  "seconds": 0.0027446746826171875,
+  "historical_noncertifying": true,
+  "historical_status": "DONE"
+}

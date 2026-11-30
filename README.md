@@ -1,102 +1,84 @@
 # Erdős Problem 506 — minimum circles determined by planar points
 
-[![status](https://img.shields.io/badge/status-public%20preprint-blue)](#status)
-[![verification](https://img.shields.io/badge/verification-replayable-brightgreen)](#verification)
-[![release](https://img.shields.io/badge/release-v1.0.2-blue)](https://github.com/DenisUkranian/erdos-506-circles/releases/tag/v1.0.2)
+[![status](https://img.shields.io/badge/status-corrected%20public%20preprint-blue)](#status)
+[![verification](https://img.shields.io/badge/verification-exact%20replay%20%2B%20Lean-brightgreen)](#verification)
+[![release](https://img.shields.io/badge/release-v1.0.3-blue)](https://github.com/DenisUkranian/erdos-506-circles/releases/tag/v1.0.3)
 
 This repository accompanies the preprint **“The Minimum Number of Circles Determined by Planar Point Sets under the Elliott–Purdy–Smith Convention”** by **Denis Paliy** (Independent researcher, Kyiv, Ukraine).
 
-[Erdős Problem 506](https://www.erdosproblems.com/506) asks for the minimum number of distinct circles determined by triples of points when the points are neither all collinear nor all concyclic. A later paper by Stijn Cambie, Denis Paliy and Rafał Wrona gives short proofs for eight points and for every set size of at least fifteen. Reference [7] in that paper cites this repository’s verification archive. [Short Proofs for the Minimum Number of Determined Circles (arXiv:2610.18918)](https://arxiv.org/abs/2610.18918).
+**Correction dated 30 November 2026:** the audit found substantive defects in the previous twelve-point proof and the previous fourteen-point computational certificate. Version `v1.0.3` supplies a replacement twelve-point proof and withdraws the defective fourteen-point certificate from the active verification path. The mathematical values are unchanged. A separately authored full Lean proof by Rafał Wrona was compiled and checked against literal Euclidean statements. Read [ERRATA.md](ERRATA.md) for the errors, witnesses, repair, and verification boundaries.
+
+[Erdős Problem 506](https://www.erdosproblems.com/506) asks for the minimum number of distinct proper circles determined by triples of points when the points are neither all collinear nor all concyclic. The later paper by Stijn Cambie, Denis Paliy and Rafał Wrona gives short proofs for eight points and every size at least fifteen: [Short Proofs for the Minimum Number of Determined Circles](https://arxiv.org/abs/2610.18918). Its reference to the older archive remains a reference to that historical version; this correction must be read alongside it.
 
 [Project page with the nine-point circle construction](https://denisukranian.github.io/erdos-506-circles/).
 
 ## Result
 
-For distinct planar points that are not all collinear and not all concyclic, counting only proper Euclidean circles containing at least three selected points, the computer-assisted verification establishes
+For distinct planar points that are neither all collinear nor all concyclic, counting proper Euclidean circles containing at least three selected points:
 
 - `f(8) = 17`;
 - for every `n >= 9`, `f(n) = 1 + C(n-1,2) - floor((n-1)/2)`.
 
-In particular, `f(12) = 51` and `f(13) = 61`.
+In particular, `f(12) = 51`, `f(13) = 61`, and `f(14) = 73`.
+
+The replacement `n=12` proof starts with all 920 profiles in its stated domain and reduces them to 42, then 13, then two terminal profiles. Both terminals are checked afresh, and an exact rational configuration attains 51. The former fixed-order rejection is not used. See [the complete argument](verification/n12/FULL_PROOF.md) and [its dependency ledger](verification/n12/PROOF_DEPENDENCIES.md).
 
 ## Current release
 
-GitHub Release [`v1.0.2`](https://github.com/DenisUkranian/erdos-506-circles/releases/tag/v1.0.2) is public, is not a pre-release, and is the current Latest release. Tag `v1.0.2` resolves to commit `0fecffaecd3a53999aaef1b8a23a4665088af938`. The release contains:
+The corrected release is [`v1.0.3`](https://github.com/DenisUkranian/erdos-506-circles/releases/tag/v1.0.3). The existing asset names are preserved:
 
-- [`Erdos506.zip`](https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.2/Erdos506.zip) — canonical corrected proof and verification archive;
-- [`Erdos506.zip.sha256`](https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.2/Erdos506.zip.sha256) — canonical archive checksum sidecar;
-- [`erdos506_preprint.pdf`](https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.2/erdos506_preprint.pdf) — main preprint;
-- [`erdos506_computational_supplement.pdf`](https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.2/erdos506_computational_supplement.pdf) — computational supplement;
-- [`arxiv-source.zip`](https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.2/arxiv-source.zip) — manuscript source prepared for arXiv;
-- [`supplement-source.zip`](https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.2/supplement-source.zip) — supplement source;
-- [`Erdos506_AUDIT_v1.0.2.zip`](https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.2/Erdos506_AUDIT_v1.0.2.zip) and its `.sha256` sidecar — publication-gate logs;
-- [`ASSET_SHA256SUMS.txt`](https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.2/ASSET_SHA256SUMS.txt) — checksums for the other eight uploaded assets.
+- [`Erdos506.zip`](https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/Erdos506.zip) and [checksum](https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/Erdos506.zip.sha256);
+- [`erdos506_preprint.pdf`](https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/erdos506_preprint.pdf);
+- [`erdos506_computational_supplement.pdf`](https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/erdos506_computational_supplement.pdf);
+- [`arxiv-source.zip`](https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/arxiv-source.zip) and [`supplement-source.zip`](https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/supplement-source.zip);
+- [`Erdos506_AUDIT_v1.0.3.zip`](https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/Erdos506_AUDIT_v1.0.3.zip), its checksum, and [`ASSET_SHA256SUMS.txt`](ASSET_SHA256SUMS.txt).
 
-The released checksum manifest is also committed as [`ASSET_SHA256SUMS.txt`](ASSET_SHA256SUMS.txt). Release `v1.0.0` remains available as a historical record, but `v1.0.2` should be used for downloading, verification, and citation.
-
-The manuscript PDFs and source archives are byte-identical to those in `v1.0.0`; the corrected object in `v1.0.2` is the verification archive. Consequently, historical `v1.0.0` references inside the unchanged manuscript files refer to the first public release.
-
-The top-level README stored in the immutable `v1.0.2` tag snapshot also retains the historical `v1.0.0` release link and checksum because repository metadata were synchronized after tag creation. The published tag is intentionally not retargeted; the current `main` README and the `v1.0.2` release metadata identify the canonical object.
-
-The complete editable sources are also committed:
-
-- [LaTeX manuscript](paper/main.tex);
-- [computational supplement](paper/supplement.tex);
-- [bibliography metadata](paper/references.bib).
+The repository name, manuscript titles, original paths, historical tags, and historical release assets are preserved. Old links remain valid for their historical bytes. In particular, a link pinned to `v1.0.2` does not silently become a link to the corrected proof. The current editable [manuscript](paper/main.tex) and [supplement](paper/supplement.tex) explain the correction.
 
 ## Verification
 
-The canonical proof object is `Erdos506.zip`, SHA-256:
+The corrected `Erdos506.zip` SHA-256 is:
 
 ```text
-100316dcf37b1f424cf93df9e36ab539a3e97c3fdb05c87d641fd181bffd6298
+851dbe38d070b2df1f877a4409eefb5a2933d586a7fa8511f58083c9851536fd
 ```
 
-Download it to `verification/Erdos506.zip`, then run:
+Download it to `verification/Erdos506.zip`, then run the integrity and structural checks:
 
 ```bash
 bash verify_repository.sh
 ```
 
-For the complete computational replay:
+For a complete active replay, prepare the pinned Lean source and dependencies as described in [verification/lean/README.md](verification/lean/README.md), then run:
 
 ```bash
-rm -rf /tmp/erdos506-full
-mkdir -p /tmp/erdos506-full
-unzip -q verification/Erdos506.zip -d /tmp/erdos506-full
-cd /tmp/erdos506-full/Erdos506
-python3 verify.py --full
+bash verify_repository.sh --full --lean-source /path/to/lean506-review
 ```
 
-Expected markers include:
+The full dispatcher executes the formal verification and the active computational packages. It refuses to certify the full result without the Lean source. The retired fourteen-point entry points stop with a noncertifying error. A retained success log is not accepted in place of a fresh formal invocation.
 
-```text
-ERDOS506_QUICK_AUDIT=PASSED
-ERDOS506_V102_AUDIT=PASSED
-ERDOS506_FULL_REPLAY=PASSED
-```
+The quick checks establish integrity and check retained certificates at their stated scope; they are not a fresh proof search. Full replay includes all 61 AA and 61 AB ten-point branches and the complete replacement twelve-point proof. Some thirteen-point packages check retained exact ledgers rather than repeat the original large searches. See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) and the [release audit](FINAL_RELEASE_AUDIT.md) for the exact completed coverage.
 
-Before publication, the frozen archive passed deterministic builds, the quick and v1.0.2 structural audits, a complete clean replay, all 61 AA and 61 AB `n=10` branches, the complete `n=12` package, all active `n=13` packages for `B=80,81,82,83`, all 286 labelled `n=14` placements, and fail-closed mutation tests. After publication, each of the nine public GitHub API asset digests matched its frozen expected SHA-256; the exact frozen upload bytes also passed fresh quick and structural audits. A direct post-publication browser download was unavailable in the verification environment, so no independent consumer-side byte-download replay is claimed.
+## Independent Lean verification
 
-## Independent focused delta cross-check
+The separately authored formalization is [Rafał Wrona’s review package](https://github.com/rafalwronapl/erdos506-review-package-2026-08-16/tree/f647646e77e48c10cf7928d5203214b520537506), pinned to commit `f647646e77e48c10cf7928d5203214b520537506`, Lean 4.30.0, and the recorded Mathlib revision. Eight disclosed import-only changes make the build practical; all original theorem statements and proof bodies are unchanged.
 
-On 29 August 2026, Rafał Wrona completed a [narrow delta cross-check of the frozen `v1.0.2` release](https://github.com/DenisUkranian/erdos-506-circles/issues/5#issuecomment-5461694383). He matched the canonical archive SHA-256, confirmed that the three reproducibility caveats identified in his `v1.0.0` audit were addressed, replayed the corrected `n=10`, `n=13`, and `n=14` paths at the stated scope, and identified no statement-equivalence gap in the count-preservation bridge under the explicit exact-triple-partition lemma.
+The checked endpoints include the exact minimum for every `n >= 4`, an independently written literal Euclidean formula, the twelve-point lower bound and restored-centre inequality, and a literal fourteen-point lower bound. The transitive axiom audit lists only `propext`, `Classical.choice`, and `Quot.sound`; there is no `sorryAx` or extra geometric assumption. Source pins, wrappers, commands, and successful outputs are in [verification/lean/](verification/lean/).
 
-This is an external focused replay and packaging/semantics cross-check, not a new independent audit of the entire proof.
-
-See [REPRODUCIBILITY.md](REPRODUCIBILITY.md), [FINAL_RELEASE_AUDIT.md](FINAL_RELEASE_AUDIT.md), and [PUBLICATION_STATUS.md](PUBLICATION_STATUS.md).
+This verifies those formal statements and proof terms. It does not certify every Python/C++ program or every sentence of the manuscript, and does not repair the withdrawn computational argument retroactively. Wrona’s formalization remains separately attributed and Apache-2.0 licensed.
 
 ## Repository contents
 
-- `paper/` — complete manuscript and supplement sources;
-- `verification/` — proof-bundle checksum and verification instructions;
-- `CITATION.cff`, `codemeta.json`, `.zenodo.json` — archival metadata;
-- `AI_USAGE_DISCLOSURE.md` — disclosure and human-responsibility statement;
-- `LICENSE` — MIT license for software;
-- `LICENSE-DOCUMENTATION.md` — CC BY 4.0 for manuscript and original documentation.
+- `paper/` — manuscript and supplement sources, with unchanged names;
+- `verification/n12/` — corrected twelve-point source, certificates, and complete proof;
+- `verification/lean/` — pinned independent formal replay and statement wrappers;
+- `verification/audit/` — evidence, regression controls, and scope records;
+- `tools/build_repaired_archive.py` — deterministic reconstruction from the immutable predecessor and reviewed overrides;
+- `CITATION.cff`, `codemeta.json`, `.zenodo.json` — release metadata;
+- `AI_USAGE_DISCLOSURE.md`, `LICENSE`, `LICENSE-DOCUMENTATION.md`, `THIRD_PARTY_NOTICES.md` — attribution, disclosures, and licenses.
 
 ## Status
 
-Public preprint / computer-assisted proof. Independent verification is explicitly invited. The repository does not claim journal peer review, formal proof-assistant verification, or adjudicated priority.
+Corrected public preprint, exact computational checks, and a checked independent formal proof. Journal peer review and adjudicated priority are not claimed. Independent review of the mathematical statement, replacement argument, and implementation remains welcome. The [earlier focused delta cross-check](https://github.com/DenisUkranian/erdos-506-circles/issues/5#issuecomment-5461694383) retains its original limited scope; it did not detect the proof defects documented in this correction.
 
-See also Denis Paliy’s work on [Erdős Problem 634, tiling a triangle with congruent triangles](https://github.com/DenisUkranian/erdos-634-tilings).
+See also Denis Paliy’s work on [Erdős Problem 634](https://github.com/DenisUkranian/erdos-634-tilings).

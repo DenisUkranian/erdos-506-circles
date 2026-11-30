@@ -1,0 +1,27 @@
+HISTORICAL_NONCERTIFYING: superseded by corrected local/degree domain and restored-centre Melchior proof.
+case=251 nodes5=74741 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=252 nodes5=93495 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=253 nodes5=601040 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=254 nodes5=753809 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=255 nodes5=869917 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=256 nodes5=937413 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=257 nodes5=1228133 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=258 nodes5=1233701 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=259 nodes5=522571 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=260 nodes5=525923 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=261 nodes5=811183 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=262 nodes5=374181 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=263 nodes5=814361 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=264 nodes5=812605 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=265 nodes5=819161 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=266 nodes5=47957 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=267 nodes5=39029 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=268 nodes5=32621 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=269 nodes5=753809 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=270 nodes5=1233701 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=271 nodes5=53415 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=272 nodes5=489947 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=273 nodes5=812605 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=274 nodes5=819161 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=275 nodes5=718961 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=25 total_cases=437 nodes5=15473440 survivors=0

@@ -1,0 +1,25 @@
+{
+  "valid_trace": "VERIFIED_ALLOWABLE_TRACE",
+  "negative_controls": [
+    {
+      "mutation": "missing_last_event",
+      "status": "REJECTED",
+      "reason": "Some finite events were not performed"
+    },
+    {
+      "mutation": "incorrect_first_event",
+      "status": "REJECTED",
+      "reason": "Move 0 does not reverse an increasing block"
+    },
+    {
+      "mutation": "wrong_pair_budget",
+      "status": "REJECTED",
+      "reason": "Event accounting mismatch"
+    },
+    {
+      "mutation": "wrong_initial_order",
+      "status": "REJECTED",
+      "reason": "Initial permutation mismatch"
+    }
+  ]
+}

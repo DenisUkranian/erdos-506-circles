@@ -1,0 +1,6 @@
+IndependentN12.euclidean_lower_bound : ∀ (P : Finset (EuclideanSpace ℝ (Fin 2))),
+  P.card = 12 → ¬Collinear ℝ ↑P → ¬EuclideanGeometry.Cospherical ↑P → 51 ≤ {s | 3 ≤ {p | p ∈ ↑P ∧ p ∈ s}.ncard}.ncard
+'Erdos506.Audit.n12_circleCount_ge_fifty_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentN12.numCircles_pointSet_eq_circleCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentN12.euclidean_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos506.Audit.n12_restored_kappa_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]

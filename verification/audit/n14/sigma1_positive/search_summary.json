@@ -1,0 +1,1860 @@
+{
+  "status": "POSITIVE_WITNESS_FOUND",
+  "source_sha256": "8efd0408d1e3631b4478a06e09d5f514f10fe19285a90d991aae498231a0d7d8",
+  "elapsed_seconds": 12.487634897232056,
+  "job_counts": {
+    "NO": 2,
+    "YES": 1,
+    "CANCELLED_AFTER_VERIFIED_POSITIVE": 83
+  },
+  "records": [
+    {
+      "index": 0,
+      "type_id": 0,
+      "t": [
+        6,
+        20,
+        2,
+        0,
+        0
+      ],
+      "a": [
+        3,
+        3,
+        1,
+        0,
+        0
+      ],
+      "returncode": 1,
+      "elapsed_seconds": 0.2532377243041992,
+      "source_sha256": "8efd0408d1e3631b4478a06e09d5f514f10fe19285a90d991aae498231a0d7d8",
+      "status": "NO",
+      "result": {
+        "answer": "NO",
+        "t": [
+          6,
+          20,
+          2,
+          0,
+          0
+        ],
+        "a": [
+          3,
+          3,
+          1,
+          0,
+          0
+        ],
+        "residual": [
+          3,
+          17,
+          1,
+          0,
+          0
+        ],
+        "initial_inversions": 6,
+        "finite_pair_budget": 60,
+        "cyclic_orders_total": 10,
+        "orders_attempted": 10,
+        "orders_excluded": 10,
+        "nodes": 371639,
+        "dead_states": 209954,
+        "seconds": 0.194141278
+      }
+    },
+    {
+      "index": 1,
+      "type_id": 0,
+      "t": [
+        6,
+        20,
+        2,
+        0,
+        0
+      ],
+      "a": [
+        1,
+        4,
+        1,
+        0,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 2,
+      "type_id": 0,
+      "t": [
+        6,
+        20,
+        2,
+        0,
+        0
+      ],
+      "a": [
+        0,
+        3,
+        2,
+        0,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 3,
+      "type_id": 1,
+      "t": [
+        9,
+        13,
+        5,
+        0,
+        0
+      ],
+      "a": [
+        3,
+        3,
+        1,
+        0,
+        0
+      ],
+      "returncode": -15,
+      "elapsed_seconds": 12.485085248947144,
+      "source_sha256": "8efd0408d1e3631b4478a06e09d5f514f10fe19285a90d991aae498231a0d7d8",
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 4,
+      "type_id": 1,
+      "t": [
+        9,
+        13,
+        5,
+        0,
+        0
+      ],
+      "a": [
+        1,
+        4,
+        1,
+        0,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 5,
+      "type_id": 1,
+      "t": [
+        9,
+        13,
+        5,
+        0,
+        0
+      ],
+      "a": [
+        4,
+        1,
+        2,
+        0,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 6,
+      "type_id": 1,
+      "t": [
+        9,
+        13,
+        5,
+        0,
+        0
+      ],
+      "a": [
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 7,
+      "type_id": 1,
+      "t": [
+        9,
+        13,
+        5,
+        0,
+        0
+      ],
+      "a": [
+        0,
+        3,
+        2,
+        0,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 8,
+      "type_id": 1,
+      "t": [
+        9,
+        13,
+        5,
+        0,
+        0
+      ],
+      "a": [
+        3,
+        0,
+        3,
+        0,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 9,
+      "type_id": 1,
+      "t": [
+        9,
+        13,
+        5,
+        0,
+        0
+      ],
+      "a": [
+        1,
+        1,
+        3,
+        0,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 10,
+      "type_id": 1,
+      "t": [
+        9,
+        13,
+        5,
+        0,
+        0
+      ],
+      "a": [
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 11,
+      "type_id": 2,
+      "t": [
+        12,
+        6,
+        8,
+        0,
+        0
+      ],
+      "a": [
+        3,
+        3,
+        1,
+        0,
+        0
+      ],
+      "returncode": -15,
+      "elapsed_seconds": 12.485679388046265,
+      "source_sha256": "8efd0408d1e3631b4478a06e09d5f514f10fe19285a90d991aae498231a0d7d8",
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 12,
+      "type_id": 2,
+      "t": [
+        12,
+        6,
+        8,
+        0,
+        0
+      ],
+      "a": [
+        1,
+        4,
+        1,
+        0,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 13,
+      "type_id": 2,
+      "t": [
+        12,
+        6,
+        8,
+        0,
+        0
+      ],
+      "a": [
+        4,
+        1,
+        2,
+        0,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 14,
+      "type_id": 2,
+      "t": [
+        12,
+        6,
+        8,
+        0,
+        0
+      ],
+      "a": [
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 15,
+      "type_id": 2,
+      "t": [
+        12,
+        6,
+        8,
+        0,
+        0
+      ],
+      "a": [
+        0,
+        3,
+        2,
+        0,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 16,
+      "type_id": 2,
+      "t": [
+        12,
+        6,
+        8,
+        0,
+        0
+      ],
+      "a": [
+        3,
+        0,
+        3,
+        0,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 17,
+      "type_id": 2,
+      "t": [
+        12,
+        6,
+        8,
+        0,
+        0
+      ],
+      "a": [
+        1,
+        1,
+        3,
+        0,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 18,
+      "type_id": 2,
+      "t": [
+        12,
+        6,
+        8,
+        0,
+        0
+      ],
+      "a": [
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 19,
+      "type_id": 3,
+      "t": [
+        8,
+        16,
+        2,
+        1,
+        0
+      ],
+      "a": [
+        4,
+        2,
+        0,
+        1,
+        0
+      ],
+      "returncode": 1,
+      "elapsed_seconds": 0.7773470878601074,
+      "source_sha256": "8efd0408d1e3631b4478a06e09d5f514f10fe19285a90d991aae498231a0d7d8",
+      "status": "NO",
+      "result": {
+        "answer": "NO",
+        "t": [
+          8,
+          16,
+          2,
+          1,
+          0
+        ],
+        "a": [
+          4,
+          2,
+          0,
+          1,
+          0
+        ],
+        "residual": [
+          4,
+          14,
+          2,
+          0,
+          0
+        ],
+        "initial_inversions": 8,
+        "finite_pair_budget": 58,
+        "cyclic_orders_total": 9,
+        "orders_attempted": 9,
+        "orders_excluded": 9,
+        "nodes": 1097377,
+        "dead_states": 526159,
+        "seconds": 0.722167685
+      }
+    },
+    {
+      "index": 20,
+      "type_id": 3,
+      "t": [
+        8,
+        16,
+        2,
+        1,
+        0
+      ],
+      "a": [
+        2,
+        3,
+        0,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 21,
+      "type_id": 3,
+      "t": [
+        8,
+        16,
+        2,
+        1,
+        0
+      ],
+      "a": [
+        0,
+        4,
+        0,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 22,
+      "type_id": 3,
+      "t": [
+        8,
+        16,
+        2,
+        1,
+        0
+      ],
+      "a": [
+        3,
+        1,
+        1,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 23,
+      "type_id": 3,
+      "t": [
+        8,
+        16,
+        2,
+        1,
+        0
+      ],
+      "a": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 24,
+      "type_id": 3,
+      "t": [
+        8,
+        16,
+        2,
+        1,
+        0
+      ],
+      "a": [
+        2,
+        0,
+        2,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 25,
+      "type_id": 3,
+      "t": [
+        8,
+        16,
+        2,
+        1,
+        0
+      ],
+      "a": [
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 26,
+      "type_id": 4,
+      "t": [
+        11,
+        9,
+        5,
+        1,
+        0
+      ],
+      "a": [
+        4,
+        2,
+        0,
+        1,
+        0
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 11.435801982879639,
+      "source_sha256": "8efd0408d1e3631b4478a06e09d5f514f10fe19285a90d991aae498231a0d7d8",
+      "status": "YES",
+      "result": {
+        "answer": "YES",
+        "t": [
+          11,
+          9,
+          5,
+          1,
+          0
+        ],
+        "a": [
+          4,
+          2,
+          0,
+          1,
+          0
+        ],
+        "residual": [
+          7,
+          7,
+          5,
+          0,
+          0
+        ],
+        "initial_inversions": 8,
+        "finite_pair_budget": 58,
+        "cyclic_orders_total": 9,
+        "orders_attempted": 7,
+        "orders_excluded": 6,
+        "nodes": 15848563,
+        "dead_states": 5129686,
+        "seconds": 10.799025927,
+        "groups": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          4
+        ],
+        "initial": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          6,
+          5,
+          7,
+          11,
+          10,
+          9,
+          8
+        ],
+        "moves": [
+          [
+            6,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "independent_trace_check": "VERIFIED_ALLOWABLE_TRACE"
+    },
+    {
+      "index": 27,
+      "type_id": 4,
+      "t": [
+        11,
+        9,
+        5,
+        1,
+        0
+      ],
+      "a": [
+        2,
+        3,
+        0,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 28,
+      "type_id": 4,
+      "t": [
+        11,
+        9,
+        5,
+        1,
+        0
+      ],
+      "a": [
+        0,
+        4,
+        0,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 29,
+      "type_id": 4,
+      "t": [
+        11,
+        9,
+        5,
+        1,
+        0
+      ],
+      "a": [
+        3,
+        1,
+        1,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 30,
+      "type_id": 4,
+      "t": [
+        11,
+        9,
+        5,
+        1,
+        0
+      ],
+      "a": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 31,
+      "type_id": 4,
+      "t": [
+        11,
+        9,
+        5,
+        1,
+        0
+      ],
+      "a": [
+        2,
+        0,
+        2,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 32,
+      "type_id": 4,
+      "t": [
+        11,
+        9,
+        5,
+        1,
+        0
+      ],
+      "a": [
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 33,
+      "type_id": 5,
+      "t": [
+        14,
+        2,
+        8,
+        1,
+        0
+      ],
+      "a": [
+        3,
+        1,
+        1,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 34,
+      "type_id": 5,
+      "t": [
+        14,
+        2,
+        8,
+        1,
+        0
+      ],
+      "a": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 35,
+      "type_id": 5,
+      "t": [
+        14,
+        2,
+        8,
+        1,
+        0
+      ],
+      "a": [
+        2,
+        0,
+        2,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 36,
+      "type_id": 5,
+      "t": [
+        14,
+        2,
+        8,
+        1,
+        0
+      ],
+      "a": [
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 37,
+      "type_id": 6,
+      "t": [
+        10,
+        12,
+        2,
+        2,
+        0
+      ],
+      "a": [
+        4,
+        2,
+        0,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 38,
+      "type_id": 6,
+      "t": [
+        10,
+        12,
+        2,
+        2,
+        0
+      ],
+      "a": [
+        2,
+        3,
+        0,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 39,
+      "type_id": 6,
+      "t": [
+        10,
+        12,
+        2,
+        2,
+        0
+      ],
+      "a": [
+        0,
+        4,
+        0,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 40,
+      "type_id": 6,
+      "t": [
+        10,
+        12,
+        2,
+        2,
+        0
+      ],
+      "a": [
+        3,
+        1,
+        1,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 41,
+      "type_id": 6,
+      "t": [
+        10,
+        12,
+        2,
+        2,
+        0
+      ],
+      "a": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 42,
+      "type_id": 6,
+      "t": [
+        10,
+        12,
+        2,
+        2,
+        0
+      ],
+      "a": [
+        2,
+        0,
+        2,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 43,
+      "type_id": 6,
+      "t": [
+        10,
+        12,
+        2,
+        2,
+        0
+      ],
+      "a": [
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 44,
+      "type_id": 6,
+      "t": [
+        10,
+        12,
+        2,
+        2,
+        0
+      ],
+      "a": [
+        2,
+        1,
+        0,
+        2,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 45,
+      "type_id": 6,
+      "t": [
+        10,
+        12,
+        2,
+        2,
+        0
+      ],
+      "a": [
+        0,
+        2,
+        0,
+        2,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 46,
+      "type_id": 6,
+      "t": [
+        10,
+        12,
+        2,
+        2,
+        0
+      ],
+      "a": [
+        1,
+        0,
+        1,
+        2,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 47,
+      "type_id": 7,
+      "t": [
+        13,
+        5,
+        5,
+        2,
+        0
+      ],
+      "a": [
+        4,
+        2,
+        0,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 48,
+      "type_id": 7,
+      "t": [
+        13,
+        5,
+        5,
+        2,
+        0
+      ],
+      "a": [
+        2,
+        3,
+        0,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 49,
+      "type_id": 7,
+      "t": [
+        13,
+        5,
+        5,
+        2,
+        0
+      ],
+      "a": [
+        0,
+        4,
+        0,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 50,
+      "type_id": 7,
+      "t": [
+        13,
+        5,
+        5,
+        2,
+        0
+      ],
+      "a": [
+        3,
+        1,
+        1,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 51,
+      "type_id": 7,
+      "t": [
+        13,
+        5,
+        5,
+        2,
+        0
+      ],
+      "a": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 52,
+      "type_id": 7,
+      "t": [
+        13,
+        5,
+        5,
+        2,
+        0
+      ],
+      "a": [
+        2,
+        0,
+        2,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 53,
+      "type_id": 7,
+      "t": [
+        13,
+        5,
+        5,
+        2,
+        0
+      ],
+      "a": [
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 54,
+      "type_id": 7,
+      "t": [
+        13,
+        5,
+        5,
+        2,
+        0
+      ],
+      "a": [
+        2,
+        1,
+        0,
+        2,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 55,
+      "type_id": 7,
+      "t": [
+        13,
+        5,
+        5,
+        2,
+        0
+      ],
+      "a": [
+        0,
+        2,
+        0,
+        2,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 56,
+      "type_id": 7,
+      "t": [
+        13,
+        5,
+        5,
+        2,
+        0
+      ],
+      "a": [
+        1,
+        0,
+        1,
+        2,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 57,
+      "type_id": 8,
+      "t": [
+        12,
+        8,
+        2,
+        3,
+        0
+      ],
+      "a": [
+        4,
+        2,
+        0,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 58,
+      "type_id": 8,
+      "t": [
+        12,
+        8,
+        2,
+        3,
+        0
+      ],
+      "a": [
+        2,
+        3,
+        0,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 59,
+      "type_id": 8,
+      "t": [
+        12,
+        8,
+        2,
+        3,
+        0
+      ],
+      "a": [
+        0,
+        4,
+        0,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 60,
+      "type_id": 8,
+      "t": [
+        12,
+        8,
+        2,
+        3,
+        0
+      ],
+      "a": [
+        3,
+        1,
+        1,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 61,
+      "type_id": 8,
+      "t": [
+        12,
+        8,
+        2,
+        3,
+        0
+      ],
+      "a": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 62,
+      "type_id": 8,
+      "t": [
+        12,
+        8,
+        2,
+        3,
+        0
+      ],
+      "a": [
+        2,
+        0,
+        2,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 63,
+      "type_id": 8,
+      "t": [
+        12,
+        8,
+        2,
+        3,
+        0
+      ],
+      "a": [
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 64,
+      "type_id": 8,
+      "t": [
+        12,
+        8,
+        2,
+        3,
+        0
+      ],
+      "a": [
+        2,
+        1,
+        0,
+        2,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 65,
+      "type_id": 8,
+      "t": [
+        12,
+        8,
+        2,
+        3,
+        0
+      ],
+      "a": [
+        0,
+        2,
+        0,
+        2,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 66,
+      "type_id": 8,
+      "t": [
+        12,
+        8,
+        2,
+        3,
+        0
+      ],
+      "a": [
+        1,
+        0,
+        1,
+        2,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 67,
+      "type_id": 8,
+      "t": [
+        12,
+        8,
+        2,
+        3,
+        0
+      ],
+      "a": [
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 68,
+      "type_id": 9,
+      "t": [
+        9,
+        14,
+        2,
+        0,
+        1
+      ],
+      "a": [
+        3,
+        2,
+        0,
+        0,
+        1
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 69,
+      "type_id": 9,
+      "t": [
+        9,
+        14,
+        2,
+        0,
+        1
+      ],
+      "a": [
+        1,
+        3,
+        0,
+        0,
+        1
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 70,
+      "type_id": 9,
+      "t": [
+        9,
+        14,
+        2,
+        0,
+        1
+      ],
+      "a": [
+        2,
+        1,
+        1,
+        0,
+        1
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 71,
+      "type_id": 9,
+      "t": [
+        9,
+        14,
+        2,
+        0,
+        1
+      ],
+      "a": [
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 72,
+      "type_id": 9,
+      "t": [
+        9,
+        14,
+        2,
+        0,
+        1
+      ],
+      "a": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 73,
+      "type_id": 10,
+      "t": [
+        12,
+        7,
+        5,
+        0,
+        1
+      ],
+      "a": [
+        3,
+        2,
+        0,
+        0,
+        1
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 74,
+      "type_id": 10,
+      "t": [
+        12,
+        7,
+        5,
+        0,
+        1
+      ],
+      "a": [
+        1,
+        3,
+        0,
+        0,
+        1
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 75,
+      "type_id": 10,
+      "t": [
+        12,
+        7,
+        5,
+        0,
+        1
+      ],
+      "a": [
+        2,
+        1,
+        1,
+        0,
+        1
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 76,
+      "type_id": 10,
+      "t": [
+        12,
+        7,
+        5,
+        0,
+        1
+      ],
+      "a": [
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 77,
+      "type_id": 10,
+      "t": [
+        12,
+        7,
+        5,
+        0,
+        1
+      ],
+      "a": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 78,
+      "type_id": 11,
+      "t": [
+        11,
+        10,
+        2,
+        1,
+        1
+      ],
+      "a": [
+        3,
+        2,
+        0,
+        0,
+        1
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 79,
+      "type_id": 11,
+      "t": [
+        11,
+        10,
+        2,
+        1,
+        1
+      ],
+      "a": [
+        1,
+        3,
+        0,
+        0,
+        1
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 80,
+      "type_id": 11,
+      "t": [
+        11,
+        10,
+        2,
+        1,
+        1
+      ],
+      "a": [
+        2,
+        1,
+        1,
+        0,
+        1
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 81,
+      "type_id": 11,
+      "t": [
+        11,
+        10,
+        2,
+        1,
+        1
+      ],
+      "a": [
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 82,
+      "type_id": 11,
+      "t": [
+        11,
+        10,
+        2,
+        1,
+        1
+      ],
+      "a": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 83,
+      "type_id": 11,
+      "t": [
+        11,
+        10,
+        2,
+        1,
+        1
+      ],
+      "a": [
+        3,
+        0,
+        0,
+        1,
+        1
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 84,
+      "type_id": 11,
+      "t": [
+        11,
+        10,
+        2,
+        1,
+        1
+      ],
+      "a": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    },
+    {
+      "index": 85,
+      "type_id": 11,
+      "t": [
+        11,
+        10,
+        2,
+        1,
+        1
+      ],
+      "a": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "status": "CANCELLED_AFTER_VERIFIED_POSITIVE"
+    }
+  ],
+  "scope": "Corrected rooted pseudoline search. A YES refutes the former universal allowable-NO claim, but is not a straight-line realization or a counterexample to f(14)."
+}

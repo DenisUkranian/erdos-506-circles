@@ -1,0 +1,29 @@
+HISTORICAL_NONCERTIFYING: superseded by corrected local/degree domain and restored-centre Melchior proof.
+case=951 nodes5=8485705 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=952 nodes5=2890569 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=953 nodes5=5666071 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=954 nodes5=2637231 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=955 nodes5=197009 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=956 nodes5=106077 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=957 nodes5=106077 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=958 nodes5=195717 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=959 nodes5=92637 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=960 nodes5=194757 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=961 nodes5=196917 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=962 nodes5=195477 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=963 nodes5=82352457 five_solutions=367200 four_tests=367200 nodes4=367200 result=NO
+case=964 nodes5=35744817 five_solutions=17280 four_tests=17280 nodes4=17280 result=NO
+case=965 nodes5=24045087 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=966 nodes5=21044487 five_solutions=4320 four_tests=4320 nodes4=4320 result=NO
+case=967 nodes5=15083277 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=968 nodes5=4490237 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=969 nodes5=11632347 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=970 nodes5=8604837 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=971 nodes5=3638552 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=972 nodes5=203057 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=973 nodes5=2405927 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=974 nodes5=198737 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=975 nodes5=1497 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=976 nodes5=1497 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=977 nodes5=1497 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=27 total_cases=977 nodes5=230412554 survivors=0

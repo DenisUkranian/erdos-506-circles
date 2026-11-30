@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "started_at": 1796062602.5072942,
+  "frontier_only": false,
+  "historical_fixed_order_terminals_used": false,
+  "phases": [
+    {
+      "name": "manifest",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.04,
+      "log": "manifest.log"
+    },
+    {
+      "name": "compile_local_solver",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 4.391,
+      "log": "compile_local_solver.log"
+    },
+    {
+      "name": "local_classification",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 35.167,
+      "log": "local_classification.log"
+    },
+    {
+      "name": "degree_regeneration",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 69.386,
+      "log": "degree_regeneration.log"
+    },
+    {
+      "name": "additional_local_row_relevance",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 1.831,
+      "log": "additional_local_row_relevance.log"
+    },
+    {
+      "name": "restored_frontier",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.628,
+      "log": "restored_frontier.log"
+    },
+    {
+      "name": "complete_domain",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.325,
+      "log": "complete_domain.log"
+    },
+    {
+      "name": "complete_terminals",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 13.068,
+      "log": "complete_terminals.log"
+    },
+    {
+      "name": "upper_bound",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.093,
+      "log": "upper_bound.log"
+    }
+  ],
+  "elapsed_seconds": 124.945,
+  "finalization_note": "After this fresh successful run, final proof documentation and copies of its evidence were added to the static package manifest. No verified executable source or mathematical input table changed."
+}

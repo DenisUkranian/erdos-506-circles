@@ -1,0 +1,79 @@
+name: Publish proof correction v1.0.3
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/publish-v1.0.3.yml
+      - publication/v1.0.3/**
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: erdos506-publish-v1.0.3
+  cancel-in-progress: false
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONNOUSERSITE: '1'
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Refuse replacement of an existing release
+        run: |
+          set -euo pipefail
+          if gh release view v1.0.3 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo 'v1.0.3 already exists; refusing to replace its tag or assets.' >&2
+            exit 1
+          fi
+      - name: Rebuild and authenticate frozen assets
+        run: |
+          set -euo pipefail
+          mkdir -p inputs dist logs
+          gh release download v1.0.2 --repo "$GITHUB_REPOSITORY" --pattern Erdos506.zip --dir inputs
+          python3 tools/build_repaired_archive.py --source inputs/Erdos506.zip --output dist/Erdos506.zip
+          python3 tools/make_deterministic_zip.py --base paper --output dist/arxiv-source.zip paper/main.tex paper/main-sections paper/references.bib
+          python3 tools/make_deterministic_zip.py --base paper --output dist/supplement-source.zip paper/supplement.tex
+          cp publication/v1.0.3/erdos506_preprint.pdf publication/v1.0.3/erdos506_computational_supplement.pdf dist/
+          cp publication/v1.0.3/Erdos506_AUDIT_v1.0.3.zip publication/v1.0.3/Erdos506_AUDIT_v1.0.3.zip.sha256 dist/
+          cp ASSET_SHA256SUMS.txt dist/
+          (cd dist && sha256sum -c ASSET_SHA256SUMS.txt)
+      - name: Verify the packaged correction
+        run: |
+          set -euo pipefail
+          cp dist/Erdos506.zip verification/Erdos506.zip
+          bash verify_repository.sh 2>&1 | tee logs/repository-quick.log
+          mkdir extracted
+          unzip -q dist/Erdos506.zip -d extracted
+          unzip -q extracted/Erdos506/packages/n12.zip -d extracted
+          (cd extracted/Erdos506_n12 && bash run_full.sh --regenerate) 2>&1 | tee logs/n12-complete.log
+          python3 verification/audit/n14/sigma1_positive/verify_positive_trace.py verification/audit/n14/sigma1_positive/positive_trace.json > logs/n14-positive-trace.log
+      - name: Publish new version without altering historical assets
+        run: |
+          set -euo pipefail
+          gh release create v1.0.3 dist/* --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title 'Erdős Problem 506 — corrected proof and verification archive v1.0.3' \
+            --notes-file RELEASE_NOTES.md --latest
+      - name: Download and compare public release bytes
+        run: |
+          set -euo pipefail
+          mkdir consumer
+          gh release download v1.0.3 --repo "$GITHUB_REPOSITORY" --dir consumer
+          cmp ASSET_SHA256SUMS.txt consumer/ASSET_SHA256SUMS.txt
+          (cd consumer && sha256sum -c ASSET_SHA256SUMS.txt) 2>&1 | tee logs/public-byte-verification.log
+          python3 tools/annotate_historical_releases_v103.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v1.0.3-publication-checks
+          path: logs/

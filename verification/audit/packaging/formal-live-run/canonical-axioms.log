@@ -1,0 +1,21 @@
+Erdos506.erdos_506 : ∀ (n : ℕ),
+  4 ≤ n →
+    IsLeast {k | ∃ P, P.card = n ∧ ¬Collinear ℝ ↑P ∧ ¬EuclideanGeometry.Cospherical ↑P ∧ Erdos506.numCircles ↑P = k}
+      (Erdos506.v1Target n)
+'Erdos506.erdos_506' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos506.numCircles_pointSet_eq_circleCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos506.V1.circleCount_ge_v1Target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos506.V1.exists_v1_extremizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+exact_all : ∀ (n : ℕ),
+  4 ≤ n →
+    IsLeast
+      {k |
+        ∃ P,
+          P.card = n ∧
+            ¬Collinear ℝ ↑P ∧ ¬EuclideanGeometry.Cospherical ↑P ∧ {s | 3 ≤ {p | p ∈ ↑P ∧ p ∈ s}.ncard}.ncard = k}
+      (target_all n)
+'Independent506Audit.exact_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Independent506Audit.exact_from_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+n14_euclidean_lower : ∀ (P : Finset (EuclideanSpace ℝ (Fin 2))),
+  P.card = 14 → ¬Collinear ℝ ↑P → ¬EuclideanGeometry.Cospherical ↑P → 73 ≤ {s | 3 ≤ {p | p ∈ ↑P ∧ p ∈ s}.ncard}.ncard
+'Independent506Audit.n14_euclidean_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

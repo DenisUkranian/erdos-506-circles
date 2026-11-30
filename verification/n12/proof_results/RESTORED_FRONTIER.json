@@ -1,0 +1,809 @@
+{
+  "status": "PASS",
+  "profiles": 25,
+  "tables": 39,
+  "vectors": 37850,
+  "nonempty_profiles": 18,
+  "fixed_order_terminals_used": false,
+  "scope": "Exact terminal arithmetic for the inherited 25-profile frontier; geometric lemma, earlier reductions, local coverage, and degree regeneration are explicit proof dependencies.",
+  "input_sha256": {
+    "local/n12_allowed96.tsv": "51cf0b24af29610cb423ab3fb458fcc16a745d8d04005e3e59628fcccf686bc0",
+    "degree/degree_tables/B67_b328_b433_k6_h0_r0.tsv": "43515f23ddf14c9a61de94999de686013609a118b06eb9310502b5b42e2c78a2",
+    "degree/degree_tables/B67_b330_b430_k7_h0_r0.tsv": "b16d80ac68ce6f046cfb800203e204431b2a0b4fee2ba4e5dbfc34e506fca9a0",
+    "degree/degree_tables/B67_b332_b427_k8_h0_r0.tsv": "2883f7dbda9729afff97958467168ac8a62bb604689a5cd5f87253e065696b6e",
+    "degree/degree_tables/B67_b334_b424_k9_h0_r0.tsv": "d3facfa60e6cc1e11611926e4b02b0d3c80aeeb4b32185281a02ae103aed339b",
+    "degree/degree_tables/B67_b336_b421_k10_h0_r0.tsv": "c18a9ad5eedd0f0d9843aa627e993e730d17ec6128b99f062cd45f30d48d14e6",
+    "degree/degree_tables/B67_b338_b418_k11_h0_r0.tsv": "b81cba88092d465a7bc8569efc0c9e9b2041ac44bdc3714b06f16f46f9a27c8d",
+    "degree/degree_tables/B67_b340_b415_k12_h0_r0.tsv": "dd6e0482900265d762b8ae0262102c12f14ed0254847397cfbc8131c45948e9f",
+    "degree/degree_tables/B68_b328_b438_k0_h2_r0.tsv": "7833b27cdca24dcaa66fef5e0bab2c436791fe0b934b730c7546fb48b03ffb05",
+    "degree/degree_tables/B68_b328_b438_k0_h2_r1.tsv": "6888ec8018d05ae02849e351273b4e69a0dd04438b6c4c11b5095b83647f45a3",
+    "degree/degree_tables/B68_b328_b438_k0_h2_r2.tsv": "4481d5f1daac03d10fc9d8e10de9da4e57495a743d266ce4b752585b1bd9173c",
+    "degree/degree_tables/B68_b330_b435_k1_h2_r0.tsv": "864765cd00ccd14ce27ecbbaf0f87d649b792199764651d4dc4d77291e9685c3",
+    "degree/degree_tables/B68_b330_b435_k1_h2_r1.tsv": "43515f23ddf14c9a61de94999de686013609a118b06eb9310502b5b42e2c78a2",
+    "degree/degree_tables/B68_b330_b435_k1_h2_r2.tsv": "43515f23ddf14c9a61de94999de686013609a118b06eb9310502b5b42e2c78a2",
+    "degree/degree_tables/B68_b332_b432_k2_h2_r0.tsv": "b23db8b1a077fc03126f13c9990989b2b1a7a58f78b6a62012e637c56373d84b",
+    "degree/degree_tables/B68_b332_b432_k2_h2_r1.tsv": "815d299260beb20c681e715251e2d14f3f0c6475115d8eed5478865e23401e22",
+    "degree/degree_tables/B68_b332_b432_k2_h2_r2.tsv": "43515f23ddf14c9a61de94999de686013609a118b06eb9310502b5b42e2c78a2",
+    "degree/degree_tables/B68_b334_b429_k3_h2_r0.tsv": "0050df204dc0aa05d39165e59e76286a4302aa8b9f58e1663083c4d23e64b017",
+    "degree/degree_tables/B68_b334_b429_k3_h2_r1.tsv": "533f399e75e5206d5d669eb20b8689c7b0bf9d68e5a5ca147604fb54fff66a44",
+    "degree/degree_tables/B68_b334_b429_k3_h2_r2.tsv": "43515f23ddf14c9a61de94999de686013609a118b06eb9310502b5b42e2c78a2",
+    "degree/degree_tables/B68_b336_b426_k4_h2_r0.tsv": "af522934ac4c6c2a666cfec50659359cda035a065283ca9a313cb7067757f013",
+    "degree/degree_tables/B68_b336_b426_k4_h2_r1.tsv": "cc5df425cfde3978d9b7be739e62cd1ecdb47efbc4c82d6b4ae345af1de94608",
+    "degree/degree_tables/B68_b336_b426_k4_h2_r2.tsv": "2bd458bcb5c9394de858085abbc2ef1d04f4ce966bac1e348efd3f290cc593a0",
+    "degree/degree_tables/B68_b338_b423_k5_h2_r0.tsv": "5b5b77f7df8ac1639c25791f467328d5c4d746f0d82ebffc1cb514cedf366e87",
+    "degree/degree_tables/B68_b338_b423_k5_h2_r1.tsv": "e40b6ddf01a9a2801e74357083e67b7141b97183fb7b255bafa0a5b21eab95f1",
+    "degree/degree_tables/B68_b338_b423_k5_h2_r2.tsv": "cf4419382c20d3744c3cbbfdbcf882682624a7bcd1d6c4f0b37f18993242b2e0",
+    "degree/degree_tables/B68_b340_b420_k6_h2_r0.tsv": "43515f23ddf14c9a61de94999de686013609a118b06eb9310502b5b42e2c78a2",
+    "degree/degree_tables/B68_b340_b420_k6_h2_r1.tsv": "43515f23ddf14c9a61de94999de686013609a118b06eb9310502b5b42e2c78a2",
+    "degree/degree_tables/B68_b340_b420_k6_h2_r2.tsv": "43515f23ddf14c9a61de94999de686013609a118b06eb9310502b5b42e2c78a2",
+    "degree/degree_tables/B69_b326_b441_k1_h1_r0.tsv": "43515f23ddf14c9a61de94999de686013609a118b06eb9310502b5b42e2c78a2",
+    "degree/degree_tables/B69_b328_b438_k2_h1_r0.tsv": "43515f23ddf14c9a61de94999de686013609a118b06eb9310502b5b42e2c78a2",
+    "degree/degree_tables/B69_b330_b435_k3_h1_r0.tsv": "43515f23ddf14c9a61de94999de686013609a118b06eb9310502b5b42e2c78a2",
+    "degree/degree_tables/B69_b332_b432_k4_h1_r0.tsv": "df8cf328c41057655d4704f16870643dba64bac199868aa027dce662c888f389",
+    "degree/degree_tables/B69_b334_b429_k5_h1_r0.tsv": "9c40e637f955b53fe4254b154241faa081f0fd0268ea767606d43da2c6493c67",
+    "degree/degree_tables/B69_b336_b426_k6_h1_r0.tsv": "896e62017e6783dcec973ca0b3487c922f4efacb801f220eb3a686cd35af8c98",
+    "degree/degree_tables/B69_b338_b423_k7_h1_r0.tsv": "e8f580a2f5c6c4980cedc755498431aca9fae030eea4453d8df081d04f247628",
+    "degree/degree_tables/B69_b340_b420_k8_h1_r0.tsv": "439abbd9e3b0846d266751e7675e50767551f6aced4c441803e07da884ae1d2e",
+    "degree/degree_tables/B69_b342_b417_k9_h1_r0.tsv": "946cd236cf0764d8fa9661e463e732cc5944d2039a464a2933ceb92dae2c4edf",
+    "degree/degree_tables/B69_b344_b414_k10_h1_r0.tsv": "43515f23ddf14c9a61de94999de686013609a118b06eb9310502b5b42e2c78a2",
+    "degree/degree_tables/B69_b346_b411_k11_h1_r0.tsv": "43515f23ddf14c9a61de94999de686013609a118b06eb9310502b5b42e2c78a2"
+  },
+  "results": [
+    {
+      "B": 67,
+      "profile": [
+        28,
+        33,
+        6,
+        0
+      ],
+      "rep": 0,
+      "vectors": 0,
+      "sigma_sum": 18,
+      "minimum_rich_lines": 17,
+      "kappa_budget": -3,
+      "residue_histogram": {},
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 67,
+      "profile": [
+        30,
+        30,
+        7,
+        0
+      ],
+      "rep": 0,
+      "vectors": 5,
+      "sigma_sum": 19,
+      "minimum_rich_lines": 17,
+      "kappa_budget": -2,
+      "residue_histogram": {
+        "16": 4,
+        "19": 1
+      },
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 67,
+      "profile": [
+        32,
+        27,
+        8,
+        0
+      ],
+      "rep": 0,
+      "vectors": 70,
+      "sigma_sum": 20,
+      "minimum_rich_lines": 17,
+      "kappa_budget": -1,
+      "residue_histogram": {
+        "14": 6,
+        "17": 27,
+        "20": 34,
+        "23": 3
+      },
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 67,
+      "profile": [
+        34,
+        24,
+        9,
+        0
+      ],
+      "rep": 0,
+      "vectors": 218,
+      "sigma_sum": 21,
+      "minimum_rich_lines": 17,
+      "kappa_budget": 0,
+      "residue_histogram": {
+        "15": 28,
+        "18": 109,
+        "21": 78,
+        "24": 3
+      },
+      "reason": "positive_residue_exceeds_restored_melchior_budget"
+    },
+    {
+      "B": 67,
+      "profile": [
+        36,
+        21,
+        10,
+        0
+      ],
+      "rep": 0,
+      "vectors": 230,
+      "sigma_sum": 22,
+      "minimum_rich_lines": 17,
+      "kappa_budget": 1,
+      "residue_histogram": {
+        "13": 7,
+        "16": 82,
+        "19": 121,
+        "22": 20
+      },
+      "reason": "positive_residue_exceeds_restored_melchior_budget"
+    },
+    {
+      "B": 67,
+      "profile": [
+        38,
+        18,
+        11,
+        0
+      ],
+      "rep": 0,
+      "vectors": 71,
+      "sigma_sum": 23,
+      "minimum_rich_lines": 17,
+      "kappa_budget": 2,
+      "residue_histogram": {
+        "14": 22,
+        "17": 49
+      },
+      "reason": "positive_residue_exceeds_restored_melchior_budget"
+    },
+    {
+      "B": 67,
+      "profile": [
+        40,
+        15,
+        12,
+        0
+      ],
+      "rep": 0,
+      "vectors": 7,
+      "sigma_sum": 24,
+      "minimum_rich_lines": 17,
+      "kappa_budget": 3,
+      "residue_histogram": {
+        "12": 7
+      },
+      "reason": "positive_residue_exceeds_restored_melchior_budget"
+    },
+    {
+      "B": 68,
+      "profile": [
+        28,
+        38,
+        0,
+        2
+      ],
+      "rep": 0,
+      "vectors": 1,
+      "sigma_sum": 24,
+      "minimum_rich_lines": 18,
+      "kappa_budget": -6,
+      "residue_histogram": {
+        "0": 1
+      },
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 68,
+      "profile": [
+        28,
+        38,
+        0,
+        2
+      ],
+      "rep": 1,
+      "vectors": 1,
+      "sigma_sum": 24,
+      "minimum_rich_lines": 18,
+      "kappa_budget": -6,
+      "residue_histogram": {
+        "0": 1
+      },
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 68,
+      "profile": [
+        28,
+        38,
+        0,
+        2
+      ],
+      "rep": 2,
+      "vectors": 1,
+      "sigma_sum": 24,
+      "minimum_rich_lines": 18,
+      "kappa_budget": -6,
+      "residue_histogram": {
+        "0": 1
+      },
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 68,
+      "profile": [
+        30,
+        35,
+        1,
+        2
+      ],
+      "rep": 0,
+      "vectors": 16,
+      "sigma_sum": 25,
+      "minimum_rich_lines": 18,
+      "kappa_budget": -5,
+      "residue_histogram": {
+        "10": 16
+      },
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 68,
+      "profile": [
+        30,
+        35,
+        1,
+        2
+      ],
+      "rep": 1,
+      "vectors": 0,
+      "sigma_sum": 25,
+      "minimum_rich_lines": 18,
+      "kappa_budget": -5,
+      "residue_histogram": {},
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 68,
+      "profile": [
+        30,
+        35,
+        1,
+        2
+      ],
+      "rep": 2,
+      "vectors": 0,
+      "sigma_sum": 25,
+      "minimum_rich_lines": 18,
+      "kappa_budget": -5,
+      "residue_histogram": {},
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 68,
+      "profile": [
+        32,
+        32,
+        2,
+        2
+      ],
+      "rep": 0,
+      "vectors": 320,
+      "sigma_sum": 26,
+      "minimum_rich_lines": 18,
+      "kappa_budget": -4,
+      "residue_histogram": {
+        "5": 68,
+        "8": 165,
+        "11": 72,
+        "14": 15
+      },
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 68,
+      "profile": [
+        32,
+        32,
+        2,
+        2
+      ],
+      "rep": 1,
+      "vectors": 85,
+      "sigma_sum": 26,
+      "minimum_rich_lines": 18,
+      "kappa_budget": -4,
+      "residue_histogram": {
+        "5": 27,
+        "8": 58
+      },
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 68,
+      "profile": [
+        32,
+        32,
+        2,
+        2
+      ],
+      "rep": 2,
+      "vectors": 0,
+      "sigma_sum": 26,
+      "minimum_rich_lines": 18,
+      "kappa_budget": -4,
+      "residue_histogram": {},
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 68,
+      "profile": [
+        34,
+        29,
+        3,
+        2
+      ],
+      "rep": 0,
+      "vectors": 728,
+      "sigma_sum": 27,
+      "minimum_rich_lines": 18,
+      "kappa_budget": -3,
+      "residue_histogram": {
+        "0": 6,
+        "3": 76,
+        "6": 268,
+        "9": 268,
+        "12": 94,
+        "15": 16
+      },
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 68,
+      "profile": [
+        34,
+        29,
+        3,
+        2
+      ],
+      "rep": 1,
+      "vectors": 120,
+      "sigma_sum": 27,
+      "minimum_rich_lines": 18,
+      "kappa_budget": -3,
+      "residue_histogram": {
+        "3": 12,
+        "6": 59,
+        "9": 49
+      },
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 68,
+      "profile": [
+        34,
+        29,
+        3,
+        2
+      ],
+      "rep": 2,
+      "vectors": 0,
+      "sigma_sum": 27,
+      "minimum_rich_lines": 18,
+      "kappa_budget": -3,
+      "residue_histogram": {},
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 68,
+      "profile": [
+        36,
+        26,
+        4,
+        2
+      ],
+      "rep": 0,
+      "vectors": 342,
+      "sigma_sum": 28,
+      "minimum_rich_lines": 18,
+      "kappa_budget": -2,
+      "residue_histogram": {
+        "4": 19,
+        "7": 104,
+        "10": 160,
+        "13": 54,
+        "16": 5
+      },
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 68,
+      "profile": [
+        36,
+        26,
+        4,
+        2
+      ],
+      "rep": 1,
+      "vectors": 474,
+      "sigma_sum": 28,
+      "minimum_rich_lines": 18,
+      "kappa_budget": -2,
+      "residue_histogram": {
+        "4": 13,
+        "7": 108,
+        "10": 232,
+        "13": 108,
+        "16": 13
+      },
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 68,
+      "profile": [
+        36,
+        26,
+        4,
+        2
+      ],
+      "rep": 2,
+      "vectors": 448,
+      "sigma_sum": 28,
+      "minimum_rich_lines": 18,
+      "kappa_budget": -2,
+      "residue_histogram": {
+        "4": 5,
+        "7": 72,
+        "10": 211,
+        "13": 138,
+        "16": 22
+      },
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 68,
+      "profile": [
+        38,
+        23,
+        5,
+        2
+      ],
+      "rep": 0,
+      "vectors": 30,
+      "sigma_sum": 29,
+      "minimum_rich_lines": 18,
+      "kappa_budget": -1,
+      "residue_histogram": {
+        "8": 8,
+        "11": 18,
+        "14": 4
+      },
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 68,
+      "profile": [
+        38,
+        23,
+        5,
+        2
+      ],
+      "rep": 1,
+      "vectors": 66,
+      "sigma_sum": 29,
+      "minimum_rich_lines": 18,
+      "kappa_budget": -1,
+      "residue_histogram": {
+        "8": 14,
+        "11": 37,
+        "14": 15
+      },
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 68,
+      "profile": [
+        38,
+        23,
+        5,
+        2
+      ],
+      "rep": 2,
+      "vectors": 84,
+      "sigma_sum": 29,
+      "minimum_rich_lines": 18,
+      "kappa_budget": -1,
+      "residue_histogram": {
+        "8": 18,
+        "11": 42,
+        "14": 22,
+        "17": 2
+      },
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 68,
+      "profile": [
+        40,
+        20,
+        6,
+        2
+      ],
+      "rep": 0,
+      "vectors": 0,
+      "sigma_sum": 30,
+      "minimum_rich_lines": 18,
+      "kappa_budget": 0,
+      "residue_histogram": {},
+      "reason": "regenerated_degree_domain_empty"
+    },
+    {
+      "B": 68,
+      "profile": [
+        40,
+        20,
+        6,
+        2
+      ],
+      "rep": 1,
+      "vectors": 0,
+      "sigma_sum": 30,
+      "minimum_rich_lines": 18,
+      "kappa_budget": 0,
+      "residue_histogram": {},
+      "reason": "regenerated_degree_domain_empty"
+    },
+    {
+      "B": 68,
+      "profile": [
+        40,
+        20,
+        6,
+        2
+      ],
+      "rep": 2,
+      "vectors": 0,
+      "sigma_sum": 30,
+      "minimum_rich_lines": 18,
+      "kappa_budget": 0,
+      "residue_histogram": {},
+      "reason": "regenerated_degree_domain_empty"
+    },
+    {
+      "B": 69,
+      "profile": [
+        26,
+        41,
+        1,
+        1
+      ],
+      "rep": 0,
+      "vectors": 0,
+      "sigma_sum": 25,
+      "minimum_rich_lines": 19,
+      "kappa_budget": -14,
+      "residue_histogram": {},
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 69,
+      "profile": [
+        28,
+        38,
+        2,
+        1
+      ],
+      "rep": 0,
+      "vectors": 0,
+      "sigma_sum": 26,
+      "minimum_rich_lines": 19,
+      "kappa_budget": -13,
+      "residue_histogram": {},
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 69,
+      "profile": [
+        30,
+        35,
+        3,
+        1
+      ],
+      "rep": 0,
+      "vectors": 0,
+      "sigma_sum": 27,
+      "minimum_rich_lines": 19,
+      "kappa_budget": -12,
+      "residue_histogram": {},
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 69,
+      "profile": [
+        32,
+        32,
+        4,
+        1
+      ],
+      "rep": 0,
+      "vectors": 660,
+      "sigma_sum": 28,
+      "minimum_rich_lines": 19,
+      "kappa_budget": -11,
+      "residue_histogram": {
+        "4": 9,
+        "7": 91,
+        "10": 352,
+        "13": 173,
+        "16": 35
+      },
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 69,
+      "profile": [
+        34,
+        29,
+        5,
+        1
+      ],
+      "rep": 0,
+      "vectors": 4724,
+      "sigma_sum": 29,
+      "minimum_rich_lines": 19,
+      "kappa_budget": -10,
+      "residue_histogram": {
+        "2": 1,
+        "5": 123,
+        "8": 942,
+        "11": 1965,
+        "14": 1299,
+        "17": 342,
+        "20": 50,
+        "23": 2
+      },
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 69,
+      "profile": [
+        36,
+        26,
+        6,
+        1
+      ],
+      "rep": 0,
+      "vectors": 12738,
+      "sigma_sum": 30,
+      "minimum_rich_lines": 19,
+      "kappa_budget": -9,
+      "residue_histogram": {
+        "0": 2,
+        "3": 65,
+        "6": 748,
+        "9": 2817,
+        "12": 4580,
+        "15": 3300,
+        "18": 1079,
+        "21": 145,
+        "24": 2
+      },
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 69,
+      "profile": [
+        38,
+        23,
+        7,
+        1
+      ],
+      "rep": 0,
+      "vectors": 12021,
+      "sigma_sum": 31,
+      "minimum_rich_lines": 19,
+      "kappa_budget": -8,
+      "residue_histogram": {
+        "1": 4,
+        "4": 90,
+        "7": 765,
+        "10": 2772,
+        "13": 4401,
+        "16": 3071,
+        "19": 852,
+        "22": 66
+      },
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 69,
+      "profile": [
+        40,
+        20,
+        8,
+        1
+      ],
+      "rep": 0,
+      "vectors": 4090,
+      "sigma_sum": 32,
+      "minimum_rich_lines": 19,
+      "kappa_budget": -7,
+      "residue_histogram": {
+        "2": 4,
+        "5": 54,
+        "8": 429,
+        "11": 1298,
+        "14": 1485,
+        "17": 671,
+        "20": 142,
+        "23": 7
+      },
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 69,
+      "profile": [
+        42,
+        17,
+        9,
+        1
+      ],
+      "rep": 0,
+      "vectors": 300,
+      "sigma_sum": 33,
+      "minimum_rich_lines": 19,
+      "kappa_budget": -6,
+      "residue_histogram": {
+        "6": 15,
+        "9": 94,
+        "12": 93,
+        "15": 59,
+        "18": 29,
+        "21": 9,
+        "24": 1
+      },
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 69,
+      "profile": [
+        44,
+        14,
+        10,
+        1
+      ],
+      "rep": 0,
+      "vectors": 0,
+      "sigma_sum": 34,
+      "minimum_rich_lines": 19,
+      "kappa_budget": -5,
+      "residue_histogram": {},
+      "reason": "negative_restored_melchior_budget"
+    },
+    {
+      "B": 69,
+      "profile": [
+        46,
+        11,
+        11,
+        1
+      ],
+      "rep": 0,
+      "vectors": 0,
+      "sigma_sum": 35,
+      "minimum_rich_lines": 19,
+      "kappa_budget": -4,
+      "residue_histogram": {},
+      "reason": "negative_restored_melchior_budget"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "path": "formalization/Erdos506/Finite/BitVecCounts.lean",
+    "body_sha256": "6180f3b137419b619beb1cf9da68fd8f393cf4da5cf0e79ddc32c28dffb79129",
+    "body_unchanged": true,
+    "old_imports": "import Mathlib",
+    "new_imports": "import Init.Data.BitVec.Lemmas\nimport Batteries.Data.BitVec.Lemmas\nimport Mathlib.Data.BitVec\nimport Mathlib.Algebra.BigOperators.Fin\nimport Mathlib.Algebra.BigOperators.Ring.Finset\nimport Mathlib.Data.Fintype.Card"
+  },
+  {
+    "path": "formalization/Erdos506/Finite/FanoBV.lean",
+    "body_sha256": "40047d37b9d6f768716bbc86afc2c7a3c2a2061193e4dee44ff3e0d2127d445d",
+    "body_unchanged": true,
+    "old_imports": "import Mathlib",
+    "new_imports": "import Init.Data.BitVec.Lemmas\nimport Mathlib.Data.BitVec\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Tactic.IntervalCases"
+  },
+  {
+    "path": "formalization/Erdos506/Finite/FanoDesign.lean",
+    "body_sha256": "91bc1820f4f0f9eff32c181dfd3e02814bc1ee00447847cdeb0b40f15eaf6e2c",
+    "body_unchanged": true,
+    "old_imports": "import Erdos506.Finite.FanoBV\nimport Erdos506.Finite.BitVecCounts",
+    "new_imports": "import Erdos506.Finite.FanoBV\nimport Erdos506.Finite.BitVecCounts\nimport Mathlib.Tactic.FinCases"
+  },
+  {
+    "path": "formalization/Erdos506/Finite/SixFiveBV.lean",
+    "body_sha256": "026618ec14a046bce8ef3c4ce60a83154791536618a25d33d1d394f647e38367",
+    "body_unchanged": true,
+    "old_imports": "import Mathlib",
+    "new_imports": "import Init.Data.BitVec.Lemmas"
+  },
+  {
+    "path": "formalization/Erdos506/Finite/SixFiveClassification.lean",
+    "body_sha256": "0a154a2bd06a274cc3f6ccd47f8af98828fb4fbc443f55e5d8e22b7997924478",
+    "body_unchanged": true,
+    "old_imports": "import Erdos506.Finite.SixFiveBV\nimport Erdos506.Finite.BitVecCounts",
+    "new_imports": "import Erdos506.Finite.SixFiveBV\nimport Erdos506.Finite.BitVecCounts\nimport Mathlib.Data.FinEnum\nimport Mathlib.Algebra.Order.BigOperators.Group.Finset\nimport Mathlib.Tactic.NormNum\nimport Mathlib.Tactic.FinCases\nimport Mathlib.Tactic.IntervalCases"
+  },
+  {
+    "path": "formalization/Erdos506/Finite/UngarSixWeightedIntervals.lean",
+    "body_sha256": "6b995ac7d38332d41c0b8644a70885a4f937765d199e3451411bdef70dbe010f",
+    "body_unchanged": true,
+    "old_imports": "import Mathlib",
+    "new_imports": "import Mathlib.LinearAlgebra.Matrix.Notation\nimport Mathlib.Tactic.FinCases"
+  },
+  {
+    "path": "formalization/Erdos506/Incidence/MelchiorCombinatorics.lean",
+    "body_sha256": "52b634ebe8bbd168bf16c2828dad7d8536aa3f4f19844c0611fd20795d59983c",
+    "body_unchanged": true,
+    "old_imports": "import Mathlib",
+    "new_imports": "import Mathlib.Algebra.BigOperators.Group.Finset.Basic\nimport Mathlib.Algebra.BigOperators.Ring.Finset\nimport Mathlib.Algebra.Order.BigOperators.Group.Finset\nimport Mathlib.Data.Fintype.Card\nimport Mathlib.Tactic.NormNum"
+  },
+  {
+    "path": "formalization/Erdos506/Incidence/RealProjectiveArrangementTopology.lean",
+    "body_sha256": "381a08be9407f7ba1d7348adab2ab34219857fbb5920b0cabde209c99afd48df",
+    "body_unchanged": true,
+    "old_imports": "import Erdos506.Incidence.RealProjectiveArrangementFaces\nimport Mathlib.Data.Sign.Basic\nimport Mathlib.Algebra.Module.Submodule.Union\nimport Mathlib.Topology.Constructions\nimport Mathlib.Topology.Maps.Basic\nimport Mathlib.Topology.Algebra.Module.FiniteDimension\nimport Mathlib.Topology.Algebra.Module.LocallyConvex\nimport Mathlib.Topology.Connected.TotallyDisconnected\nimport Mathlib.Topology.Connected.LocallyConnected\nimport Mathlib.Topology.Connected.LocPathConnected\nimport Mathlib.Topology.Instances.Sign\nimport Mathlib.Analysis.Convex.PathConnected\nimport Mathlib.Analysis.Normed.Module.Connected",
+    "new_imports": "import Erdos506.Incidence.RealProjectiveArrangementFaces\nimport Mathlib.Data.Sign.Basic\nimport Mathlib.Data.Real.StarOrdered\nimport Mathlib.Algebra.Module.Submodule.Union\nimport Mathlib.Topology.Constructions\nimport Mathlib.Topology.Maps.Basic\nimport Mathlib.Topology.Algebra.Module.FiniteDimension\nimport Mathlib.Topology.Algebra.Module.LocallyConvex\nimport Mathlib.Topology.Connected.TotallyDisconnected\nimport Mathlib.Topology.Connected.LocallyConnected\nimport Mathlib.Topology.Connected.LocPathConnected\nimport Mathlib.Topology.Instances.Sign\nimport Mathlib.Analysis.Convex.PathConnected\nimport Mathlib.Analysis.Normed.Module.Connected"
+  }
+]

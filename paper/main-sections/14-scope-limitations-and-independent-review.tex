@@ -1,6 +1,24 @@
 \section{Scope, limitations, and independent review}
 
-The result is a computer-assisted theorem, not a formal proof in a proof assistant.  The human-readable reductions isolate finite exact searches, but trust remains distributed among the mathematical reductions, source code, compiler/runtime, and retained certificates.  The archive substantially narrows the trusted computing base by using exact integer/rational arithmetic, independent cross-checks for critical branches, manifests, clean extraction, and replay.
+The corrected twelve-point argument is a computer-assisted proof with stated
+incidence and classification inputs.  The independent Lean development
+\cite{wronaformal2026} additionally proves the exact minimum for every
+$n\ge4$ in a formulation over actual finite subsets of the real Euclidean
+plane.  The audit checked the count-preserving bridge, lower bound,
+attaining constructions, and a separately written literal statement of the
+formula.  The successful axiom checks report only \texttt{propext},
+\texttt{Classical.choice}, and \texttt{Quot.sound}.
 
-Particularly valuable independent work would include a clean-room implementation of the $n=12$ allowable classification, the $B=80$ residual search, the $B=82$ $D$-frame line test, or the $23T+9D$ projective obstruction.  Any discovered error should be reported against the immutable release checksum and the exact case identifier.
+This formal verification applies to those Lean statements and their proof
+terms.  It does not certify every Python/C++ implementation, the withdrawn
+fourteen-point protocol, or every sentence of the informal manuscript.
+Interpreting the statement correctly, auditing external mathematical inputs,
+and reviewing the source-to-claim correspondence remain substantive tasks.
+The exact Lean revision and import-only build patch are disclosed; no proof
+body was changed to obtain the successful compilation.
 
+The repository preserves the error record and positive regression controls.
+Further independent review is especially useful for the new full
+twelve-point domain reduction, the $B=80$ residual search, the $B=82$
+line test, and the $23T+9D$ projective obstruction.  Discovered errors should
+be identified by immutable release checksum and exact case or theorem name.

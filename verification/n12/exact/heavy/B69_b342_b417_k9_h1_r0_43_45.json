@@ -1,0 +1,11 @@
+{
+  "stem": "B69_b342_b417_k9_h1_r0",
+  "total": 45,
+  "start": 43,
+  "end": 45,
+  "status": "SUPERSEDED_NONCERTIFYING",
+  "returncode": 0,
+  "seconds": 40.65106463432312,
+  "historical_noncertifying": true,
+  "historical_status": "DONE"
+}

@@ -1,31 +1,14 @@
-# GitHub Release `v1.0.2` — completed checklist
+# GitHub Release v1.0.3 — verification checklist
 
-Release [`v1.0.2`](https://github.com/DenisUkranian/erdos-506-circles/releases/tag/v1.0.2) has been published successfully.
+The detailed evidence and limitations are in [FINAL_RELEASE_AUDIT.md](FINAL_RELEASE_AUDIT.md). The release workflow checks its packaging conditions before publication and refuses to overwrite an existing version.
 
-Completed:
+- [x] Preserve repository name, manuscript titles, existing source paths, and standard asset names.
+- [x] Document both substantive twelve-point defects and their positive regression controls.
+- [x] Replace the twelve-point proof with the full-domain restored-centre argument and fresh terminal checks.
+- [x] Retire the invalid fourteen-point computational certificate and retain the independently checked positive pseudoline trace.
+- [x] Compile the independent full Lean proof and literal Euclidean endpoint; audit transitive axioms.
+- [x] Attribute the formalization and disclose source pins, import-only patch, and Apache license.
+- [x] Reject unresolved solver results and missing or incomplete n15 orbit inputs.
+- [x] Distinguish fresh runs, retained certificates, historical invalid logs, and formal verification.
 
-- [x] deterministic corrected `Erdos506.zip` build;
-- [x] executable modes preserved for all shell runners;
-- [x] vendored `cadical-wasm@0.1.2`, SymPy 1.14.0, and mpmath 1.3.0 checked offline;
-- [x] quick and v1.0.2 structural audits passed;
-- [x] complete clean replay passed;
-- [x] all 61 AA and 61 AB `n=10` branches passed;
-- [x] complete `n=12` package passed;
-- [x] active `n=13` packages for `B=80,81,82,83` passed;
-- [x] extended `n=14` replay, including all 286 labelled placements, passed;
-- [x] fail-closed damaged-archive tests passed;
-- [x] nine release assets uploaded;
-- [x] release published as public, non-draft, non-pre-release, and Latest;
-- [x] tag `v1.0.2` verified at `0fecffaecd3a53999aaef1b8a23a4665088af938`;
-- [x] every public GitHub API asset digest matched its frozen expected SHA-256;
-- [x] exact frozen upload bytes passed fresh quick and structural audits.
-
-Canonical archive SHA-256:
-
-```text
-100316dcf37b1f424cf93df9e36ab539a3e97c3fdb05c87d641fd181bffd6298
-```
-
-Verification boundary: direct post-publication browser download was blocked, so no independent consumer-side byte-download replay is claimed. The public API digest comparison and exact-byte local replays are reported separately in `FINAL_RELEASE_AUDIT.md`.
-
-Historical `v1.0.0` remains unchanged. Use `v1.0.2` for current downloading, verification, and citation. Future substantive corrections require a new release version and checksums.
+The deterministic archive checks, PDF build checks, final asset digests, and publication/download results are recorded in the release audit and workflow output. Historical tags are never retargeted and historical release bytes are never replaced.

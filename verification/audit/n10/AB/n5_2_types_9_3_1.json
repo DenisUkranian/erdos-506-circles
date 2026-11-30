@@ -1,0 +1,22 @@
+{
+  "kind": "AB",
+  "name": "n5_2_types_9_3_1",
+  "ok": true,
+  "arguments": [
+    "--num-five-circles",
+    "2",
+    "--num-four-blocks",
+    "19",
+    "--num-four-lines",
+    "0",
+    "--num-lines",
+    "13",
+    "--line-type-counts",
+    "9",
+    "3",
+    "1"
+  ],
+  "elapsed_seconds": 3.317,
+  "solver_output": "status unsatisfiable\nelapsed_seconds 1.827\n",
+  "cnf_sha256": "87ddbaa2ce4b519c41eb945bc1329a9fef676a85b5f9d6a2b7be36c4edf8938b"
+}

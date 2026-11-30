@@ -1,0 +1,106 @@
+B=56 arithmetic profiles = 15
+b6=4 terminal: min pair intersections 15 > capacity 12
+Kelly-Moser ordinary-line input = 5
+forced q,L = 40 16 and all rich lines are triples
+Erdos506 n=11 B=56 frontend: PASSED
+candidate 5-blocks=181 max pairwise-intersection<=2 family=6 nodes=5300
+Erdos506 n=11 B=56 five-block cap: PASSED
+leave0 labelled=2160
+ aut=8640
+ line_orbits=2
+  L0 laut=12 Hraw=10 Horb=3
+  L1 laut=6 Hraw=9 Horb=3
+leave1 labelled=2160
+ aut=480
+ line_orbits=5
+  L0 laut=1 Hraw=6 Horb=6
+  L1 laut=1 Hraw=7 Horb=7
+  L2 laut=1 Hraw=8 Horb=8
+  L3 laut=1 Hraw=7 Horb=7
+  L4 laut=2 Hraw=9 Horb=6
+leave2 labelled=1680
+ aut=336
+ line_orbits=7
+  L0 laut=2 Hraw=5 Horb=4
+  L1 laut=2 Hraw=5 Horb=4
+  L2 laut=1 Hraw=5 Horb=5
+  L3 laut=1 Hraw=6 Horb=6
+  L4 laut=2 Hraw=7 Horb=5
+  L5 laut=1 Hraw=5 Horb=5
+  L6 laut=2 Hraw=5 Horb=4
+leave3 labelled=1296
+ aut=1152
+ line_orbits=4
+  L0 laut=4 Hraw=6 Horb=5
+  L1 laut=8 Hraw=8 Horb=4
+  L2 laut=4 Hraw=6 Horb=2
+  L3 laut=2 Hraw=5 Horb=4
+TOTAL_LH=88
+Erdos506 n=11 B=56 line+carrier census: PASSED
+k=0 SAT=9 UNSAT=79 five-families-tested=88 four-pack-calls=88
+survivor ids: 2 26 39 52 58 63 72 77 81
+Erdos506 n=11 B=56 exact block branch k=0: PASSED
+k=1 SAT=0 UNSAT=88 five-families-tested=3223 four-pack-calls=3223
+survivor ids:
+Erdos506 n=11 B=56 exact block branch k=1: PASSED
+k=2 SAT=0 UNSAT=88 five-families-tested=31330 four-pack-calls=31330
+survivor ids:
+Erdos506 n=11 B=56 exact block branch k=2: PASSED
+k=3 SAT=0 UNSAT=88 five-families-tested=91726 four-pack-calls=91726
+survivor ids:
+Erdos506 n=11 B=56 exact block branch k=3: PASSED
+k=4 SAT=1 UNSAT=87 five-families-tested=70661 four-pack-calls=70661
+survivor ids: 39
+Erdos506 n=11 B=56 exact block branch k=4: PASSED
+k=5 SAT=0 UNSAT=88 five-families-tested=15989 four-pack-calls=15989
+survivor ids:
+Erdos506 n=11 B=56 exact block branch k=5: PASSED
+k=6 SAT=0 UNSAT=88 five-families-tested=682 four-pack-calls=682
+survivor ids:
+Erdos506 n=11 B=56 exact block branch k=6: PASSED
+ai=2 line=1015 comp=0,0,30 SAT nodes=968
+ai=2 line=1015 comp=1,0,29 SAT nodes=1050
+ai=2 line=1015 comp=1,1,28 UNSAT nodes=298422
+ai=2 line=1015 comp=1,2,27 UNSAT nodes=330912
+ai=2 line=1015 comp=2,0,28 UNSAT nodes=163679
+ai=2 line=1015 comp=2,1,27 UNSAT nodes=266560
+ai=26 line=2014 comp=0,0,30 SAT nodes=1069
+ai=26 line=2014 comp=1,0,29 SAT nodes=1088
+ai=26 line=2014 comp=1,1,28 UNSAT nodes=94720
+ai=26 line=2014 comp=1,2,27 UNSAT nodes=100970
+ai=26 line=2014 comp=2,0,28 UNSAT nodes=1
+ai=39 line=2014 comp=0,0,30 SAT nodes=1031
+ai=39 line=2014 comp=1,0,29 SAT nodes=1141
+ai=39 line=2014 comp=1,1,28 UNSAT nodes=95592
+ai=39 line=2014 comp=1,2,27 UNSAT nodes=102752
+ai=39 line=2014 comp=2,0,28 UNSAT nodes=1
+ai=52 line=2113 comp=1,0,29 SAT nodes=246
+ai=52 line=2113 comp=1,1,28 UNSAT nodes=25968
+ai=52 line=2113 comp=2,0,28 UNSAT nodes=1
+ai=58 line=2113 comp=1,0,29 SAT nodes=129
+ai=58 line=2113 comp=1,1,28 UNSAT nodes=50152
+ai=58 line=2113 comp=2,0,28 UNSAT nodes=1
+ai=63 line=2113 comp=1,0,29 SAT nodes=261
+ai=63 line=2113 comp=1,1,28 UNSAT nodes=33674
+ai=63 line=2113 comp=2,0,28 UNSAT nodes=1
+ai=72 line=2113 comp=1,0,29 SAT nodes=73
+ai=72 line=2113 comp=1,1,28 UNSAT nodes=36177
+ai=72 line=2113 comp=2,0,28 UNSAT nodes=1
+ai=77 line=2014 comp=0,0,30 SAT nodes=31
+ai=77 line=2014 comp=1,0,29 SAT nodes=31
+ai=77 line=2014 comp=1,1,28 UNSAT nodes=109705
+ai=77 line=2014 comp=1,2,27 UNSAT nodes=117549
+ai=77 line=2014 comp=2,0,28 UNSAT nodes=1
+ai=81 line=2014 comp=0,0,30 SAT nodes=154
+ai=81 line=2014 comp=1,0,29 SAT nodes=31
+ai=81 line=2014 comp=1,1,28 UNSAT nodes=95492
+ai=81 line=2014 comp=1,2,27 UNSAT nodes=103372
+ai=81 line=2014 comp=2,0,28 UNSAT nodes=1
+SURVIVING_COMPS=14 and every survivor has n2>=29,n1=0
+Erdos506 n=11 B=56 k=0 composition terminal: PASSED
+unique k=4 line orbit row = 39
+projective determinant equations: a+c=0, -a+b=0, -b+c=0 -> point collision
+D6 fixed-point-free involutions = 4
+k=0: n2>=29 forces at least 5 distinct involution matchings > 4
+Erdos506 n=11 B=56 geometric terminals: PASSED
+PHASE 3 PASSED: B=56 impossible

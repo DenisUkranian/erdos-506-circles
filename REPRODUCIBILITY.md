@@ -1,73 +1,79 @@
 # Reproducibility protocol
 
-## Canonical object
+## Corrected object
 
-The canonical proof bundle is the GitHub Release asset `Erdos506.zip` attached to release [`v1.0.2`](https://github.com/DenisUkranian/erdos-506-circles/releases/tag/v1.0.2).
-
-Expected SHA-256:
+Use `Erdos506.zip` from [release v1.0.3](https://github.com/DenisUkranian/erdos-506-circles/releases/tag/v1.0.3), SHA-256:
 
 ```text
-100316dcf37b1f424cf93df9e36ab539a3e97c3fdb05c87d641fd181bffd6298
+851dbe38d070b2df1f877a4409eefb5a2933d586a7fa8511f58083c9851536fd
 ```
 
-Download it to `verification/Erdos506.zip`.
+The predecessor `v1.0.2` archive remains unchanged with SHA-256 `100316dcf37b1f424cf93df9e36ab539a3e97c3fdb05c87d641fd181bffd6298`. Its twelve- and fourteen-point proof defects are explained in [ERRATA.md](ERRATA.md).
 
-## Quick and structural audits
+## Integrity and structural checks
+
+Place the corrected archive at `verification/Erdos506.zip` and run:
 
 ```bash
 bash verify_repository.sh
 ```
 
-Expected markers:
+Expected markers include `ERDOS506_QUICK_AUDIT=PASSED`, `ERDOS506_V102_AUDIT=PASSED`, `ERDOS506_V103_AUDIT=PASSED`, and `ERDOS506_REPOSITORY_QUICK=PASSED`. The historical v1.0.2 script name is retained as a compatibility check. These markers do not mean all finite searches have just been rerun.
 
-```text
-ERDOS506_QUICK_AUDIT=PASSED
-ERDOS506_V102_AUDIT=PASSED
-ERDOS506_REPOSITORY_QUICK=PASSED
-```
+## Independent formal replay
 
-The archive vendors and checksums `cadical-wasm@0.1.2` for the offline `n=10` SAT replay and SymPy 1.14.0 plus mpmath 1.3.0 for symbolic terminals. Network access is not part of verification.
-
-## Full replay
+Follow [verification/lean/README.md](verification/lean/README.md). The source is Rafał Wrona’s project at `f647646e77e48c10cf7928d5203214b520537506`, with Lean 4.30.0 and Mathlib `c5ea00351c28e24afc9f0f84379aa41082b1188f`. The disclosed eight-file patch changes imports only. No original proof body is changed.
 
 ```bash
-rm -rf /tmp/erdos506-full
-mkdir -p /tmp/erdos506-full
-unzip -q verification/Erdos506.zip -d /tmp/erdos506-full
-cd /tmp/erdos506-full/Erdos506
-python3 verify.py --full
+python3 verification/lean/verify.py --checkout /path/to/lean506-review --jobs 2
+```
+
+This prepares the pinned project and builds the real Euclidean endpoints and their axiom audits. Network access may be needed to prepare the toolchain, source, and dependency cache. The full upstream development and toolchain are not vendored in `Erdos506.zip`. An already prepared pinned source can be used with `--source`; see the script’s help for reuse of an isolated worktree. `--fresh` requests an additional environment replay through Lean’s kernel.
+
+## Full active replay
+
+```bash
+bash verify_repository.sh --full --lean-source /path/to/lean506-review
+```
+
+Equivalently, after extracting the archive:
+
+```bash
+cd Erdos506
+python3 verify.py --full --lean-source /path/to/lean506-review
+```
+
+The formal stage must actually execute before `ERDOS506_FULL_REPLAY=PASSED` can be issued. No retained log substitutes for it. The legacy fourteen-point scripts explicitly stop as noncertifying; their old successful outputs are historical execution records. The separate Lean proof supplies the fourteen-point result.
+
+The computational stages require Python 3, a C++ compiler, Node.js, Bash, and `unzip`. The archive retains the checksummed `cadical-wasm@0.1.2`, SymPy 1.14.0, and mpmath 1.3.0 dependencies. After Lean preparation, these replays can run offline. Do not use Python `-O`: required assertions must remain enabled, and the archive’s assertion-based entry points reject that mode.
+
+The full path runs all 61 AA and 61 AB ten-point branches and the complete new twelve-point domain and terminal checks. Thirteen-point packages audit exact retained certificates at their documented scope; this is not a new billion-node search. Retain stdout, commands, source hashes, tool versions, and exit codes. A timeout, missing input, nonzero solver exit, or unrecognized solver response is not an impossibility certificate.
+
+## Twelve-point proof alone
+
+```bash
+cd verification/n12
+bash run_full.sh --regenerate
 ```
 
 Expected final marker:
 
 ```text
-ERDOS506_FULL_REPLAY=PASSED
+ERDOS506_N12_COMPLETE=PASSED f12=51 proof=restored_melchior_complete_domain
 ```
 
-The full replay compiles C++ sources and runs every active proof package, including all 61 AA and 61 AB `n=10` branches and the extended `n=14` path with all 286 labelled placements. Some packages validate exact retained certificates rather than repeat exploratory searches; timeouts are never accepted as negative proofs. Runtime depends strongly on CPU speed. Use a stable Linux host and retain stdout, `uname -a`, Python version, and compiler version.
+This checks the full arithmetic domain, the restored-centre reduction, fresh B65 and B66 terminals, the exact 51-circle construction, corrected local classification, and compatibility degree tables. `--frontier-only` checks a strict subset and cannot emit the complete theorem marker. Legacy filenames such as `n12_allowed96.tsv` remain unchanged, although the corrected file has 97 rows.
 
-## Verification layers
+## Deterministic archive reconstruction
 
-1. release-asset checksum;
-2. outer archive checksum and manifest;
-3. nested package checksums and ZIP integrity;
-4. package-local manifests;
-5. exact retained-certificate audits;
-6. source recompilation and full enumeration where supported;
-7. theorem-value consistency checks;
-8. v1.0.2 packaging and historical-WIP boundary checks.
+```bash
+python3 tools/build_repaired_archive.py \
+  --source /path/to/v1.0.2/Erdos506.zip \
+  --output /path/to/rebuilt/Erdos506.zip
+```
 
-## Publication verification boundary
+The builder authenticates the predecessor, uses the frozen n12 manifest as an allowlist, applies reviewed base and outer overrides, preserves archive roots and executable modes, and refreshes active manifests. Compare the resulting hash with the corrected archive checksum above. Source ZIP reconstruction is documented in [paper/README.md](paper/README.md).
 
-The pre-publication frozen bytes passed the complete fail-closed gate. After publication, GitHub's public API digests for all nine uploaded assets matched their frozen expected SHA-256 values, and those exact frozen bytes passed fresh quick and structural audits. The execution environment blocked a direct post-publication browser download, so no independent consumer-side byte-download replay is claimed.
+## What the audit establishes
 
-## Independent audit request
-
-A strong independent audit could reimplement at least one of:
-
-- the `n=10` AA or AB SAT encodings;
-- the `n=12` local allowable-sequence classification;
-- the `n=13, B=80` 695-branch residual search;
-- the `n=13, B=82, k=14` line-skeleton test;
-- the `23T+9D` projective obstruction at `B=83`;
-- the `n=14` all-286 placement ledger.
+The exact completed runs and their boundaries are recorded in [FINAL_RELEASE_AUDIT.md](FINAL_RELEASE_AUDIT.md). In particular, compilation and formal axiom checks, fresh enumeration, retained-certificate validation, historical invalid runs, and packaging checks are reported separately. A numerical probability such as 99.9% is not inferred from a count of successful tests.

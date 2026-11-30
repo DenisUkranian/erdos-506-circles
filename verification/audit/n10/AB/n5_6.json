@@ -1,0 +1,12 @@
+{
+  "kind": "AB",
+  "name": "n5_6",
+  "ok": true,
+  "arguments": [
+    "--num-five-circles",
+    "6"
+  ],
+  "elapsed_seconds": 14.764,
+  "solver_output": "status unsatisfiable\nelapsed_seconds 13.281\n",
+  "cnf_sha256": "a348cff4328a5e38b632441a3bda4b4c30274194625ccf61714c3102c17f3db2"
+}

@@ -1,0 +1,124 @@
+{
+  "status": "PASS",
+  "scope": "Production dispatcher integration and failure-handling checks; no new all-package full replay is claimed.",
+  "production_source_files": [
+    {
+      "path": "archive-overrides/CHANGELOG_V103.md",
+      "sha256": "e9636cc0ee05aafb4e99a754ead83a9b46659a8e1798a73e4441ab687b35e035"
+    },
+    {
+      "path": "archive-overrides/FULL_REPLAY_AUDIT.md",
+      "sha256": "440251dcb14a2fa3038dd56b125fb05afda13a4a00ab17eda56f6c14d910be7d"
+    },
+    {
+      "path": "archive-overrides/README.md",
+      "sha256": "1a4424944659a566493c9a90f75ad28c5aaff56485e4334fe256d2d830532c9b"
+    },
+    {
+      "path": "archive-overrides/REQUIREMENTS.md",
+      "sha256": "98bc3040cb7234f12c4cf67e394f0dc56c55fdfe16d3798f15d96e6baac81996"
+    },
+    {
+      "path": "archive-overrides/STATUS.md",
+      "sha256": "bf1a8c95bde8b2f819212688bb950dac838aef554f6487554c2de58f587ce3c7"
+    },
+    {
+      "path": "archive-overrides/THEOREM.md",
+      "sha256": "879a605c51d38fd280bd7fc3d832586b9b739c0aca09a9f4c8c6ab64de7d056b"
+    },
+    {
+      "path": "archive-overrides/THIRD_PARTY_NOTICES.md",
+      "sha256": "f8c79a9a66927fa85319bcb529f44f05adcde35463b16b79dc52d4572ac646c2"
+    },
+    {
+      "path": "archive-overrides/audits/base/n14.log",
+      "sha256": "56811e38b65275f6401c338436f7f14bd3d5ebf145287421d3887b96f9de8b1f"
+    },
+    {
+      "path": "archive-overrides/audits/n12.log",
+      "sha256": "46cfc69e7e2f2a1c82edcf7d0b41f0bd831b0b1dac06c75d1bc4cfe9b2c361af"
+    },
+    {
+      "path": "archive-overrides/verify.py",
+      "sha256": "043c149d0b6f6e649caadbc4e2434648dbc5dc9bd43cc122954d3e3beb5ad0f8"
+    },
+    {
+      "path": "archive-overrides/verify_fresh_critical.py",
+      "sha256": "3835339394a7b190c77891562fcbcbf37f60aaee613301c4a9df91983d4bf213"
+    },
+    {
+      "path": "archive-overrides/verify_v102.py",
+      "sha256": "fb1d6b0aabac5c93bdf00941bf7c9ba9c8ec28da1ca042c2cc7805ea805d420f"
+    },
+    {
+      "path": "archive-overrides/verify_v103.py",
+      "sha256": "f945d123b35c35743ba1bc71704139925ee9b6218eef3a7c8cb15899a77d52ba"
+    },
+    {
+      "path": "base-overrides/99_PROVENANCE/V103_CORRECTION.md",
+      "sha256": "a68e3b2afd861f2cfd588c245d4984008417f2a62d4ddfb03feb7d667917298c"
+    },
+    {
+      "path": "base-overrides/n=14/01_COMPLETE_WORKING_PACKAGE/VERIFICATION_STATUS.md",
+      "sha256": "e2893dddeff1c45bcaed0032ccafdbe34d98e41d5659d1539db8d0922b61ed51"
+    },
+    {
+      "path": "base-overrides/n=14/01_COMPLETE_WORKING_PACKAGE/run_extended_final_n14.sh",
+      "sha256": "23258e1c0baa8e333694f219a8543868568000d06f2afcbdbe9d8c1a0b73aeae"
+    },
+    {
+      "path": "base-overrides/n=14/01_COMPLETE_WORKING_PACKAGE/run_fast_final_n14.sh",
+      "sha256": "e3111cbc9fa19bac19e82f6b0b8e2cd20a9e2f272cece46b394646a97f9c475b"
+    },
+    {
+      "path": "base-overrides/n=14/01_COMPLETE_WORKING_PACKAGE/sigma1/verify_sigma1_coverage_and_logs.py",
+      "sha256": "8ddd5917d90b364b5f740daf8225561978a998d5baeb063d9b1e1f2b1edf98f2"
+    },
+    {
+      "path": "base-overrides/n=14/01_COMPLETE_WORKING_PACKAGE/top_level/scan_10251_quota.py",
+      "sha256": "827eea618dd3ea199bc9de3dd26acec5cac64e8512297eb4e78c42629b5ac1c3"
+    },
+    {
+      "path": "base-overrides/n=15/01_COMPLETE_WORKING_PACKAGE/recovered_m6_full_independent/verify_h6_D0_all_five_orbit_terminals.cpp",
+      "sha256": "c3da0d32c298f0751933521d0da9b03c785503f6a0fc8976c9d85ef93348c33e"
+    }
+  ],
+  "checks": {
+    "python_syntax": "PASS (six owned Python scripts, via ast.parse)",
+    "shell_syntax": "PASS (two retired n14 shell entrypoints, via bash -n)",
+    "verify_v102": "PASS on scratch assembled archive",
+    "verify_v103": "PASS on scratch assembled archive",
+    "n14_retired_entrypoints": {
+      "count": 3,
+      "required_exit": 64,
+      "status": "PASS"
+    },
+    "n14_failed_solver": {
+      "solver": "/bin/false",
+      "status": "REJECTED"
+    },
+    "n15_invalid_inputs": {
+      "cases": 6,
+      "required_exit": 6,
+      "status": "REJECTED"
+    },
+    "n15_canonical_input_rows": {
+      "count": 13,
+      "status": "PASS"
+    },
+    "dispatcher_live_formal_gate_regressions": {
+      "count": 15,
+      "status": "PASS",
+      "note": "Explicit mock process boundaries; these tests are not mathematical proof evidence."
+    },
+    "scratch_outer_manifest": "PASS",
+    "scratch_formal_manifest": "PASS",
+    "n12_retained_audit_byte_identity": "PASS",
+    "n12_retained_audit_sha256": "46cfc69e7e2f2a1c82edcf7d0b41f0bd831b0b1dac06c75d1bc4cfe9b2c361af",
+    "generated_python_caches_in_owned_overrides": 0
+  },
+  "full_replay_performed": false,
+  "formal_live_proof_evidence": "The Lean owner separately reran the production formal verifier successfully; see formal/verified_logs/portable-validation.json. Optional --fresh is not enabled by default.",
+  "integration_archive_sha256": "5a3b955a727770dd80c06d8f3301e968539048cae525134843d5ba1c225b7dfa",
+  "integration_archive_note": "Temporary integration snapshot; not the final release archive and not its release checksum."
+}

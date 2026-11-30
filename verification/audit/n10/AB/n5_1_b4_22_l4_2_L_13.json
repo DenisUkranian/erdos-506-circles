@@ -1,0 +1,18 @@
+{
+  "kind": "AB",
+  "name": "n5_1_b4_22_l4_2_L_13",
+  "ok": true,
+  "arguments": [
+    "--num-five-circles",
+    "1",
+    "--num-four-blocks",
+    "22",
+    "--num-four-lines",
+    "2",
+    "--num-lines",
+    "13"
+  ],
+  "elapsed_seconds": 28.995,
+  "solver_output": "status unsatisfiable\nelapsed_seconds 27.880\n",
+  "cnf_sha256": "953a7aaccc108e0c1d9587e22b4b47ee2f265e31043b1f506ad31505f8811ccf"
+}

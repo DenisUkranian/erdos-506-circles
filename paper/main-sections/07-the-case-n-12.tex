@@ -1,51 +1,135 @@
 \section{The case $n=12$}
 
-Assume for contradiction that $q\le50$.  The inherited structural reduction gives
+\subsection{Correction and proof boundary}
+
+The original local table omitted the realizable row $(7,8,4,0)$, and a later
+terminal incorrectly treated failure from one fixed initial label order as
+nonallowability.  The argument below replaces those terminals.  The value of
+$f(12)$ is unchanged.  The corrected implementation retains the original
+filenames for compatibility and records the superseded computations explicitly.
+
+Assume that an admissible twelve-point set determines $q\le50$ proper circles.
+For carrier sizes $m=7,8,9,10,11$, \cref{eq:carrier} gives the lower bounds
+$61,73,85,76,51$, respectively.  Hence every generalized-circle block has
+size at most six.  Write $d_s(p)$ for the number of size-$s$ blocks through
+$p$, and $r_s$ and $r_s(p)$ for the corresponding numbers of rich straight
+lines globally and through $p$.
+
+Every rich line through a selected point uses at least two other selected
+points, so there are at most five such lines through each point.  Therefore
+$3L\le\sum_p\sum_s r_s(p)\le60$, and $B=q+L\le70$.  There are at most four
+six-blocks: any five would have total degree $30$ on twelve points.  Writing
+$e_p$ for their local degrees gives $\sum_p\binom{e_p}2\ge24$, whereas
+their pairwise intersections give an
+upper bound $2\binom52=20$.  The exact triple partition becomes
 \[
- 67\le B\le69,
+ b_3+4b_4+10b_5+20b_6=220.
 \]
-and leaves twenty-five generalized-circle profiles.  A complete local generalized-allowable-sequence classification contains 118 relevant local types: 96 have explicit witnesses and 22 are exhaustively impossible.  No timeout is interpreted as impossibility.  The classification reduces the frontier to the thirteen profiles in \cref{tab:n12profiles}; the profile coordinates are $(b_3,b_4,b_5,b_6)$.
+These elementary bounds define the complete initial domain of 920 profiles;
+no previously asserted lower bound on $B$ is used.
+
+\subsection{Melchior after restoring the inversion centre}
+
+Inverting $S\setminus\{p\}$ about $p$ gives a noncollinear eleven-point set.
+If it were collinear, $S$ would be collinear or concyclic.  Its Melchior slack is
+\[
+ \sigma_p=d_3(p)-d_5(p)-2d_6(p)-3\ge0.
+\]
+Restore $p$ to this inverted set and denote the new Melchior slack by
+$\kappa_p$.  Restoring the centre creates one ordinary line for each original
+ordinary line through $p$, and decreases the Melchior weight of each original
+rich radial line by one.  Since the radial lines partition the other eleven
+points, this gives the exact identity
+\begin{equation}\label{eq:n12restored}
+ \kappa_p=11+\sigma_p-\sum_{s=3}^6 s r_s(p)\ge0.
+\end{equation}
+Both applications of Melchior concern actual noncollinear point sets.
+
+Put $K=\sum_p\sigma_p=3b_3-5b_5-12b_6-36$ and
+$Q=\sum_p\kappa_p$ and $U=132+K-9(B-50)$.  Summing
+\cref{eq:n12restored} gives
+\begin{align}
+ Q&=132+K-9r_3-16r_4-25r_5-36r_6,\\
+ 0\le Q&\le U-7r_4-16r_5-27r_6.\label{eq:n12budget}
+\end{align}
+The second line uses $L\ge B-50$.
+
+\subsection{Complete finite reduction}
+
+The local rows obey
+\[
+ d_3+3d_4+6d_5+10d_6=55,\qquad
+ \sigma\ge0,\qquad 2d_3+3d_4+4d_5+5d_6\ge52.
+\]
+The last inequality is the integer-rounded Langer incidence bound for the
+inverted eleven points, whose maximum collinearity is five.  If $\sigma=0$,
+the dual arrangement is simplicial.  Cuntz's complete classification
+\cite[Theorem 1.1 and the invariants table in Section 5]{cuntz2012} leaves
+only $(7,8,4,0)$; the near-pencil is excluded by the multiplicity cap five.
+These conditions give 155 rows.  The union of 23 freshly classified rooted
+impossibilities and four elementary projective local exclusions leaves 129
+rows.  One of the 23 rows was already excluded by the simplicial condition,
+so the count is $155-26=129$.  The four projective arguments, the exact root
+normalization, and all finite inputs are supplied in the corrected package.
+
+An exact twelve-row composition over all 129 rows leaves 42 of the 920
+profiles.  Nonnegativity in \cref{eq:n12budget} leaves 13.  The verifier then
+adds the local line degrees and imposes \cref{eq:n12restored}, the radial
+pair budget, and their global sums.  This second exact composition leaves
+only the two profiles in \cref{tab:n12profiles}.  The dynamic-programming
+states store exact nonnegative integer sums; discarding a state exceeding a
+target cannot discard a completion.  The proof ledger specifies every state,
+transition, target, and external mathematical input.
 
 \begin{table}[ht]
 \centering
-\caption{The thirteen locally allowable $n=12$ profiles.  The last column gives the number of exact degree branches.}
+\caption{The complete corrected $n=12$ residual domain.}
 \label{tab:n12profiles}
-\begin{tabular}{ccl r}
+\begin{tabular}{ccl}
 \toprule
-$B$ & type & profile & branches \\
+$B$ & $(b_3,b_4,b_5,b_6)$ & Required rich lines \\
 \midrule
-67 & special & $(40,15,12,0)$ & 1 \\
-68 & special & $(28,38,0,2)$ & 3 intersection types \\
-68 & general & $(30,35,1,2)$ & 16 \\
-68 & general & $(32,32,2,2)$ & 405 \\
-68 & general & $(34,29,3,2)$ & 848 \\
-68 & general & $(36,26,4,2)$ & 420 \\
-68 & general & $(38,23,5,2)$ & 63 \\
-69 & general & $(32,32,4,1)$ & 10 \\
-69 & general & $(34,29,5,1)$ & 316 \\
-69 & general & $(36,26,6,1)$ & 942 \\
-69 & general & $(38,23,7,1)$ & 977 \\
-69 & general & $(40,20,8,1)$ & 437 \\
-69 & general & $(42,17,9,1)$ & 45 \\
+65 & $(24,39,0,2)$ & $15$ or $16$, all of size three \\
+66 & $(32,27,6,1)$ & $16$, all of size three \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-The eleven general profiles comprise exactly 4479 exact degree branches.  For each branch, the verifier constructs all compatible high blocks, enforces pair intersections and local types, and searches for the required rich-line subfamily.  Every branch is terminal.
+For $B=65$, the exact carrier census checks all three intersections of the
+two six-blocks and leaves only disjoint carriers.  Every point then has
+$d_4=13$, and every four-block meets each carrier in two points.  The
+chord-class equations have four size tables.  Their exhaustive matching
+classification gives one admissible carrier type and 36 gluings.  The
+maximum possible line-clique sizes are $15,13,12$ for $6,18,12$ gluings,
+respectively.  The twelve size-$15$ line layers form one permutation class;
+each has three four-point lines, contradicting the all-triple line
+requirement above.  As a separate geometric check, the representative's
+collinearities force $t(t^4-3t^3+4t^2-2t+1)=0$ with $t\ne0$, while
+\[
+ 12(t^4-3t^3+4t^2-2t+1)
+ =3(2t^2-3t+1)^2+(3t-1)^2+8>0.
+\]
 
-It remains to explain the two special profiles.
+For $B=66$, fixing the unique six-block and enumerating compatible five-block
+families gives 31,923 systems, of which eight admit the required four-block
+packing.  Exhaustive completion gives 74 exact triple partitions.  In the
+line-compatibility graph, two blocks are adjacent when they meet in at most
+one point; every family of actual lines is a clique.  All 74 partitions have
+clique number at most 15, contradicting $L\ge16$.  A separate integer checker
+verifies the completed partitions and their clique bounds.
 
-\subsection{The $B=67$ terminal}
-The profile $(40,15,12,0)$ has the unique local degree vector $d_5=(5,\ldots,5)$.  Fixing a pair of 5-blocks leaves three canonical intersection sizes $r=0,1,2$.  The three complete searches visit respectively 26,734,131; 96,566,209; and 219,998,191 five-block nodes, and no compatible 4-block/line skeleton survives.
-
-\subsection{The $B=68$ terminal}
-The profile $(28,38,0,2)$ contains two 6-blocks.  There are three intersection types.
-
-If they are disjoint, every relevant 4-block has type $2+2$ with respect to the two carriers.  Radical-axis compatibility decomposes the possibilities into 178 exact component cases, all impossible.  If the two carriers meet in one point, local degree maxima force at least six 4-blocks through the common point, but such blocks form a matching of size at most five.  If they meet in two points, the outside points would each support sixteen 4-blocks; all 50,400 rooted-star possibilities fail the labelled allowable-sequence test.
-
-Thus $B=67,68,69$ are impossible under $q\le50$.  Therefore $q\ge51$, while \cref{eq:construction} gives $q\le51$.
+Thus no profile remains under $q\le50$.  The eleven-on-a-circle plus centre
+construction in \cref{eq:construction} has exactly 51 proper circles; the
+corrected package also supplies and checks rational coordinates for it.
 
 \begin{theorem}\label{thm:n12}
 $f(12)=51$.
 \end{theorem}
 
+As an additional compatibility check, the old 25-profile frontier is
+regenerated with the omitted row restored.  Its 39 degree tables now contain
+37,850 vectors in 18 nonempty profiles.  The restored-centre budget excludes
+37,324 vectors directly; an exact residue consequence of
+\cref{eq:n12restored} excludes the remaining 526.  None of these conclusions
+uses a fixed-initial-order allowable-sequence rejection.  The supplement gives
+the detailed corrected ledger.

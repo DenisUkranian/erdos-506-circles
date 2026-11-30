@@ -1,0 +1,16 @@
+{
+  "arithmetic_local_rows": 129,
+  "additional_high_rows": 32,
+  "aggregate_survivor_profiles": [
+    [
+      69,
+      36,
+      26,
+      6,
+      1
+    ]
+  ],
+  "survivors_after_pair_moment": 0,
+  "status": "PASS",
+  "scope": "Other omitted high local rows are excluded by exact aggregate identities and pair moment; this does not close the 33,367 additional branches caused by the genuinely omitted (7,8,4,0)."
+}

@@ -1,0 +1,12 @@
+{
+  "kind": "AA",
+  "name": "n5_5",
+  "ok": true,
+  "arguments": [
+    "--num-five-circles",
+    "5"
+  ],
+  "elapsed_seconds": 697.741,
+  "solver_output": "status unsatisfiable\nelapsed_seconds 696.371\n",
+  "cnf_sha256": "083e63bc726577c55b43067fdbf8f21c8a691b7e907f1138305df8c559c67549"
+}

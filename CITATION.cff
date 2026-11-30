@@ -5,11 +5,11 @@ type: software
 authors:
   - family-names: "Paliy"
     given-names: "Denis"
-version: 1.0.2
-date-released: 2026-08-28
+version: 1.0.3
+date-released: 2026-11-30
 license: MIT
 repository-code: "https://github.com/DenisUkranian/erdos-506-circles"
-url: "https://github.com/DenisUkranian/erdos-506-circles/releases/tag/v1.0.2"
+url: "https://github.com/DenisUkranian/erdos-506-circles/releases/tag/v1.0.3"
 preferred-citation:
   type: article
   title: "The Minimum Number of Circles Determined by Planar Point Sets under the Elliott-Purdy-Smith Convention"

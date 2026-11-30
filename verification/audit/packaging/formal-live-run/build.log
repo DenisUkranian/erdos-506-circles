@@ -1,0 +1,2972 @@
+⚠ [3087/3112] Replayed Erdos506.Incidence.ProjectiveLineArrangement
+warning: Erdos506/Incidence/ProjectiveLineArrangement.lean:75:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.intersection_incident_left`:
+  [Fintype Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/ProjectiveLineArrangement.lean:86:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.intersection_incident_right`:
+  [Fintype Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3136/3171] Replayed Erdos506.Incidence.RealProjectiveArrangementFaces
+warning: Erdos506/Incidence/RealProjectiveArrangementFaces.lean:69:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.exists_not_incident_line_of_nonPencil`:
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3156/3171] Replayed Erdos506.Incidence.RealProjectiveArrangementTopology
+warning: Erdos506/Incidence/RealProjectiveArrangementTopology.lean:73:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.mem_arrangementComplement_iff`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementTopology.lean:108:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos506/Incidence/RealProjectiveArrangementTopology.lean:89:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.arrangementComplement_nonempty`:
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementTopology.lean:131:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.preimage_arrangementComplement_projectivePoint_mk`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementTopology.lean:217:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.arrangementFaceOf_surjective`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementTopology.lean:222:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.arrangementFaceOf_eq_iff`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementTopology.lean:249:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.arrangementFaceCarrier_eq_image_connectedComponent`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementTopology.lean:265:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.arrangementFaceCarrier_subset_arrangementComplement`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementTopology.lean:306:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.mem_arrangementFaceCarrier_faceOf`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementTopology.lean:329:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.arrangementFaceCarrier_disjoint`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementTopology.lean:396:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.arrangementSignCone_subset_arrangementClosedSignCone`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementTopology.lean:414:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.eq_zero_of_projectiveLineEvaluation_eq_zero_of_nonPencil`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementTopology.lean:462:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.projectiveLineEvaluation_rep_ne_zero`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementTopology.lean:543:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.convex_arrangementSignCone`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementTopology.lean:554:18: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  simp only [h,̵ ̵i̵t̵e̵_̵f̵a̵l̵s̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementTopology.lean:559:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.arrangementSignCone_ne_zero`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementTopology.lean:748:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.continuous_ambientPointToArrangementComplement_of_isEmpty`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementTopology.lean:845:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.arrangementRelativeSign_mk`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementTopology.lean:1116:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.projectiveLineEvaluation_rep_eq_zero_iff_incident`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementTopology.lean:1194:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.projectiveLineEvaluation_normalPerturbationVector`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementTopology.lean:1797:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.preimage_relativeSignDomain_projectivePoint_mk`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementTopology.lean:2047:34: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3159/3171] Replayed Erdos506.Incidence.RealProjectiveArrangementFaceThreeFinish
+warning: Erdos506/Incidence/RealProjectiveArrangementFaceThreeFinish.lean:54:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.isOpen_arrangementSignCone`:
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementFaceThreeFinish.lean:66:19: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [hs,̵ ̵i̵f̵_̵f̵a̵l̵s̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementFaceThreeFinish.lean:73:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.isClosed_arrangementClosedSignCone`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementFaceThreeFinish.lean:84:19: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [hs,̵ ̵i̵f̵_̵f̵a̵l̵s̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementFaceThreeFinish.lean:91:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.convex_arrangementClosedSignCone`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementFaceThreeFinish.lean:103:19: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [hs,̵ ̵i̵f̵_̵f̵a̵l̵s̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementFaceThreeFinish.lean:111:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.openSegment_subset_arrangementSignCone_of_mem_closed`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3160/3171] Replayed Erdos506.Incidence.RealProjectiveArrangementFaceThreeMinimalFinish
+warning: Erdos506/Incidence/RealProjectiveArrangementFaceThreeMinimalFinish.lean:249:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.incident_projectivization_mk_iff_orientedEvaluation_eq_zero`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementFaceThreeMinimalFinish.lean:279:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.eq_of_orientedEvaluation_eq_smul`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementFaceThreeMinimalFinish.lean:370:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.mem_arrangementSignConeOn`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementFaceThreeMinimalFinish.lean:377:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.isOpen_arrangementSignConeOn`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementFaceThreeMinimalFinish.lean:392:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.mem_arrangementClosedSignConeOn`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementFaceThreeMinimalFinish.lean:401:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.mem_arrangementSignCone_iff_orientedEvaluation_pos`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementFaceThreeMinimalFinish.lean:417:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.mem_arrangementClosedSignCone_iff_orientedEvaluation_nonneg`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementFaceThreeMinimalFinish.lean:635:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.arrangementOrientedEvaluationMap_apply`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementFaceThreeMinimalFinish.lean:789:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.arrangementOrientedEvaluation_arrangementFacetVector_self`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementFaceThreeMinimalFinish.lean:805:36: unused variable `hl`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/Incidence/RealProjectiveArrangementFaceThreeMinimalFinish.lean:890:16: unused variable `hl`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3163/3171] Replayed Erdos506.Incidence.RealProjectiveArrangementEulerFinish
+warning: Erdos506/Incidence/RealProjectiveArrangementEulerFinish.lean:196:8: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.reindex_projectiveLine`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementEulerFinish.lean:202:8: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.reindex_incident`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementEulerFinish.lean:220:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.multiplicity_eq_card_incidentLines`:
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementEulerFinish.lean:622:8: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.deleteNone_incident`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementEulerFinish.lean:635:8: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.eraseLine_projectiveLine`:
+  [Fintype Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementEulerFinish.lean:659:8: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.deleteNone_arrangementNormalizedRepresentative_forgetNone`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementEulerFinish.lean:669:8: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.deleteNone_arrangementPointSignPattern_forgetNone`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementEulerFinish.lean:799:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.incident_iff_eq_none_of_mem_deleteNoneComplement`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementEulerFinish.lean:1043:25: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [hsigma,̵ ̵i̵f̵_̵f̵a̵l̵s̵e̵] at hul hvl ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementEulerFinish.lean:1219:2: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/Incidence/RealProjectiveArrangementEulerFinish.lean:1339:2: 'change ProjectiveLineCyclic (A.projectiveLine none) g.1 q (A.circularGapSuccessor none g).1' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Erdos506/Incidence/RealProjectiveArrangementEulerFinish.lean:1417:47: Try `simp at heq` instead of `simpa using heq`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/Incidence/RealProjectiveArrangementEulerFinish.lean:1470:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.continuous_insertionRegularParameter`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementEulerFinish.lean:1477:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.projectiveLineParameter_insertionRegularParameter`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementEulerFinish.lean:1942:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.multiplicity_eq_deleteNone_add_indicator`:
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementEulerFinish.lean:2174:17: This simp argument is unused:
+  hkl
+
+Hint: Omit it from the simp argument list.
+  simp [hlm, hkl̵,̵ ̵h̵k̵m, hkl.symm, hkm.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementEulerFinish.lean:2174:22: This simp argument is unused:
+  hkm
+
+Hint: Omit it from the simp argument list.
+  simp [hlm, hkl, hkm̵,̵ ̵h̵k̵l.symm, hkm.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementEulerFinish.lean:2259:21: This simp argument is unused:
+  hkl
+
+Hint: Omit it from the simp argument list.
+  simp [hlm, hkl̵,̵ ̵h̵k̵m, hkl.symm, hkm.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementEulerFinish.lean:2259:26: This simp argument is unused:
+  hkm
+
+Hint: Omit it from the simp argument list.
+  simp [hlm, hkl, hkm̵,̵ ̵h̵k̵l.symm, hkm.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3165/3171] Replayed Erdos506.Incidence.RealProjectiveEvenArrangementColorFinish
+warning: Erdos506/Incidence/RealProjectiveEvenArrangementColorFinish.lean:94:8: automatically included section variable(s) unused in theorem `_private.Erdos506.Incidence.RealProjectiveEvenArrangementColorFinish.0.Erdos506.Incidence.FiniteProjectiveLineArrangement.boolTrueCount_add_boolTrueCount_not`:
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3241/3251] Replayed Erdos506.Incidence.RealThreeByThreeGrid
+warning: Erdos506/Incidence/RealThreeByThreeGrid.lean:110:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Erdos506/Incidence/RealThreeByThreeGrid.lean:123:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3249/3314] Replayed Erdos506.Finite.SixFourGridReconstruction
+warning: Erdos506/Finite/SixFourGridReconstruction.lean:193:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos506/Finite/SixFourGridReconstruction.lean:197:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/Finite/SixFourGridReconstruction.lean:199:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/Finite/SixFourGridReconstruction.lean:201:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/Finite/SixFourGridReconstruction.lean:189:21: unused variable `hxi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/Finite/SixFourGridReconstruction.lean:189:37: unused variable `hyi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/Finite/SixFourGridReconstruction.lean:189:53: unused variable `hzi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/Finite/SixFourGridReconstruction.lean:223:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/Finite/SixFourGridReconstruction.lean:277:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/Finite/SixFourGridReconstruction.lean:305:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/Finite/SixFourGridReconstruction.lean:307:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3250/3314] Replayed Erdos506.V1.TwelveGridJOneCap
+warning: Erdos506/V1/TwelveGridJOneCap.lean:692:33: unused variable `hadm`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/TwelveGridJOneCap.lean:694:5: unused variable `hcap`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3257/3314] Replayed Erdos506.Incidence.ParameterizedThreeByThreeGridObstruction
+warning: Erdos506/Incidence/ParameterizedThreeByThreeGridObstruction.lean:103:5: unused variable `ha_minus`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3262/3314] Replayed Erdos506.V1.TwelveGridParametricObstruction
+warning: Erdos506/V1/TwelveGridParametricObstruction.lean:67:2: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricObstruction.lean:503:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Erdos506/V1/TwelveGridParametricObstruction.lean:584:23: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [smul_smul,̵ ̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3263/3314] Replayed Erdos506.V1.TwelveGridParametricEndpoint
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:170:5: unused variable `hcard`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:171:5: unused variable `H`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:820:4: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:820:4: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: Try `simp at hij` instead of `simpa using hij`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: Try `simp at hij` instead of `simpa using hij`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: Try `simp at hij` instead of `simpa using hij`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: Try `simp at hij` instead of `simpa using hij`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: Try `simp at hij` instead of `simpa using hij`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: Try `simp at hij` instead of `simpa using hij`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: Try `simp at hij` instead of `simpa using hij`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: Try `simp at hij` instead of `simpa using hij`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: Try `simp at hij` instead of `simpa using hij`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: Try `simp at hij` instead of `simpa using hij`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: Try `simp at hij` instead of `simpa using hij`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: Try `simp at hij` instead of `simpa using hij`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: Try `simp at hij` instead of `simpa using hij`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: Try `simp at hij` instead of `simpa using hij`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: Try `simp at hij` instead of `simpa using hij`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: Try `simp at hij` instead of `simpa using hij`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: Try `simp at hij` instead of `simpa using hij`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: Try `simp at hij` instead of `simpa using hij`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1064:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1128:4: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1128:4: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1188:2: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1390:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1394:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1400:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1404:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1438:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridParametricEndpoint.lean:1442:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3265/3314] Replayed Erdos506.V1.TwelveGridJOneParametricBridge
+warning: Erdos506/V1/TwelveGridJOneParametricBridge.lean:67:2: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGridJOneParametricBridge.lean:487:23: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [smul_smul,̵ ̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/TwelveGridJOneParametricBridge.lean:1132:5: unused variable `hcard`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/TwelveGridJOneParametricBridge.lean:1133:5: unused variable `H`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3274/3314] Replayed Erdos506.Incidence.RealProjectiveOrdinaryEdgeTriangle
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:288:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.LabelledFourStripGalleryEntrance.line_injective`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:295:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.LabelledFourStripGalleryEntrance.a_ne_ell`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:302:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.LabelledFourStripGalleryEntrance.b_ne_ell`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:309:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.LabelledFourStripGalleryEntrance.c_ne_ell`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:356:10: This simp argument is unused:
+  LabelledFourStripGalleryEntrance.a
+
+Hint: Omit it from the simp argument list.
+  simp [̵L̵a̵b̵e̵l̵l̵e̵d̵F̵o̵u̵r̵S̵t̵r̵i̵p̵G̵a̵l̵l̵e̵r̵y̵E̵n̵t̵r̵a̵n̵c̵e̵.̵a̵,̵ ̵g̵a̵l̵l̵e̵r̵y̵S̵t̵r̵i̵p̵L̵e̵f̵t̵,̵[̲g̲a̲l̲l̲e̲r̲y̲S̲t̲r̲i̲p̲L̲e̲f̲t̲,̲ galleryStripRight] at hslot
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:376:10: This simp argument is unused:
+  LabelledFourStripGalleryEntrance.b
+
+Hint: Omit it from the simp argument list.
+  simp [̵L̵a̵b̵e̵l̵l̵e̵d̵F̵o̵u̵r̵S̵t̵r̵i̵p̵G̵a̵l̵l̵e̵r̵y̵E̵n̵t̵r̵a̵n̵c̵e̵.̵b̵,̵ ̵g̵a̵l̵l̵e̵r̵y̵S̵t̵r̵i̵p̵L̵e̵f̵t̵,̵[̲g̲a̲l̲l̲e̲r̲y̲S̲t̲r̲i̲p̲L̲e̲f̲t̲,̲ galleryStripRight] at hslot
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:906:56: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [arrangementOrientedEvaluation, hsigma, i̵f̵_̵f̵a̵l̵s̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ContinuousLinearMap.neg_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:907:8: This simp argument is unused:
+  ContinuousLinearMap.neg_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [arrangementOrientedEvaluation, hsigma, if_false,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵n̵e̵g̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:1014:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:1041:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:1150:5: unused variable `htri`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:1253:17: This simp argument is unused:
+  hzX
+
+Hint: Omit it from the simp argument list.
+  simp [hxy, hzX̵,̵ ̵h̵z̵Y, Ne.symm hzX, Ne.symm hzY]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:1253:22: This simp argument is unused:
+  hzY
+
+Hint: Omit it from the simp argument list.
+  simp [hxy, hzX, h̵z̵Y̵,̵ ̵Ne.symm hzX, Ne.symm hzY]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:1343:10: This simp argument is unused:
+  hal
+
+Hint: Omit it from the simp argument list.
+  simp [ha̵l̵,̵ ̵h̵bl, hab, Ne.symm hal, Ne.symm hbl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:1343:15: This simp argument is unused:
+  hbl
+
+Hint: Omit it from the simp argument list.
+  simp [hal, hb̵l̵,̵ ̵h̵ab, Ne.symm hal, Ne.symm hbl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:2064:5: unused variable `hellc`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:2295:25: This simp argument is unused:
+  Ne.symm hla
+
+Hint: Omit it from the simp argument list.
+  simp [hla, hlb, hab, Ne.symm hla̵,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵l̵b, Ne.symm hab]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:2295:38: This simp argument is unused:
+  Ne.symm hlb
+
+Hint: Omit it from the simp argument list.
+  simp [hla, hlb, hab, Ne.symm hla, Ne.symm hl̵b̵,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵ab]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:2295:51: This simp argument is unused:
+  Ne.symm hab
+
+Hint: Omit it from the simp argument list.
+  simp [hla, hlb, hab, Ne.symm hla, Ne.symm hlb,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵a̵b̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:2569:25: This simp argument is unused:
+  Ne.symm hla
+
+Hint: Omit it from the simp argument list.
+  simp [hla, hlb, hab, Ne.symm hla̵,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵l̵b, Ne.symm hab]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:2569:38: This simp argument is unused:
+  Ne.symm hlb
+
+Hint: Omit it from the simp argument list.
+  simp [hla, hlb, hab, Ne.symm hla, Ne.symm hl̵b̵,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵ab]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:2569:51: This simp argument is unused:
+  Ne.symm hab
+
+Hint: Omit it from the simp argument list.
+  simp [hla, hlb, hab, Ne.symm hla, Ne.symm hlb,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵a̵b̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:2707:10: This simp argument is unused:
+  hePne
+
+Hint: Omit it from the simp argument list.
+  simp [heP̵n̵e̵,̵ ̵h̵e̵Qne, hePQ, Ne.symm hePne, Ne.symm heQne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveOrdinaryEdgeTriangle.lean:2707:17: This simp argument is unused:
+  heQne
+
+Hint: Omit it from the simp argument list.
+  simp [hePne, heQ̵n̵e̵,̵ ̵h̵e̵PQ, Ne.symm hePne, Ne.symm heQne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3276/3314] Replayed Erdos506.V1.TwelveGalleryDerivation
+warning: Erdos506/V1/TwelveGalleryDerivation.lean:47:5: unused variable `hd4`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3286/3314] Replayed Erdos506.Incidence.UngarSixConcyclicSharpCase
+warning: Erdos506/Incidence/UngarSixConcyclicSharpCase.lean:83:33: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/Incidence/UngarSixConcyclicSharpCase.lean:88:33: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/Incidence/UngarSixConcyclicSharpCase.lean:141:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/Incidence/UngarSixConcyclicSharpCase.lean:146:31: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/Incidence/UngarSixConcyclicSharpCase.lean:178:2: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/Incidence/UngarSixConcyclicSharpCase.lean:193:76: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Erdos506/Incidence/UngarSixConcyclicSharpCase.lean:244:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/Incidence/UngarSixConcyclicSharpCase.lean:248:35: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/Incidence/UngarSixConcyclicSharpCase.lean:254:19: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/Incidence/UngarSixConcyclicSharpCase.lean:408:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/Incidence/UngarSixConcyclicSharpCase.lean:411:33: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/Incidence/UngarSixConcyclicSharpCase.lean:434:31: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3288/3314] Replayed Erdos506.V1.TwelveDirectionOffStarGeometry
+warning: Erdos506/V1/TwelveDirectionOffStarGeometry.lean:62:2: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveDirectionOffStarGeometry.lean:108:2: Try `simp at hmem` instead of `simpa using hmem`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveDirectionOffStarGeometry.lean:446:2: 'change twelveDirectionStarPivotIntersection cfg p a = q' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Erdos506/V1/TwelveDirectionOffStarGeometry.lean:806:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveDirectionOffStarGeometry.lean:1295:10: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveDirectionOffStarGeometry.lean:1313:18: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveDirectionOffStarGeometry.lean:1331:26: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveDirectionOffStarGeometry.lean:1347:26: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3293/3314] Replayed Erdos506.V1.TwelveGalleryTypeACensusFinish
+warning: Erdos506/V1/TwelveGalleryTypeACensusFinish.lean:135:6: Try `simp at hmem` instead of `simpa using hmem`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3296/3314] Replayed Erdos506.Incidence.ProjectiveRepresentativeThreeCollinearity
+warning: Erdos506/Incidence/ProjectiveRepresentativeThreeCollinearity.lean:33:20: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [dotProduct, Fin.sum_univ_three, h0, h1, mul_zero, z̵e̵r̵o̵_̵m̵u̵l̵,̵ ̵zero_add, add_zero] at hu
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/ProjectiveRepresentativeThreeCollinearity.lean:37:20: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [dotProduct, Fin.sum_univ_three, h0, h1, mul_zero, z̵e̵r̵o̵_̵m̵u̵l̵,̵ ̵zero_add, add_zero] at hv
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/ProjectiveRepresentativeThreeCollinearity.lean:41:20: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [dotProduct, Fin.sum_univ_three, h0, h1, mul_zero, z̵e̵r̵o̵_̵m̵u̵l̵,̵ ̵zero_add, add_zero] at hw
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/ProjectiveRepresentativeThreeCollinearity.lean:46:20: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [dotProduct, Fin.sum_univ_three, h0, mul_zero, z̵e̵r̵o̵_̵m̵u̵l̵,̵ ̵zero_add, add_zero] at hu
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/ProjectiveRepresentativeThreeCollinearity.lean:46:40: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [dotProduct, Fin.sum_univ_three, h0, mul_zero, zero_mul, z̵e̵r̵o̵_̵a̵d̵d̵,̵ ̵a̵d̵d̵_̵z̵e̵r̵o̵]̵z̲e̲r̲o̲_̲a̲d̲d̲]̲ at hu
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/ProjectiveRepresentativeThreeCollinearity.lean:51:20: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [dotProduct, Fin.sum_univ_three, h0, mul_zero, z̵e̵r̵o̵_̵m̵u̵l̵,̵ ̵zero_add, add_zero] at hv
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/ProjectiveRepresentativeThreeCollinearity.lean:51:40: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [dotProduct, Fin.sum_univ_three, h0, mul_zero, zero_mul, z̵e̵r̵o̵_̵a̵d̵d̵,̵ ̵a̵d̵d̵_̵z̵e̵r̵o̵]̵z̲e̲r̲o̲_̲a̲d̲d̲]̲ at hv
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/ProjectiveRepresentativeThreeCollinearity.lean:56:20: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [dotProduct, Fin.sum_univ_three, h0, mul_zero, z̵e̵r̵o̵_̵m̵u̵l̵,̵ ̵zero_add, add_zero] at hw
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/ProjectiveRepresentativeThreeCollinearity.lean:56:40: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [dotProduct, Fin.sum_univ_three, h0, mul_zero, zero_mul, z̵e̵r̵o̵_̵a̵d̵d̵,̵ ̵a̵d̵d̵_̵z̵e̵r̵o̵]̵z̲e̲r̲o̲_̲a̲d̲d̲]̲ at hw
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3297/3314] Replayed Erdos506.V1.TwelveDirectionProjectiveChartBridge
+warning: Erdos506/V1/TwelveDirectionProjectiveChartBridge.lean:130:41: This simp argument is unused:
+  Pi.zero_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [pointOfCoords_apply_zero,̵ ̵P̵i̵.̵z̵e̵r̵o̵_̵a̵p̵p̵l̵y̵] at hd0
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/TwelveDirectionProjectiveChartBridge.lean:131:40: This simp argument is unused:
+  Pi.zero_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [pointOfCoords_apply_one,̵ ̵P̵i̵.̵z̵e̵r̵o̵_̵a̵p̵p̵l̵y̵] at hd1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3299/3314] Replayed Erdos506.Incidence.LabelledFourStripGalleryFinite
+warning: Erdos506/Incidence/LabelledFourStripGalleryFinite.lean:35:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.LabelledFourStripGalleryEntrance.mem_labelSupport_iff`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3300/3314] Replayed Erdos506.V1.TwelveGalleryTypeACutSaturationFinish
+warning: Erdos506/V1/TwelveGalleryTypeACutSaturationFinish.lean:252:14: This simp argument is unused:
+  LabelledFourStripGalleryEntrance.a
+
+Hint: Omit it from the simp argument list.
+  simp [̵L̵a̵b̵e̵l̵l̵e̵d̵F̵o̵u̵r̵S̵t̵r̵i̵p̵G̵a̵l̵l̵e̵r̵y̵E̵n̵t̵r̵a̵n̵c̵e̵.̵a̵,̵ ̵g̵a̵l̵l̵e̵r̵y̵S̵t̵r̵i̵p̵L̵e̵f̵t̵,̵[̲g̲a̲l̲l̲e̲r̲y̲S̲t̲r̲i̲p̲L̲e̲f̲t̲,̲ galleryStripRight] at hs
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/TwelveGalleryTypeACutSaturationFinish.lean:266:14: This simp argument is unused:
+  LabelledFourStripGalleryEntrance.b
+
+Hint: Omit it from the simp argument list.
+  simp [̵L̵a̵b̵e̵l̵l̵e̵d̵F̵o̵u̵r̵S̵t̵r̵i̵p̵G̵a̵l̵l̵e̵r̵y̵E̵n̵t̵r̵a̵n̵c̵e̵.̵b̵,̵ ̵g̵a̵l̵l̵e̵r̵y̵S̵t̵r̵i̵p̵L̵e̵f̵t̵,̵[̲g̲a̲l̲l̲e̲r̲y̲S̲t̲r̲i̲p̲L̲e̲f̲t̲,̲ galleryStripRight] at hs
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/TwelveGalleryTypeACutSaturationFinish.lean:567:4: Try `simp at hq` instead of `simpa using hq`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGalleryTypeACutSaturationFinish.lean:1146:5: unused variable `census`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/TwelveGalleryTypeACutSaturationFinish.lean:1186:5: unused variable `census`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/TwelveGalleryTypeACutSaturationFinish.lean:1787:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGalleryTypeACutSaturationFinish.lean:1782:2: Try this: intro s Q hQ h
+warning: Erdos506/V1/TwelveGalleryTypeACutSaturationFinish.lean:1844:6: Try `simp at hPConsumed` instead of `simpa using hPConsumed`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGalleryTypeACutSaturationFinish.lean:2475:2: Try `simp at hmem` instead of `simpa using hmem`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGalleryTypeACutSaturationFinish.lean:2580:2: Try `simp at hbad` instead of `simpa using hbad`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGalleryTypeACutSaturationFinish.lean:2605:2: Try `simp at hbad` instead of `simpa using hbad`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/TwelveGalleryTypeACutSaturationFinish.lean:2990:18: This simp argument is unused:
+  twelveGalleryReverseLabel
+
+Hint: Omit it from the simp argument list.
+  simp [twelveGalleryReverseL̵a̵b̵e̵l̵,̵ ̵t̵w̵e̵l̵v̵e̵G̵a̵l̵l̵e̵r̵y̵R̵e̵v̵e̵r̵s̵e̵FinFour]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/TwelveGalleryTypeACutSaturationFinish.lean:2995:18: This simp argument is unused:
+  twelveGalleryReverseLabel
+
+Hint: Omit it from the simp argument list.
+  simp [twelveGalleryReverseL̵a̵b̵e̵l̵,̵ ̵t̵w̵e̵l̵v̵e̵G̵a̵l̵l̵e̵r̵y̵R̵e̵v̵e̵r̵s̵e̵FinFour]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/TwelveGalleryTypeACutSaturationFinish.lean:3000:14: This simp argument is unused:
+  twelveGalleryReverseLabel
+
+Hint: Omit it from the simp argument list.
+  simp [twelveGalleryReverseL̵a̵b̵e̵l̵,̵ ̵t̵w̵e̵l̵v̵e̵G̵a̵l̵l̵e̵r̵y̵R̵e̵v̵e̵r̵s̵e̵FinThree]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/TwelveGalleryTypeACutSaturationFinish.lean:3010:18: This simp argument is unused:
+  twelveGalleryReverseLabel
+
+Hint: Omit it from the simp argument list.
+  simp [twelveGalleryReverseL̵a̵b̵e̵l̵,̵ ̵t̵w̵e̵l̵v̵e̵G̵a̵l̵l̵e̵r̵y̵R̵e̵v̵e̵r̵s̵e̵FinFour]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/TwelveGalleryTypeACutSaturationFinish.lean:3015:18: This simp argument is unused:
+  twelveGalleryReverseLabel
+
+Hint: Omit it from the simp argument list.
+  simp [twelveGalleryReverseL̵a̵b̵e̵l̵,̵ ̵t̵w̵e̵l̵v̵e̵G̵a̵l̵l̵e̵r̵y̵R̵e̵v̵e̵r̵s̵e̵FinFour]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/TwelveGalleryTypeACutSaturationFinish.lean:3020:14: This simp argument is unused:
+  twelveGalleryReverseLabel
+
+Hint: Omit it from the simp argument list.
+  simp [twelveGalleryReverseL̵a̵b̵e̵l̵,̵ ̵t̵w̵e̵l̵v̵e̵G̵a̵l̵l̵e̵r̵y̵R̵e̵v̵e̵r̵s̵e̵FinThree]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [3301/3314] Replayed Erdos506.Audit.RestoredKappa
+info: Erdos506/Audit/RestoredKappa.lean:32:0: 'Erdos506.Audit.n12_restored_kappa_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3302/3314] Replayed Erdos506.Incidence.RealProjectiveTriangleExit
+warning: Erdos506/Incidence/RealProjectiveTriangleExit.lean:99:53: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Erdos506/Incidence/RealProjectiveTriangleExit.lean:110:53: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Erdos506/Incidence/RealProjectiveTriangleExit.lean:121:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Erdos506/Incidence/RealProjectiveTriangleExit.lean:131:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3303/3314] Replayed Erdos506.Incidence.RealProjectiveArrangementKellyMoserFinish
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserFinish.lean:234:48: unused variable `hA`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserFinish.lean:568:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.exists_three_incident_lines_of_three_le_multiplicity`:
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserFinish.lean:624:19: unused variable `hql`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserFinish.lean:624:42: unused variable `hqc`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserFinish.lean:759:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.exists_minimal_vertexChartLineHeight`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserFinish.lean:884:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.triangleSectorCoordinateMap_apply`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserFinish.lean:940:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.triangleSectorGauge_smul`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserFinish.lean:948:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.triangleSectorNormalizedVector_ne_zero`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserFinish.lean:990:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.triangleSectorNormalizedVector_mem`:
+  [Fintype Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserFinish.lean:1020:8: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵s̵m̵u̵l̵_̵s̵m̵u̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserFinish.lean:1135:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.exists_minimal_triangleSectorHeight`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserFinish.lean:1513:21: This simp argument is unused:
+  hbaseLA
+
+Hint: Omit it from the simp argument list.
+  simp [hedgeAB, hbaseLA̵,̵ ̵h̵b̵a̵s̵e̵L̵B, hbaseLA.symm, hbaseLB.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserFinish.lean:1513:30: This simp argument is unused:
+  hbaseLB
+
+Hint: Omit it from the simp argument list.
+  simp [hedgeAB, hbaseLA, hbaseLB̵,̵ ̵h̵b̵a̵s̵e̵L̵A.symm, hbaseLB.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3304/3314] Replayed Erdos506.Incidence.RealProjectiveArrangementKellyMoserSectorExit
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserSectorExit.lean:67:23: unused variable `hheightScale`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserSectorExit.lean:128:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.sectorExitCoordinateMap_apply_zero`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserSectorExit.lean:139:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.sectorExitCoordinateMap_apply_one`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserSectorExit.lean:148:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.sectorExitCoordinateMap_apply_two`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserSectorExit.lean:265:5: unused variable `hXgauge`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserSectorExit.lean:324:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.barycentric_mem_arrangementClosedSignConeOn`:
+  [Fintype Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserSectorExit.lean:341:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.triangleSectorGauge_barycentric_eq_one`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3305/3314] Replayed Erdos506.Incidence.RealProjectiveArrangementKellyMoserFixedChartExit
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserFixedChartExit.lean:40:36: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [smul_eq_mul, mul_zero,̵ ̵a̵d̵d̵_̵z̵e̵r̵o̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserFixedChartExit.lean:439:36: unused variable `hlc`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3306/3314] Replayed Erdos506.Incidence.RealProjectiveArrangementKellyMoserAttachmentFinish
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserAttachmentFinish.lean:241:4: Try this: intro v hv k _hk
+⚠ [3308/3314] Replayed Erdos506.Incidence.RealProjectiveTriangleCrossingSign
+warning: Erdos506/Incidence/RealProjectiveTriangleCrossingSign.lean:144:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3309/3375] Replayed Erdos506.Incidence.RealProjectiveArrangementKellyMoserAttachmentExit
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserAttachmentExit.lean:25:33: unused variable `hab`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserAttachmentExit.lean:27:5: unused variable `hqaway`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3310/3375] Replayed Erdos506.Incidence.RealProjectiveArrangementKellyMoserOuterFinish
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinish.lean:43:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.arrangementOrientedEvaluation_eq_zero_iff`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinish.lean:73:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.arrangementNormalizedRepresentative_eq_of_projectivization_mk`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinish.lean:102:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.arrangementPointSignPattern_eq_on_of_normalized_eq_pos_smul`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinish.lean:204:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.emptyTriangleSignPattern_base`:
+  [Fintype Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinish.lean:212:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.projectivePointMemTriangleSector_of_vertexChartNormalizedVector_mem`:
+  [Fintype Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinish.lean:245:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.vertexChartLineHeight_neg_fixedGauge`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinish.lean:318:39: This simp argument is unused:
+  hXbase.ne'
+
+Hint: Omit it from the simp argument list.
+  simp only [LinearMap.map_sub, LinearMap.map_add, LinearMap.map_smul, smul_eq_mul, hV1base,
+  ̲  ̲ ̲ ̲ ̲ ̲hV3base, h̵X̵b̵a̵s̵e̵.̵n̵e̵'̵,̵ ̵mul_zero, zero_add, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinish.lean:399:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.continuous_lineRegularParameter`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinish.lean:406:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.projectiveLineParameter_lineRegularParameter`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinish.lean:452:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.convex_arrangementSignConeOn`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinish.lean:802:14: This simp argument is unused:
+  hal
+
+Hint: Omit it from the simp argument list.
+  simp [ha̵l̵,̵ ̵h̵bl, hab, Ne.symm hal, Ne.symm hbl, Ne.symm hab]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinish.lean:802:19: This simp argument is unused:
+  hbl
+
+Hint: Omit it from the simp argument list.
+  simp [hal, hb̵l̵,̵ ̵h̵ab, Ne.symm hal, Ne.symm hbl, Ne.symm hab]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinish.lean:802:55: This simp argument is unused:
+  Ne.symm hab
+
+Hint: Omit it from the simp argument list.
+  simp [hal, hbl, hab, Ne.symm hal, Ne.symm hbl,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵a̵b̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinish.lean:910:12: This simp argument is unused:
+  hal
+
+Hint: Omit it from the simp argument list.
+  simp [ha̵l̵,̵ ̵h̵bl, hab, Ne.symm hal, Ne.symm hbl, Ne.symm hab]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinish.lean:910:17: This simp argument is unused:
+  hbl
+
+Hint: Omit it from the simp argument list.
+  simp [hal, hb̵l̵,̵ ̵h̵ab, Ne.symm hal, Ne.symm hbl, Ne.symm hab]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinish.lean:910:53: This simp argument is unused:
+  Ne.symm hab
+
+Hint: Omit it from the simp argument list.
+  simp [hal, hbl, hab, Ne.symm hal, Ne.symm hbl,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵a̵b̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinish.lean:980:33: unused variable `hab`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinish.lean:982:5: unused variable `hqaway`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinish.lean:1161:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.triangleSectorFixedGauge_apply`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3311/3375] Replayed Erdos506.Incidence.RealProjectiveArrangementKellyMoserThreeClauseFinish
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserThreeClauseFinish.lean:22:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.arrangementOrientedEvaluation_boolNot`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3312/3375] Replayed Erdos506.Incidence.RealProjectiveArrangementKellyMoserLocalFixedChartExit
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserLocalFixedChartExit.lean:205:5: unused variable `hxVertex`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3313/3375] Replayed Erdos506.Incidence.RealProjectiveArrangementKellyMoserOuterSector
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterSector.lean:76:35: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [hpos, decide_false, i̵f̵_̵f̵a̵l̵s̵e̵,̵ ̵LinearMap.neg_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterSector.lean:76:45: This simp argument is unused:
+  LinearMap.neg_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [hpos, decide_false, if_false,̵ ̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵n̵e̵g̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterSector.lean:139:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.orientedPair_nonneg_of_memTriangleSector_of_incident_middle`:
+  [Fintype Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterSector.lean:142:5: unused variable `hxm`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterSector.lean:671:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.intersection_eq_projectiveCross_of_ne`:
+  [Fintype Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterSector.lean:1065:34: unused variable `F`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterSector.lean:1763:55: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterSector.lean:1763:55: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [3314/3375] Replayed Erdos506.Incidence.RealProjectiveArrangementKellyMoserOuterReturnClosure
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterReturnClosure.lean:43:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.arrangementOrientedEvaluation_flipSignAt_self`:
+  [Fintype Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterReturnClosure.lean:51:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.arrangementOrientedEvaluation_flipSignAt_of_ne`:
+  [Fintype Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterReturnClosure.lean:118:19: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterReturnClosure.lean:118:33: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterReturnClosure.lean:306:19: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterReturnClosure.lean:306:33: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterReturnClosure.lean:448:35: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterReturnClosure.lean:558:33: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterReturnClosure.lean:587:21: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterReturnClosure.lean:587:35: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterReturnClosure.lean:595:19: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterReturnClosure.lean:595:33: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3315/3375] Replayed Erdos506.Incidence.RealProjectiveArrangementKellyMoserOuterSectorCanonicalFinish
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterSectorCanonicalFinish.lean:101:35: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterSectorCanonicalFinish.lean:114:35: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterSectorCanonicalFinish.lean:124:33: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterSectorCanonicalFinish.lean:161:12: This simp argument is unused:
+  or_comm
+
+Hint: Omit it from the simp argument list.
+  simp [or_c̵o̵m̵m̵,̵ ̵o̵r̵_̵left_comm, or_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterSectorCanonicalFinish.lean:161:35: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterSectorCanonicalFinish.lean:174:12: This simp argument is unused:
+  or_comm
+
+Hint: Omit it from the simp argument list.
+  simp [or_c̵o̵m̵m̵,̵ ̵o̵r̵_̵left_comm, or_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterSectorCanonicalFinish.lean:174:35: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterSectorCanonicalFinish.lean:184:33: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3318/3375] Replayed Erdos506.Incidence.RealPlaneKellyMoserDualCensus
+warning: Erdos506/Incidence/RealPlaneKellyMoserDualCensus.lean:26:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.three_le_card_of_noncollinear_configuration`:
+  [DecidableEq alpha]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq alpha] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3319/3375] Replayed Erdos506.Incidence.RealProjectiveArrangementKellyMoserOuterFinal
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinal.lean:311:15: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  simp [c,̵ ̵s̵m̵u̵l̵_̵s̵m̵u̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinal.lean:418:42: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinal.lean:407:36: This simp argument is unused:
+  Q
+
+Hint: Omit it from the simp argument list.
+  simp only [triangleSectorGauge, Q̵,̵ ̵R] at hQgauge hRgauge
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinal.lean:407:39: This simp argument is unused:
+  R
+
+Hint: Omit it from the simp argument list.
+  simp only [triangleSectorGauge, Q,̵ ̵R̵] at hQgauge hRgauge
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinal.lean:482:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinal.lean:1039:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.ne_of_mem_outerSectors_of_common_eq`:
+  [Fintype Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinal.lean:1058:0: automatically included section variable(s) unused in theorem `Erdos506.Incidence.FiniteProjectiveLineArrangement.vertexChartLineHeight_eq_orientedEvaluation_of_nonneg`:
+  [Fintype Line]
+  [DecidableEq Line]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Line] [DecidableEq Line] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinal.lean:1227:21: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinal.lean:1227:35: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinal.lean:1717:25: This simp argument is unused:
+  hlk.symm
+
+Hint: Omit it from the simp argument list.
+  simp [hlm, hlk, hmk, h̵l̵k̵.̵s̵y̵m̵m̵,̵ ̵hmk.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinal.lean:1717:35: This simp argument is unused:
+  hmk.symm
+
+Hint: Omit it from the simp argument list.
+  simp [hlm, hlk, hmk, hlk.symm,̵ ̵h̵m̵k̵.̵s̵y̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserOuterFinal.lean:1823:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [3320/3375] Replayed Erdos506.Incidence.RealProjectiveArrangementKellyMoserDegreeOneOuterSectorFinish
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserDegreeOneOuterSectorFinish.lean:158:55: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserDegreeOneOuterSectorFinish.lean:158:55: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserDegreeOneOuterSectorFinish.lean:215:55: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserDegreeOneOuterSectorFinish.lean:215:55: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserDegreeOneOuterSectorFinish.lean:232:5: unused variable `G`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserDegreeOneOuterSectorFinish.lean:261:12: This simp argument is unused:
+  or_comm
+
+Hint: Omit it from the simp argument list.
+  simp [or_c̵o̵m̵m̵,̵ ̵o̵r̵_̵left_comm, or_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserDegreeOneOuterSectorFinish.lean:261:35: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserDegreeOneOuterSectorFinish.lean:279:10: This simp argument is unused:
+  or_comm
+
+Hint: Omit it from the simp argument list.
+  simp [or_c̵o̵m̵m̵,̵ ̵o̵r̵_̵left_comm, or_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserDegreeOneOuterSectorFinish.lean:279:33: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserDegreeOneOuterSectorFinish.lean:607:55: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserDegreeOneOuterSectorFinish.lean:607:55: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserDegreeOneOuterSectorFinish.lean:716:19: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserDegreeOneOuterSectorFinish.lean:716:33: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserDegreeOneOuterSectorFinish.lean:753:19: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementKellyMoserDegreeOneOuterSectorFinish.lean:753:33: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3322/3375] Replayed Erdos506.Incidence.RealPlaneKellyMoserFiniteSizes
+warning: Erdos506/Incidence/RealPlaneKellyMoserFiniteSizes.lean:94:12: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [h1̵,̵ ̵h̵2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealPlaneKellyMoserFiniteSizes.lean:178:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [3326/3375] Replayed Erdos506.Audit.N12Euclidean
+warning: Erdos506/Audit/N12Euclidean.lean:203:2: Try `simp at hc` instead of `simpa using hc`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: Erdos506/Audit/N12Euclidean.lean:247:0: 'Erdos506.Audit.n12_circleCount_ge_fifty_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos506/Audit/N12Euclidean.lean:248:0: 'IndependentN12.numCircles_pointSet_eq_circleCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos506/Audit/N12Euclidean.lean:249:0: euclidean_lower_bound : ∀ (P : Finset (EuclideanSpace ℝ (Fin 2))),
+  P.card = 12 → ¬Collinear ℝ ↑P → ¬Cospherical ↑P → 51 ≤ {s | 3 ≤ {p | p ∈ ↑P ∧ p ∈ s}.ncard}.ncard
+info: Erdos506/Audit/N12Euclidean.lean:250:0: 'IndependentN12.euclidean_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3354/3375] Replayed Erdos506.Incidence.FourStarHarmonicNormal
+warning: Erdos506/Incidence/FourStarHarmonicNormal.lean:189:12: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Erdos506/Incidence/FourStarHarmonicNormal.lean:314:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Erdos506/Incidence/FourStarHarmonicNormal.lean:355:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3359/3375] Replayed Erdos506.V1.ElevenFiveFourStarHarmonic
+warning: Erdos506/V1/ElevenFiveFourStarHarmonic.lean:1603:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos506/V1/ElevenFiveFourStarHarmonic.lean:2003:8: unused variable `hdet`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveFourStarHarmonic.lean:2025:8: unused variable `hdet`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveFourStarHarmonic.lean:2073:8: unused variable `hdet`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3363/3375] Replayed Erdos506.V1.ElevenFiveC40TwoBaseCapacity
+warning: Erdos506/V1/ElevenFiveC40TwoBaseCapacity.lean:160:5: unused variable `hbc`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3365/3375] Replayed Erdos506.V1.ElevenFiveC40FinalK31Finite
+warning: Erdos506/V1/ElevenFiveC40FinalK31Finite.lean:154:45: unused variable `hbd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3366/3375] Replayed Erdos506.V1.ElevenFiveC40FinalRealTail
+warning: Erdos506/V1/ElevenFiveC40FinalRealTail.lean:167:34: This simp argument is unused:
+  Finset.mem_union
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, F̵i̵n̵s̵e̵t̵.̵m̵e̵m̵_̵u̵n̵i̵o̵n̵,̵ ̵Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FinalRealTail.lean:167:52: This simp argument is unused:
+  Finset.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_union,̵ ̵F̵i̵n̵s̵e̵t̵.̵m̵e̵m̵_̵s̵i̵n̵g̵l̵e̵t̵o̵n̵] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FinalRealTail.lean:332:34: This simp argument is unused:
+  Finset.mem_union
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, F̵i̵n̵s̵e̵t̵.̵m̵e̵m̵_̵u̵n̵i̵o̵n̵,̵ ̵Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FinalRealTail.lean:332:52: This simp argument is unused:
+  Finset.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_insert, Finset.mem_union,̵ ̵F̵i̵n̵s̵e̵t̵.̵m̵e̵m̵_̵s̵i̵n̵g̵l̵e̵t̵o̵n̵] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3369/3447] Replayed Erdos506.V1.ElevenFiveC40FinalK31ActualDualEntrance
+warning: Erdos506/V1/ElevenFiveC40FinalK31ActualDualEntrance.lean:164:34: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Erdos506/V1/ElevenFiveC40FinalK31ActualDualEntrance.lean:164:34: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Erdos506/V1/ElevenFiveC40FinalK31ActualDualEntrance.lean:1451:4: 'change first j = second j' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Erdos506/V1/ElevenFiveC40FinalK31ActualDualEntrance.lean:2244:23: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [smul_smul,̵ ̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FinalK31ActualDualEntrance.lean:2640:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/ElevenFiveC40FinalK31ActualDualEntrance.lean:2659:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/ElevenFiveC40FinalK31ActualDualEntrance.lean:3181:10: This simp argument is unused:
+  w
+
+Hint: Omit it from the simp argument list.
+  simp [w̵,̵ ̵threeFourPathDualAffineGridCoordinate, homogeneousLift,
+  ̵  ̵ ̵ ̵ ̵ ̵twelveGridAffinePairPoint2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FinalK31ActualDualEntrance.lean:3184:10: This simp argument is unused:
+  w
+
+Hint: Omit it from the simp argument list.
+  simp [w̵,̵ ̵threeFourPathDualAffineGridCoordinate, homogeneousLift,
+  ̵  ̵ ̵ ̵ ̵ ̵twelveGridAffinePairPoint2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FinalK31ActualDualEntrance.lean:3187:10: This simp argument is unused:
+  w
+
+Hint: Omit it from the simp argument list.
+  simp [w̵,̵ ̵homogeneousLift, twelveGridAffinePairPoint2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3370/3447] Replayed Erdos506.V1.ElevenFiveC40FinalK31ActualGridTail
+warning: Erdos506/V1/ElevenFiveC40FinalK31ActualGridTail.lean:114:5: unused variable `hleftInj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveC40FinalK31ActualGridTail.lean:136:5: unused variable `hrightInj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3374/3447] Replayed Erdos506.V1.ElevenFiveC40SmallFinish
+warning: Erdos506/V1/ElevenFiveC40SmallFinish.lean:232:4: Try `simp at hp` instead of `simpa using hp`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3375/3447] Replayed Erdos506.V1.ElevenFiveLineHarmonicCap
+warning: Erdos506/V1/ElevenFiveLineHarmonicCap.lean:63:6: unused variable `parameter`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3377/3447] Replayed Erdos506.V1.ElevenFiveInversionLineParameter
+warning: Erdos506/V1/ElevenFiveInversionLineParameter.lean:39:2: 'change directionSq (affineParamPoint p D t - p) = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Erdos506/V1/ElevenFiveInversionLineParameter.lean:104:2: 'all_goals ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Erdos506/V1/ElevenFiveInversionLineParameter.lean:104:12: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Erdos506/V1/ElevenFiveInversionLineParameter.lean:121:19: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Erdos506/V1/ElevenFiveInversionLineParameter.lean:189:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3378/3447] Replayed Erdos506.V1.ElevenFiveFourStarHarmonicCompletion
+warning: Erdos506/V1/ElevenFiveFourStarHarmonicCompletion.lean:39:5: unused variable `H`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3379/3447] Replayed Erdos506.V1.ElevenFiveCircleTraceComparison
+warning: Erdos506/V1/ElevenFiveCircleTraceComparison.lean:177:5: unused variable `hxy`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveCircleTraceComparison.lean:285:53: This simp argument is unused:
+  PiLp.smul_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [affineParamPoint_apply, PiLp.sub_apply,̵ ̵P̵i̵L̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveCircleTraceComparison.lean:298:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3380/3447] Replayed Erdos506.V1.ElevenFiveLineTraceComparison
+warning: Erdos506/V1/ElevenFiveLineTraceComparison.lean:62:6: unused variable `D`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveLineTraceComparison.lean:153:32: unused variable `hL`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3383/3447] Replayed Erdos506.V1.ElevenFiveC40FinalSevenDefectRow
+warning: Erdos506/V1/ElevenFiveC40FinalSevenDefectRow.lean:110:4: Try `simp at hp` instead of `simpa using hp`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3387/3447] Replayed Erdos506.V1.ElevenFiveC40SmallFiveFinish
+warning: Erdos506/V1/ElevenFiveC40SmallFiveFinish.lean:413:4: Try `simp at hx` instead of `simpa using hx`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3389/3447] Replayed Erdos506.V1.ElevenFiveC40SmallSixFinish
+warning: Erdos506/V1/ElevenFiveC40SmallSixFinish.lean:335:33: unused variable `hcard`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3391/3447] Replayed Erdos506.V1.ElevenFiveC39OverloadDerivation
+warning: Erdos506/V1/ElevenFiveC39OverloadDerivation.lean:237:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/ElevenFiveC39OverloadDerivation.lean:256:36: This simp argument is unused:
+  Nat.add_comm
+
+Hint: Omit it from the simp argument list.
+  simp [BlockSystem.blockCount,̵ ̵N̵a̵t̵.̵a̵d̵d̵_̵c̵o̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39OverloadDerivation.lean:738:35: unused variable `hcard`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveC39OverloadDerivation.lean:1037:14: This simp argument is unused:
+  hkind
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵k̵i̵n̵d̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39OverloadDerivation.lean:1043:14: This simp argument is unused:
+  hkind
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵k̵i̵n̵d̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3392/3447] Replayed Erdos506.V1.ElevenFiveC39MaximumHostRouter
+warning: Erdos506/V1/ElevenFiveC39MaximumHostRouter.lean:171:14: This simp argument is unused:
+  hkind
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵k̵i̵n̵d̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39MaximumHostRouter.lean:177:14: This simp argument is unused:
+  hkind
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵k̵i̵n̵d̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39MaximumHostRouter.lean:248:14: This simp argument is unused:
+  hkind
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵k̵i̵n̵d̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39MaximumHostRouter.lean:254:14: This simp argument is unused:
+  hkind
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵k̵i̵n̵d̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3393/3447] Replayed Erdos506.V1.ElevenFiveC39SingletonFront
+warning: Erdos506/V1/ElevenFiveC39SingletonFront.lean:31:19: unused variable `hq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveC39SingletonFront.lean:36:35: This simp argument is unused:
+  hy'
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵y̵'̵]̵ ̵at hyRich heX
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39SingletonFront.lean:142:5: unused variable `hb`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveC39SingletonFront.lean:295:4: Try `simp at hpinter` instead of `simpa using hpinter`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/ElevenFiveC39SingletonFront.lean:302:4: Try `simp at hpinter` instead of `simpa using hpinter`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/ElevenFiveC39SingletonFront.lean:334:4: Try `simp at hpinter` instead of `simpa using hpinter`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/ElevenFiveC39SingletonFront.lean:436:6: Try `simp at hpinter` instead of `simpa using hpinter`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/ElevenFiveC39SingletonFront.lean:443:6: Try `simp at hpinter` instead of `simpa using hpinter`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3394/3447] Replayed Erdos506.V1.ElevenFiveC39SignedRowsFinish
+warning: Erdos506/V1/ElevenFiveC39SignedRowsFinish.lean:40:5: unused variable `hb`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveC39SignedRowsFinish.lean:106:23: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp [hfour, hi̵,̵ ̵h̵o, hcb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39SignedRowsFinish.lean:108:23: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp [hfour, hi̵,̵ ̵h̵o, hcb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39SignedRowsFinish.lean:110:23: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp [hfour, hi̵,̵ ̵h̵o, hcb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39SignedRowsFinish.lean:118:18: This simp argument is unused:
+  hfour
+
+Hint: Omit it from the simp argument list.
+  simp [hfo̵u̵r̵,̵ ̵h̵f̵ive, hi, ho, hcb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39SignedRowsFinish.lean:118:32: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp [hfour, hfive, hi̵,̵ ̵h̵o, hcb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39SignedRowsFinish.lean:120:18: This simp argument is unused:
+  hfour
+
+Hint: Omit it from the simp argument list.
+  simp [hfo̵u̵r̵,̵ ̵h̵f̵ive, hi, ho, hcb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39SignedRowsFinish.lean:120:32: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp [hfour, hfive, hi̵,̵ ̵h̵o, hcb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39SignedRowsFinish.lean:122:18: This simp argument is unused:
+  hfour
+
+Hint: Omit it from the simp argument list.
+  simp [hfo̵u̵r̵,̵ ̵h̵f̵ive, hi, ho, hcb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39SignedRowsFinish.lean:122:32: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp [hfour, hfive, hi̵,̵ ̵h̵o, hcb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39SignedRowsFinish.lean:439:24: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp [hthree, hi̵,̵ ̵h̵o]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39SignedRowsFinish.lean:441:24: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp [hthree, hi̵,̵ ̵h̵o]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39SignedRowsFinish.lean:443:24: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp [hthree, hi̵,̵ ̵h̵o]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3397/3447] Replayed Erdos506.V1.ElevenFiveC39HostSaturation
+warning: Erdos506/V1/ElevenFiveC39HostSaturation.lean:246:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos506/V1/ElevenFiveC39HostSaturation.lean:364:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos506/V1/ElevenFiveC39HostSaturation.lean:381:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [3401/3447] Replayed Erdos506.Incidence.FiveConicTraceActualBridge
+warning: Erdos506/Incidence/FiveConicTraceActualBridge.lean:33:8: automatically included section variable(s) unused in theorem `_private.Erdos506.Incidence.FiveConicTraceActualBridge.0.Erdos506.Incidence.projectiveChordLine_eq_projectiveLine_of_support_pair`:
+  [Fintype alpha]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype alpha] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3402/3447] Replayed Erdos506.Incidence.FiveConicCirclePageBridge
+warning: Erdos506/Incidence/FiveConicCirclePageBridge.lean:221:5: unused variable `hbNotK`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/Incidence/FiveConicCirclePageBridge.lean:222:5: unused variable `hcNotK`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/Incidence/FiveConicCirclePageBridge.lean:223:5: unused variable `hdNotK`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/Incidence/FiveConicCirclePageBridge.lean:226:5: unused variable `hzNotGamma`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3403/3447] Replayed Erdos506.V1.ElevenFiveC39CirclePageAdapter
+warning: Erdos506/V1/ElevenFiveC39CirclePageAdapter.lean:30:0: automatically included section variable(s) unused in theorem `Erdos506.V1.elevenFive_circlePage_allDoubleTriangle_absurd`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3404/3447] Replayed Erdos506.V1.ElevenFiveC39HostFibreGeometry
+warning: Erdos506/V1/ElevenFiveC39HostFibreGeometry.lean:196:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3406/3447] Replayed Erdos506.V1.ElevenFiveC39MixedPageAdapter
+warning: Erdos506/V1/ElevenFiveC39MixedPageAdapter.lean:229:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/ElevenFiveC39MixedPageAdapter.lean:272:5: unused variable `hdNotK`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveC39MixedPageAdapter.lean:503:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/ElevenFiveC39MixedPageAdapter.lean:538:5: unused variable `hdNotP`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3407/3447] Replayed Erdos506.V1.ElevenFiveC39H30Finish
+warning: Erdos506/V1/ElevenFiveC39H30Finish.lean:166:8: automatically included section variable(s) unused in theorem `_private.Erdos506.V1.ElevenFiveC39H30Finish.0.Erdos506.V1.elevenFive_two_subset_four_cases`:
+  [Fintype Point]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Point] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/V1/ElevenFiveC39H30Finish.lean:182:8: automatically included section variable(s) unused in theorem `_private.Erdos506.V1.ElevenFiveC39H30Finish.0.Erdos506.V1.elevenFive_disjoint_partner_of_pair`:
+  [Fintype Point]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Point] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/V1/ElevenFiveC39H30Finish.lean:216:12: This simp argument is unused:
+  or_comm
+
+Hint: Omit it from the simp argument list.
+  simp [or_c̵o̵m̵m̵,̵ ̵o̵r̵_̵left_comm, or_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39H30Finish.lean:216:35: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39H30Finish.lean:223:35: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39H30Finish.lean:230:12: This simp argument is unused:
+  or_comm
+
+Hint: Omit it from the simp argument list.
+  simp [or_c̵o̵m̵m̵,̵ ̵o̵r̵_̵left_comm, or_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39H30Finish.lean:230:35: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39H30Finish.lean:237:35: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39H30Finish.lean:244:35: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39H30Finish.lean:255:5: unused variable `hTsub`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveC39H30Finish.lean:255:21: unused variable `hVsub`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveC39H30Finish.lean:256:5: unused variable `hTcard`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveC39H30Finish.lean:256:27: unused variable `hVcard`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveC39H30Finish.lean:258:5: unused variable `hTV`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveC39H30Finish.lean:348:35: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39H30Finish.lean:371:21: This simp argument is unused:
+  or_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵o̵r̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39H30Finish.lean:371:35: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39H30Finish.lean:391:12: This simp argument is unused:
+  or_comm
+
+Hint: Omit it from the simp argument list.
+  simp [or_c̵o̵m̵m̵,̵ ̵o̵r̵_̵left_comm, or_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39H30Finish.lean:391:35: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [or_comm, or_left_comm,̵ ̵o̵r̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39H30Finish.lean:958:19: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b, D, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockSupport]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3409/3447] Replayed Erdos506.V1.ElevenFiveC39H28GoldenAxisExtractionFinish
+warning: Erdos506/V1/ElevenFiveC39H28GoldenAxisExtractionFinish.lean:113:19: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b, D, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockSupport]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3413/3447] Replayed Erdos506.Incidence.FiveConicOneSingleTraceRigidity
+warning: Erdos506/Incidence/FiveConicOneSingleTraceRigidity.lean:94:34: unused variable `ht`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3421/3447] Replayed Erdos506.Incidence.FiveConicCyclicProjectiveTransport
+warning: Erdos506/Incidence/FiveConicCyclicProjectiveTransport.lean:130:24: unused variable `hlt`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3422/3447] Replayed Erdos506.Incidence.FiveConicRootedCyclicTrace
+warning: Erdos506/Incidence/FiveConicRootedCyclicTrace.lean:312:24: unused variable `hlt`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3429/3447] Replayed Erdos506.V1.ElevenFiveC39H29Finish
+warning: Erdos506/V1/ElevenFiveC39H29Finish.lean:1272:19: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b, D, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockSupport]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3430/3447] Replayed Erdos506.V1.ElevenFiveC39H28NeighbourRouter
+warning: Erdos506/V1/ElevenFiveC39H28NeighbourRouter.lean:34:5: unused variable `hD`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3432/3447] Replayed Erdos506.V1.ElevenFiveC40SmallSixPageCapFinish
+warning: Erdos506/V1/ElevenFiveC40SmallSixPageCapFinish.lean:86:21: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp [hcs,̵ ̵h̵i̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40SmallSixPageCapFinish.lean:90:21: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp [hcs, hi,̵ ̵h̵i̵', ho]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40SmallSixPageCapFinish.lean:94:21: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp [hcs, hi,̵ ̵h̵i̵', ho]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40SmallSixPageCapFinish.lean:275:17: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockKind]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40SmallSixPageCapFinish.lean:277:17: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockKind]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40SmallSixPageCapFinish.lean:416:19: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b, D, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockSupport]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3433/3447] Replayed Erdos506.V1.ElevenFiveC40SmallFiveGeometryFinish
+warning: Erdos506/V1/ElevenFiveC40SmallFiveGeometryFinish.lean:223:21: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp [hcs,̵ ̵h̵i̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40SmallFiveGeometryFinish.lean:227:21: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp [hcs, hi,̵ ̵h̵i̵', ho]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40SmallFiveGeometryFinish.lean:231:21: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp [hcs, hi,̵ ̵h̵i̵', ho]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40SmallFiveGeometryFinish.lean:330:5: unused variable `hfour`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveC40SmallFiveGeometryFinish.lean:347:19: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b, D, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockSupport]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40SmallFiveGeometryFinish.lean:452:19: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b, D, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockSupport]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40SmallFiveGeometryFinish.lean:575:19: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b, D, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockSupport]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40SmallFiveGeometryFinish.lean:693:19: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b, D, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockSupport]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40SmallFiveGeometryFinish.lean:882:13: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockKind] at hkind
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40SmallFiveGeometryFinish.lean:962:13: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockKind] at hkind
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40SmallFiveGeometryFinish.lean:1088:17: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockKind]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40SmallFiveGeometryFinish.lean:1090:17: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockKind]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40SmallFiveGeometryFinish.lean:1211:17: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockKind]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40SmallFiveGeometryFinish.lean:1213:17: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockKind]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3434/3447] Replayed Erdos506.V1.ElevenFiveC40FourteenSevenH27PageCap
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenH27PageCap.lean:90:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenH27PageCap.lean:134:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenH27PageCap.lean:152:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenH27PageCap.lean:177:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenH27PageCap.lean:488:5: unused variable `hAB`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenH27PageCap.lean:779:6: Try `simp at this` instead of `simpa using this`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenH27PageCap.lean:782:6: Try `simp at this` instead of `simpa using this`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenH27PageCap.lean:785:6: Try `simp at this` instead of `simpa using this`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenH27PageCap.lean:798:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenH27PageCap.lean:811:4: Try `simp at this` instead of `simpa using this`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenH27PageCap.lean:831:8: Try `simp at hCPat` instead of `simpa using hCPat`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenH27PageCap.lean:703:59: This simp argument is unused:
+  true_or
+
+Hint: Omit it from the simp argument list.
+  simp only [E, Finset.mem_insert, Finset.mem_singleton, t̵r̵u̵e̵_̵o̵r̵,̵ ̵or_true, true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenH27PageCap.lean:787:28: This simp argument is unused:
+  Ne.symm hAB
+
+Hint: Omit it from the simp argument list.
+  simp [E, hAB, hAC, hBC, Ne.symm hAB̵,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵A̵C, Ne.symm hBC]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenH27PageCap.lean:787:41: This simp argument is unused:
+  Ne.symm hAC
+
+Hint: Omit it from the simp argument list.
+  simp [E, hAB, hAC, hBC, Ne.symm hAB, Ne.symm hA̵C̵,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵BC]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenH27PageCap.lean:787:54: This simp argument is unused:
+  Ne.symm hBC
+
+Hint: Omit it from the simp argument list.
+  simp [E, hAB, hAC, hBC, Ne.symm hAB, Ne.symm hAC,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵B̵C̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3435/3447] Replayed Erdos506.V1.ElevenFiveC40FourteenSevenPageCapFinish
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:96:21: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp [hcs,̵ ̵h̵i̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:100:21: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp [hcs, hi,̵ ̵h̵i̵', ho]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:104:21: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp [hcs, hi,̵ ̵h̵i̵', ho]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:264:19: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b, D, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockSupport]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:490:12: This simp argument is unused:
+  F
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:689:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:708:15: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockKind]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:812:4: Try `simp at hp` instead of `simpa using hp`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:865:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:882:15: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockKind]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:1263:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:1234:17: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockKind]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:2414:5: unused variable `hbc`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:2414:19: unused variable `hbd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:3478:17: This simp argument is unused:
+  Nat.add_comm
+
+Hint: Omit it from the simp argument list.
+  simp [hxy,̵ ̵N̵a̵t̵.̵a̵d̵d̵_̵c̵o̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:3762:15: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockKind]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:3816:15: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockKind]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:3843:5: unused variable `hb`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:3904:12: This simp argument is unused:
+  hdeg
+
+Hint: Omit it from the simp argument list.
+  simp [h̵d̵e̵g̵,̵ ̵mass]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:3914:12: This simp argument is unused:
+  hdeg
+
+Hint: Omit it from the simp argument list.
+  simp [h̵d̵e̵g̵,̵ ̵mass]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:3991:12: This simp argument is unused:
+  hdeg
+
+Hint: Omit it from the simp argument list.
+  simp [h̵d̵e̵g̵,̵ ̵mass]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:3998:12: This simp argument is unused:
+  hdeg
+
+Hint: Omit it from the simp argument list.
+  simp [h̵d̵e̵g̵,̵ ̵mass]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:4002:12: This simp argument is unused:
+  hdeg
+
+Hint: Omit it from the simp argument list.
+  simp [h̵d̵e̵g̵,̵ ̵mass]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:4026:73: This simp argument is unused:
+  hdeg
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵d̵e̵g̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:4102:15: This simp argument is unused:
+  Nat.add_comm
+
+Hint: Omit it from the simp argument list.
+  simp [hxy,̵ ̵N̵a̵t̵.̵a̵d̵d̵_̵c̵o̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:4206:10: This simp argument is unused:
+  hdeg
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵d̵e̵g̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:4212:10: This simp argument is unused:
+  hdeg
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵d̵e̵g̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:4215:10: This simp argument is unused:
+  hdeg
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵d̵e̵g̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:4269:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:4271:50: 'norm_num' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:4271:50: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:4386:51: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  simp [H̵,̵ ̵S, ha4]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:4387:51: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  simp [H̵,̵ ̵S, hz4]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:4866:5: unused variable `hcleanFive`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:5094:6: Try `simp at hbT` instead of `simpa using hbT`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:5139:27: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockKind]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenPageCapFinish.lean:5215:2: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3436/3447] Replayed Erdos506.V1.ElevenFiveC40FourteenSevenThreeMatchingRealFinish
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenThreeMatchingRealFinish.lean:36:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenThreeMatchingRealFinish.lean:341:14: This simp argument is unused:
+  hkl
+
+Hint: Omit it from the simp argument list.
+  simp [edge,̵ ̵h̵k̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3438/3447] Replayed Erdos506.V1.ElevenFiveC40FinalFourteenEightProfile
+warning: Erdos506/V1/ElevenFiveC40FinalFourteenEightProfile.lean:514:8: Try this: intro hfour hpN6
+⚠ [3439/3447] Replayed Erdos506.V1.ElevenFiveC40FinalFourteenEightEndpoint
+warning: Erdos506/V1/ElevenFiveC40FinalFourteenEightEndpoint.lean:318:4: Try `simp at hp` instead of `simpa using hp`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3440/3447] Replayed Erdos506.V1.ElevenFiveC39H28GraphTail
+warning: Erdos506/V1/ElevenFiveC39H28GraphTail.lean:73:5: unused variable `hD`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3441/3447] Replayed Erdos506.V1.ElevenFiveC39H28SingletonDoubleCountFinish
+warning: Erdos506/V1/ElevenFiveC39H28SingletonDoubleCountFinish.lean:106:14: This simp argument is unused:
+  hkind
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵k̵i̵n̵d̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39H28SingletonDoubleCountFinish.lean:112:14: This simp argument is unused:
+  hkind
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵k̵i̵n̵d̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39H28SingletonDoubleCountFinish.lean:408:27: This simp argument is unused:
+  Nat.choose
+
+Hint: Omit it from the simp argument list.
+  simp [hlow, hHighZero,̵ ̵N̵a̵t̵.̵c̵h̵o̵o̵s̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39H28SingletonDoubleCountFinish.lean:510:18: This simp argument is unused:
+  hall
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵a̵l̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39H28SingletonDoubleCountFinish.lean:674:38: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/ElevenFiveC39H28SingletonDoubleCountFinish.lean:1003:10: Try `simp at hxInter` instead of `simpa using hxInter`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/ElevenFiveC39H28SingletonDoubleCountFinish.lean:1201:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos506/V1/ElevenFiveC39H28SingletonDoubleCountFinish.lean:1205:12: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3442/3522] Replayed Erdos506.V1.ElevenFiveC40FourteenSevenM39DisjointFinish
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenM39DisjointFinish.lean:104:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenM39DisjointFinish.lean:188:4: Try `simp at hp` instead of `simpa using hp`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenM39DisjointFinish.lean:161:5: unused variable `hcap`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenM39DisjointFinish.lean:164:5: unused variable `hC`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenM39DisjointFinish.lean:165:5: unused variable `hL`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3443/3522] Replayed Erdos506.V1.ElevenFiveC40FourteenSevenM40NoDisjointFinish
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenM40NoDisjointFinish.lean:134:44: This simp argument is unused:
+  hkl
+
+Hint: Omit it from the simp argument list.
+  simp [edge,̵ ̵h̵k̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenM40NoDisjointFinish.lean:1246:14: This simp argument is unused:
+  mass
+
+Hint: Omit it from the simp argument list.
+  simp [m̵a̵s̵s̵,̵ ̵h6]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenM40NoDisjointFinish.lean:1247:14: This simp argument is unused:
+  mass
+
+Hint: Omit it from the simp argument list.
+  simp [m̵a̵s̵s̵,̵ ̵h9]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenM40NoDisjointFinish.lean:1248:14: This simp argument is unused:
+  mass
+
+Hint: Omit it from the simp argument list.
+  simp [m̵a̵s̵s̵,̵ ̵h12]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC40FourteenSevenM40NoDisjointFinish.lean:1374:19: This simp argument is unused:
+  blockSystem
+
+Hint: Omit it from the simp argument list.
+  simp [S, b̵l̵o̵c̵k̵S̵y̵s̵t̵e̵m̵,̵ ̵geometricBlockSystem, geometricBlockKind]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3444/3522] Replayed Erdos506.V1.ElevenFiveC39H28SingletonOrDisjointFinish
+warning: Erdos506/V1/ElevenFiveC39H28SingletonOrDisjointFinish.lean:49:14: This simp argument is unused:
+  hkind
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵k̵i̵n̵d̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39H28SingletonOrDisjointFinish.lean:55:14: This simp argument is unused:
+  hkind
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵k̵i̵n̵d̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/ElevenFiveC39H28SingletonOrDisjointFinish.lean:138:38: This simp argument is unused:
+  hq
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵q̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3468/3522] Replayed Erdos506.V1.LangerApplicationFifteenLineSevenFinish
+warning: Erdos506/V1/LangerApplicationFifteenLineSevenFinish.lean:127:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [3469/3522] Replayed Erdos506.V1.LangerApplicationOutsiderCirclePencilFinish
+warning: Erdos506/V1/LangerApplicationOutsiderCirclePencilFinish.lean:31:8: automatically included section variable(s) unused in theorem `_private.Erdos506.V1.LangerApplicationOutsiderCirclePencilFinish.0.Erdos506.V1.family_degree_sum`:
+  [DecidableEq Iota]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Iota] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/V1/LangerApplicationOutsiderCirclePencilFinish.lean:246:8: automatically included section variable(s) unused in theorem `_private.Erdos506.V1.LangerApplicationOutsiderCirclePencilFinish.0.Erdos506.V1.supportPoints_finsetRestriction_map`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/V1/LangerApplicationOutsiderCirclePencilFinish.lean:297:8: automatically included section variable(s) unused in theorem `Erdos506.V1.mem_circleTrace_finsetRestriction_iff`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/V1/LangerApplicationOutsiderCirclePencilFinish.lean:554:14: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/LangerApplicationOutsiderCirclePencilFinish.lean:583:14: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/LangerApplicationOutsiderCirclePencilFinish.lean:634:12: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3470/3522] Replayed Erdos506.V1.LangerApplicationRichCircleEasyFinish
+warning: Erdos506/V1/LangerApplicationRichCircleEasyFinish.lean:30:8: automatically included section variable(s) unused in theorem `_private.Erdos506.V1.LangerApplicationRichCircleEasyFinish.0.Erdos506.V1.lower_family_degree_sum`:
+  [DecidableEq Iota]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Iota] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3471/3522] Replayed Erdos506.V1.LangerApplicationSixteenEightCircleSplit
+warning: Erdos506/V1/LangerApplicationSixteenEightCircleSplit.lean:38:8: automatically included section variable(s) unused in theorem `_private.Erdos506.V1.LangerApplicationSixteenEightCircleSplit.0.Erdos506.V1.distinguished_family_degree_sum`:
+  [DecidableEq Iota]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Iota] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos506/V1/LangerApplicationSixteenEightCircleSplit.lean:812:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos506/V1/LangerApplicationSixteenEightCircleSplit.lean:1047:17: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [if_p̵o̵s̵ ̵r̵f̵l̵,̵ ̵i̵f̵_̵neg (Ne.symm hdeltaNe)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/LangerApplicationSixteenEightCircleSplit.lean:1052:34: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [if_neg hdeltaNe,̵ ̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3476/3522] Replayed Erdos506.Incidence.RealProjectiveArrangementWeakKellyFinish
+warning: Erdos506/Incidence/RealProjectiveArrangementWeakKellyFinish.lean:95:12: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [h1̵,̵ ̵h̵2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/Incidence/RealProjectiveArrangementWeakKellyFinish.lean:151:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [3478/3522] Replayed Erdos506.V1.LangerApplicationFifteenLineSixFinish
+warning: Erdos506/V1/LangerApplicationFifteenLineSixFinish.lean:303:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos506/V1/LangerApplicationFifteenLineSixFinish.lean:302:24: This simp argument is unused:
+  Finset.mem_univ
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_inter, mem_awayCircleSupport, mem_awaySupport, hfan, O,
+  ̲  ̲ ̲ ̲ ̲ ̲mem_blockOutsiders, Finset.mem_sdiff, F̵i̵n̵s̵e̵t̵.̵m̵e̵m̵_̵u̵n̵i̵v̵,̵ ̵true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/LangerApplicationFifteenLineSixFinish.lean:302:41: This simp argument is unused:
+  true_and
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mem_inter, mem_awayCircleSupport, mem_awaySupport, hfan, O,
+  ̲  ̲ ̲ ̲ ̲ ̲mem_blockOutsiders, Finset.mem_sdiff, F̵i̵n̵s̵e̵t̵.̵m̵e̵m̵_̵u̵n̵i̵v̵,̵ ̵t̵r̵u̵e̵_̵a̵n̵d̵]̵F̲i̲n̲s̲e̲t̲.̲m̲e̲m̲_̲u̲n̲i̲v̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3533/3538] Replayed Erdos506.V1.PairedConstruction
+warning: Erdos506/V1/PairedConstruction.lean:251:67: This simp argument is unused:
+  PiLp.neg_apply
+
+Hint: Omit it from the simp argument list.
+  simp [cfg, a, b, pairedConfiguration, pairedPoint, pairedBoundaryPoint, centerLabel,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲E̵r̵d̵o̵s̵5̵0̵6̵.̵V̵3̵.̵o̵r̵i̵e̵n̵t̵a̵t̵i̵o̵n̵,̵ ̵P̵i̵L̵p̵.̵n̵e̵g̵_̵a̵p̵p̵l̵y̵]̵E̲r̲d̲o̲s̲5̲0̲6̲.̲V̲3̲.̲o̲r̲i̲e̲n̲t̲a̲t̲i̲o̲n̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/PairedConstruction.lean:254:67: This simp argument is unused:
+  PiLp.neg_apply
+
+Hint: Omit it from the simp argument list.
+  simp [cfg, a, b, pairedConfiguration, pairedPoint, pairedBoundaryPoint, centerLabel,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲E̵r̵d̵o̵s̵5̵0̵6̵.̵V̵3̵.̵o̵r̵i̵e̵n̵t̵a̵t̵i̵o̵n̵,̵ ̵P̵i̵L̵p̵.̵n̵e̵g̵_̵a̵p̵p̵l̵y̵]̵E̲r̲d̲o̲s̲5̲0̲6̲.̲V̲3̲.̲o̲r̲i̲e̲n̲t̲a̲t̲i̲o̲n̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/PairedConstruction.lean:263:36: This simp argument is unused:
+  card_pairedBoundaryLabels
+
+Hint: Omit it from the simp argument list.
+  simp [PairedLabels, CenterLabels,̵ ̵c̵a̵r̵d̵_̵p̵a̵i̵r̵e̵d̵B̵o̵u̵n̵d̵a̵r̵y̵L̵a̵b̵e̵l̵s̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos506/V1/PairedConstruction.lean:300:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3538/3538] Replayed Erdos506.Canonical
+warning: Erdos506/Canonical.lean:202:2: Try `simp at hc` instead of `simpa using hc`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Build completed successfully (3538 jobs).

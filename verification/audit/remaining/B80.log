@@ -1,0 +1,9 @@
+minimum point-pair count=21
+maximum allowed by pairwise block intersections=20
+five six-point generalized-circle blocks on 13 points: IMPOSSIBLE
+V63_LOCAL_DEPENDENCY=PASSED instances=1560 allowed=214
+V57_ARCHIVE_AND_INHERITED_HASHES=PASSED
+V57_INHERITED_B80_TERMINALS=PASSED upper_k=13..16 k12=closed b6=5=closed
+B80_DEGREE_AND_SYMMETRY_AUDIT=PASSED zero_profiles=3 exact_branches=695
+B80_RETAINED_EXACT_AUDIT=PASSED tasks=63 branches=695 nodes5=5829152493
+ERDOS506_N13_B80_V76=PASSED profiles=14 fresh_branches=695

@@ -1,0 +1,5 @@
+Erdos 506 global n>=17 arithmetic verifier: PASSED
+F(17) = 113 Q_exact(17) = 3706/33
+F(18) = 129 Q_coarse(18) = 4967/37
+all n=19..9999 pass coarse polynomial comparison
+all large-carrier arithmetic cells n<1000 pass

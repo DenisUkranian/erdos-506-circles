@@ -1,0 +1,14 @@
+{
+  "kind": "AB",
+  "name": "n5_4_b4_15",
+  "ok": true,
+  "arguments": [
+    "--num-five-circles",
+    "4",
+    "--num-four-blocks",
+    "15"
+  ],
+  "elapsed_seconds": 71.774,
+  "solver_output": "status unsatisfiable\nelapsed_seconds 70.133\n",
+  "cnf_sha256": "a838efdfeb4770874bb5579475310f99746cc2e7d8fb4f1775a7270aed950859"
+}

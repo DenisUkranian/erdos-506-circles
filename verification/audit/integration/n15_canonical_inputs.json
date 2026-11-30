@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "total_valid_rows": 13,
+  "scope": "Every canonical row satisfies the stricter parser; mathematical search unchanged from the successful guarded replay.",
+  "files": [
+    {
+      "t": 17,
+      "valid_rows": 1,
+      "sha256": "95ac86b22568b9a192fc7ca5deb5ea47f2418d1aaaf7c2a2d78d142148e77b1b"
+    },
+    {
+      "t": 16,
+      "valid_rows": 2,
+      "sha256": "392451471387a03c81f94c61b47dd42075c29ab0bcb8f8eb4e517011e49bd7b3"
+    },
+    {
+      "t": 15,
+      "valid_rows": 1,
+      "sha256": "af1ee6f0df77a0bd2a96848a7fe7ff9ce716012edb8a21d0c6e1e232d3746308"
+    },
+    {
+      "t": 14,
+      "valid_rows": 9,
+      "sha256": "3d84de286746e422ec3141d234acd1814968c99060247aef5b3010f6bcd08e53"
+    }
+  ]
+}

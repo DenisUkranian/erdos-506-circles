@@ -1,0 +1,18 @@
+  system=0 new_line_maximum=15 witness=3584,784,2088,1096,548,148,268,2066,138,70,161,1041,2053,515,1314,
+system=0 four_candidates=83 four_nodes=2249 completions=2 maximum_line_clique=15 line_nodes=2135
+  system=1 new_line_maximum=15 witness=3584,2096,1160,592,1060,148,268,274,2058,70,289,521,2053,1027,674,
+system=1 four_candidates=83 four_nodes=3268 completions=2 maximum_line_clique=15 line_nodes=1945
+  system=2 new_line_maximum=15 witness=3328,2096,552,532,1036,352,1154,2058,262,161,1041,73,2053,515,408,
+system=2 four_candidates=83 four_nodes=5512 completions=2 maximum_line_clique=15 line_nodes=1162
+  system=3 new_line_maximum=15 witness=2688,1072,2088,532,224,1036,2066,770,134,289,81,521,2053,1027,408,
+system=3 four_candidates=83 four_nodes=6377 completions=2 maximum_line_clique=15 line_nodes=1073
+  system=4 new_line_maximum=15 witness=1072,88,2088,268,274,138,1030,289,145,521,69,2051,610,2580,3264,
+system=4 four_candidates=83 four_nodes=6240 completions=2 maximum_line_clique=15 line_nodes=1877
+  system=5 new_line_maximum=15 witness=1072,2088,88,2308,532,1036,162,274,70,1089,289,521,133,2051,1920,
+system=5 four_candidates=78 four_nodes=20517 completions=31 maximum_line_clique=15 line_nodes=22206
+  system=6 new_line_maximum=15 witness=1344,1072,392,536,548,2060,290,82,1030,2144,148,1033,69,515,2321,
+system=6 four_candidates=83 four_nodes=6379 completions=2 maximum_line_clique=15 line_nodes=777
+  system=7 new_line_maximum=15 witness=2688,2096,168,1344,1048,548,268,290,530,97,273,521,133,1027,2118,
+system=7 four_candidates=78 four_nodes=26429 completions=31 maximum_line_clique=15 line_nodes=23128
+b5=6 systems=8 completions=74 four_nodes=76971 global_maximum_line_clique=15 line_nodes=54303
+Erdos506 n=12 B=66 b5=6 exact-completion line terminal: PASSED

@@ -1,0 +1,3 @@
+rectangle_tables=4 four_matching_orbits=1 table1_partitions=360 table1_orbits=4 admissible_carrier_types=1 VERIFIED
+gluings=36 max15=6 max13=18 max12=12 line_layers=12 line_layer_orbits=1 VERIFIED
+representative_line_layer=15 quartic_real_roots=0 VERIFIED

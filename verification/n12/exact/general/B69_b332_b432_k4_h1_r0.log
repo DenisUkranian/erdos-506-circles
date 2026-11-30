@@ -1,0 +1,12 @@
+HISTORICAL_NONCERTIFYING: superseded by corrected local/degree domain and restored-centre Melchior proof.
+case=1 nodes5=217 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=2 nodes5=292 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=3 nodes5=292 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=4 nodes5=292 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=5 nodes5=292 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=6 nodes5=277 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=7 nodes5=209 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=8 nodes5=142 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=9 nodes5=137 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=10 nodes5=117 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=10 total_cases=10 nodes5=2267 survivors=0

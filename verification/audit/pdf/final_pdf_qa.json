@@ -1,0 +1,151 @@
+{
+  "status": "PASSED",
+  "audit_scope": "PDF compilation, archive-checksum consistency, and visual layout; mathematical and formal checks are recorded separately.",
+  "generated_at_utc": "2026-11-30T18:58:28.251105+00:00",
+  "archive_sha256": "851dbe38d070b2df1f877a4409eefb5a2933d586a7fa8511f58083c9851536fd",
+  "archive_sha256_recomputed": true,
+  "engine": {
+    "version": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+    "binary": "/usr/bin/pdftex",
+    "binary_sha256": "d0668e4e5c4f2eb213bb189e735e54d84542275bca29433ceaa687c1bf4e9ab2"
+  },
+  "build_helper": {
+    "path": "/workspace/scratch/29bd2341b9b2/repair506/texruntime/compile_paper.py",
+    "sha256": "37bceeaf4b7a314296d99477db753a224f2eb4c376fbca5a0c5c9832430b9c0f"
+  },
+  "format_sha256": "c8d8f56bf78914c511a762ad8582aa20ad363089a7feed8ead2cbde1e5955160",
+  "render": {
+    "tool": "pdftoppm version 26.05.0",
+    "dpi": 120,
+    "every_page_visually_reviewed": true
+  },
+  "documents": {
+    "main": {
+      "source": "/workspace/scratch/29bd2341b9b2/repair506/repo/paper/main.tex",
+      "pdf": "/workspace/scratch/29bd2341b9b2/repair506/repo/publication/v1.0.3/erdos506_preprint.pdf",
+      "pdf_sha256": "0f9cdcccb58c6e74e78b4a53baa172d02f93f1ab95b9b4d8586988fda194303e",
+      "bytes": 386052,
+      "pages": 10,
+      "build_passes": 3,
+      "all_build_exit_codes": [
+        0,
+        0,
+        0
+      ],
+      "final_log": "/workspace/scratch/29bd2341b9b2/repair506/texruntime/main/pass3.console.log",
+      "overfull_count": 0,
+      "underfull_count": 2,
+      "hyperref_bookmark_warning_count": 17,
+      "undefined_reference_or_citation": false,
+      "visual_reviewed_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "changed_pages_from_initial_visual_review": [
+        "page-03.png",
+        "page-10.png"
+      ],
+      "rendered_page_sha256": {
+        "page-01.png": "8eaefbb81eb9b866eaccb41bdfe4cddb9f216f2242ae8dd779de33780b0443ed",
+        "page-02.png": "441e0015e245d959f1d61b42af04546ed72fe03c115fa8f3058d56686b2f926a",
+        "page-03.png": "3a954b2d221871d64f31f576dc35c073818e2da07c866d621ab2b443cdf82887",
+        "page-04.png": "60580623948652819fd58b876bc46d1b0cf8dce60afb49acd9cb561db0382af4",
+        "page-05.png": "e6e848ac9be88d0bb45805fda2e13b0f5cff88b186a3a4739b2e36a1b776475c",
+        "page-06.png": "f4b745c4b2dc5c02e6ce0909ca657726ce918c4e774f8efa50fa256fed751b90",
+        "page-07.png": "1cd57ccb5a30be6bceb93efcbbea780fa642f7000a00475b0c530c3ed310ac3f",
+        "page-08.png": "ff46155f34ed4c09cffebb6edd09f80e1a4f66c326b874c7ac00cd2494b1cca1",
+        "page-09.png": "4357220e91000c30d2fa84065f19aace1873c6dffda44a2b390c169db562f072",
+        "page-10.png": "51f1b6eaa63c5867cca7c170a7597c0b52eb3622eaa479aa43276b4aada724a0"
+      },
+      "visual_findings": "No clipping, overlap, missing glyphs, or broken tables. Long formal-source bibliography entry has cosmetic stretched spacing.",
+      "archive_hash_present_in_extracted_text": true
+    },
+    "supplement": {
+      "source": "/workspace/scratch/29bd2341b9b2/repair506/repo/paper/supplement.tex",
+      "pdf": "/workspace/scratch/29bd2341b9b2/repair506/repo/publication/v1.0.3/erdos506_computational_supplement.pdf",
+      "pdf_sha256": "9513408a5004b9e089a6932b8472f3208962853c6c85ea63ddea4564378c8738",
+      "bytes": 285004,
+      "pages": 10,
+      "build_passes": 3,
+      "all_build_exit_codes": [
+        0,
+        0,
+        0
+      ],
+      "final_log": "/workspace/scratch/29bd2341b9b2/repair506/texruntime/supplement/pass3.console.log",
+      "overfull_count": 0,
+      "underfull_count": 0,
+      "hyperref_bookmark_warning_count": 0,
+      "undefined_reference_or_citation": false,
+      "visual_reviewed_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "changed_pages_from_initial_visual_review": [
+        "page-01.png",
+        "page-02.png",
+        "page-05.png",
+        "page-06.png",
+        "page-07.png",
+        "page-08.png",
+        "page-09.png",
+        "page-10.png"
+      ],
+      "rendered_page_sha256": {
+        "page-01.png": "be2c84b41e4a5689988ce8714b5be7df80680b42ed236abb5e3e13fbca7f8203",
+        "page-02.png": "921728b00c46626ece6d7f9e0ab55ce4e96ba7b26c3286d213ca697381a8c83e",
+        "page-03.png": "41ac61d2785fc167e2fc785bad4bedf857b6883944793fa14636d920264c191b",
+        "page-04.png": "e5e091a3ccd58549c38b4459b9e399049f0f0d7ecae1e242562cde428ca9e8ae",
+        "page-05.png": "4580e017a6090470d688c278f951389a0d7527a47ffb2f7f5ee7e580150d6f9c",
+        "page-06.png": "60423508469dba2404838b10bd8b50d5527207faa44309a73d6e5478cfcb9db3",
+        "page-07.png": "4607b1df22a22a4463f771acc8da3745cd924a1bf1afe0ebdac2a949b45ccfa4",
+        "page-08.png": "2f36bc1ba2a7202592953d7743a4fc5e8c61a505638c634a90f7db80e4f0a9e8",
+        "page-09.png": "5eebffe5e648f0c30fff192e0ee408c132e9a99a3c6447a37013038e748b453c",
+        "page-10.png": "4ed47d6bd53c0600ec814eaef6f4250f638c9b09ca442660879f9470243180d2"
+      },
+      "visual_findings": "No clipping, overlap, missing glyphs, or broken tables.",
+      "archive_hash_present_in_extracted_text": true
+    }
+  },
+  "paper_source_sha256": {
+    "paper/main-sections/01-frontmatter.tex": "bbeb5f1862e93cc13871f567e1a1be0b7f8dd506f7e4797c74bb380ec820a04e",
+    "paper/main-sections/02-introduction.tex": "bae37320fe98f3d621c8483485bef56934a231219602607058fe9890e70f738e",
+    "paper/main-sections/03-generalized-circle-blocks.tex": "93644a6edcf2feff5975c979a566a8639eef43780e945ea102ef37836ab734bd",
+    "paper/main-sections/04-inversion-and-line-arrangement-input.tex": "02d98ac7f60a3cafa68127f225090dc30496e870442e7b17d1600d55a3ca95e7",
+    "paper/main-sections/05-the-uniform-range-n-ge17.tex": "3fb24450153afb991c42bea7d3efba5c8ea5517123a817acb5e450fc4196c181",
+    "paper/main-sections/06-finite-values-outside-n-12-13.tex": "65b1464b14c2060b03ec9c66b995441ba53a61e88f4c37a2d6ea0c214e2d443c",
+    "paper/main-sections/07-the-case-n-12.tex": "a9bb4ce0b2e5e3cf08621eccdced540109cf5768272af225da2da32422551d71",
+    "paper/main-sections/08-the-case-n-13-reduction-to-four-levels.tex": "f82eae94f9576011590b156874382270f890585a9334498f71ddb612defce4ed",
+    "paper/main-sections/09-the-b-80-level.tex": "e41ffd8cba7e7791276acf7f3e1e0cad93410a9aa4dde0a88b754fd13ccdb6fe",
+    "paper/main-sections/10-the-b-81-level.tex": "8f0e74f186be2162ff8a93e2ebe3d88310ce8887029c8f8ca437edb40cd0aa8e",
+    "paper/main-sections/11-the-b-82-level.tex": "7664dd36fc7d4c2cf80e21ad67d798512c2c3b4ff23add59d5101b4a335b6c50",
+    "paper/main-sections/12-the-b-83-level.tex": "b470f262eb6cca6c159c1ecbcdf29a5bd1b0f5005e53539ea21db86012757aee",
+    "paper/main-sections/13-verification-architecture.tex": "7a81406f0b9deeb24070c8ab916d92d5c758b6dad2cf5744888d48ee3f1661fc",
+    "paper/main-sections/14-scope-limitations-and-independent-review.tex": "72ab00ce8d5070b531fda496b348b053730de0f112fa986aea297d31f90fa2bd",
+    "paper/main-sections/15-data-code-and-ai-use-statements.tex": "3cfdf8ec81260e15badbc98cc5f568808eb0eaba5e86e1e7245838b87eb83741",
+    "paper/main-sections/16-appendix-marker.tex": "cd4128afa16797693804616f5512a5b480c88bdf6052ba8554461ce27d459de0",
+    "paper/main-sections/17-canonical-release-summary.tex": "e2b925fa823d92bad2f516695a88f2c826ecbdb56dea1ce1cd70d7690d7bd38d",
+    "paper/main-sections/18-checklist-for-a-referee-or-independent-verifier.tex": "7dd6156430a609772336c3e39c56d3a37c08b5f726609c572231bbb7cb23d504",
+    "paper/main.tex": "010491f52b92af57253a377bcc6779deea16f90e191d1e8883f9f6cf90db59f6",
+    "paper/references.bib": "15ba9c8bb8977f27acc46d2a6deee3b0c8b44391a44f2b988ff702a1ca71cbdb",
+    "paper/supplement.tex": "81f948e1a65c0b094a386c6711819f7ef4b326c17f3e60e5014a7050ff601cf3"
+  },
+  "remaining_notices": "Main: hyperref notices remove math markup from PDF bookmarks; two underfull bibliography lines. Supplement: no final-pass LaTeX warnings. These do not obstruct content or page layout.",
+  "format_path": "/workspace/scratch/29bd2341b9b2/repair506/texruntime/pdflatex.fmt"
+}

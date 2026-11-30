@@ -1,0 +1,5 @@
+{
+  "returncode": 1,
+  "stdout": "mixes 17\n",
+  "stderr": "ROOT_QUOTA13 verification failed: exit 1 at mix 0, root 0, config 0: \n"
+}

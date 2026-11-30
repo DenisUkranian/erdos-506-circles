@@ -1,0 +1,186 @@
+{
+  "n8": {
+    "circles": 17,
+    "circle_blocks": [
+      "ABEF",
+      "ABGH",
+      "ACE",
+      "ACFG",
+      "ACH",
+      "ADEG",
+      "ADFH",
+      "BCEG",
+      "BCFH",
+      "BDEH",
+      "BDF",
+      "BDG",
+      "BFG",
+      "CDEF",
+      "CDGH",
+      "CEH",
+      "EFGH"
+    ],
+    "rich_line_blocks": [
+      "ABCD",
+      "AEH",
+      "DFG"
+    ]
+  },
+  "n12_omitted_local_type": {
+    "Q11_projective": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        -1,
+        0
+      ]
+    ],
+    "affine_chart": "(x,y,z) -> (x/(x+3y+11z),y/(x+3y+11z))",
+    "Q11_line_profile": {
+      "2": 7,
+      "3": 8,
+      "4": 4
+    },
+    "inversion_center": [
+      17,
+      19
+    ],
+    "S12_coordinates": [
+      [
+        "17",
+        "19"
+      ],
+      [
+        "11033/650",
+        "12331/650"
+      ],
+      [
+        "2153441/126869",
+        "2406801/126869"
+      ],
+      [
+        "3166641/186562",
+        "3539221/186562"
+      ],
+      [
+        "1581845/93193",
+        "1767931/93193"
+      ],
+      [
+        "1232057/72586",
+        "688502/36293"
+      ],
+      [
+        "708227/41725",
+        "791551/41725"
+      ],
+      [
+        "310637/18301",
+        "1041541/54903"
+      ],
+      [
+        "10473/617",
+        "11704/617"
+      ],
+      [
+        "97376/5737",
+        "108835/5737"
+      ],
+      [
+        "85835/5057",
+        "95933/5057"
+      ],
+      [
+        "22014/1297",
+        "24606/1297"
+      ]
+    ],
+    "root_generalized_block_degrees": [
+      7,
+      8,
+      4,
+      0
+    ],
+    "package_tau": -1,
+    "S12_total_circles": 160,
+    "S12_rich_lines": 0,
+    "S12_max_block": 5,
+    "scope": "This is a real local admissibility witness, not a counterexample to f(12)=51 or to a conditional global exclusion under q<=50."
+  },
+  "standard_construction": [
+    {
+      "n": 4,
+      "exact_circle_count": 3
+    },
+    {
+      "n": 5,
+      "exact_circle_count": 5
+    },
+    {
+      "n": 9,
+      "exact_circle_count": 25
+    },
+    {
+      "n": 12,
+      "exact_circle_count": 51
+    },
+    {
+      "n": 13,
+      "exact_circle_count": 61
+    },
+    {
+      "n": 16,
+      "exact_circle_count": 99
+    }
+  ],
+  "result": "PASS"
+}

@@ -1,0 +1,120 @@
+local types after external filters = 89
+B=48 unique arithmetic profile = (23, 18, 7, 0)
+local t=(9,2,5,0) terminal: PASSED
+therefore B>=49
+raw B=49 profiles = [(21, 26, 0, 2), (23, 23, 1, 2), (25, 20, 2, 2)]
+two-6-carrier intersection options = {(21, 26, 0, 2): [1], (23, 23, 1, 2): [1, 2], (25, 20, 2, 2): [1]}
+B=49 certified residual = ((23, 23, 1, 2), 2)
+unique 5-block at residual has composition (I,A,B,z)=(0,2,2,1)
+Erdos #506 n=11 B49 frontier: PASSED
+B=49 allowable four-blocks = 75
+B=49 nonzero exact triple weights = 49
+B=49 min four-block dual coverage = 2/5
+B=49 total triple weight = 41/5
+B=49 packing bound floor(41/2) = 20 < 23: TERMINAL
+B=50 profiles = [(21, 26, 2, 1), (23, 23, 3, 1), (25, 20, 4, 1), (27, 17, 5, 1), (29, 14, 6, 1)]
+B=50 support-count survivors = 0 for every profile
+therefore n=11 hypothetical counterexample has B>=51
+Erdos #506 n=11 B49/B50 exact terminal: PASSED
+reduced local types = 51
+local compositions (A,B,C) = [(4, 7, 0), (5, 5, 1), (6, 3, 2), (7, 1, 3)]
+intersection moments = [54, 55, 56, 57]
+high-degree-5 obstruction: PASSED
+deficiency-2 intersection-1/disjoint obstruction: PASSED
+Erdos #506 n=11 B=51 profile (29,14,8,0): IMPOSSIBLE
+canonical five-block membership systems = 28
+system 0 completion=UNSAT search_nodes=261
+system 1 completion=UNSAT search_nodes=567
+system 2 completion=UNSAT search_nodes=18
+system 3 completion=UNSAT search_nodes=18
+system 4 completion=UNSAT search_nodes=118
+system 5 completion=UNSAT search_nodes=11
+system 6 completion=UNSAT search_nodes=199
+system 7 completion=UNSAT search_nodes=10
+system 8 completion=UNSAT search_nodes=11
+system 9 completion=UNSAT search_nodes=865
+system 10 completion=UNSAT search_nodes=11
+system 11 completion=UNSAT search_nodes=2
+system 12 completion=UNSAT search_nodes=39
+system 13 completion=UNSAT search_nodes=11
+system 14 completion=UNSAT search_nodes=11
+system 15 completion=UNSAT search_nodes=11
+system 16 completion=UNSAT search_nodes=11
+system 17 completion=UNSAT search_nodes=19
+system 18 completion=UNSAT search_nodes=8687
+system 19 completion=UNSAT search_nodes=967
+system 20 completion=UNSAT search_nodes=65
+system 21 completion=UNSAT search_nodes=11
+system 22 completion=UNSAT search_nodes=11
+system 23 completion=UNSAT search_nodes=11
+system 24 completion=UNSAT search_nodes=11
+system 25 completion=UNSAT search_nodes=6
+system 26 completion=UNSAT search_nodes=35
+system 27 completion=UNSAT search_nodes=11
+enumeration_nodes=171594 completion_search_nodes=12008
+Erdos #506 n=11 B=51 profile (23,23,5,0): IMPOSSIBLE
+A(10,3) partial-Latin isotopy classes = 3 realizable class orbit = 108
+A(10,2) labelled residual packings = 40 orbits = 3 unique realizable orbit = 1
+collinear survivor: 8 regular points, each 108/108 A(10,3) patterns globally forbidden
+triangle survivor: 8 regular points, each 8/8 A(10,2) patterns globally forbidden
+disjoint survivor: 6 candidate regular points, each 8/8 A(10,2) patterns globally forbidden
+Erdos #506 n=11 B=51 profile (25,20,6,0): IMPOSSIBLE
+local types after d5=5 hardening = 50
+degree sequences = 8
+  (1, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4) intersection_defect= 0 d4_slack= 1
+  (2, 2, 2, 3, 3, 3, 4, 4, 4, 4, 4) intersection_defect= 0 d4_slack= 0
+  (2, 2, 3, 3, 3, 3, 3, 3, 4, 4, 5) intersection_defect= 0 d4_slack= 0
+  (2, 2, 3, 3, 3, 3, 3, 4, 4, 4, 4) intersection_defect= 1 d4_slack= 1
+  (2, 3, 3, 3, 3, 3, 3, 3, 3, 4, 5) intersection_defect= 1 d4_slack= 1
+  (2, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4) intersection_defect= 2 d4_slack= 2
+  (3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 5) intersection_defect= 2 d4_slack= 2
+  (3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4) intersection_defect= 3 d4_slack= 3
+deficiency D= 0 weighted graph orbits= 1
+deficiency D= 1 weighted graph orbits= 1
+deficiency D= 2 weighted graph orbits= 3
+deficiency D= 3 weighted graph orbits= 7
+n=11 B=51 (27,17,7,0) front-end census: PASSED
+CASE D=0 slack=1 seq=44443333331 def= nodes=1412706 leaves=420 survivors=0
+CASE D=0 slack=0 seq=44444333222 def= nodes=111546 leaves=840 survivors=0
+CASE D=0 slack=0 seq=54433333322 def= nodes=2335222 leaves=1260 survivors=0
+CASE D=1 slack=1 seq=44443333322 def=01:1, nodes=197826 leaves=120 survivors=0
+CASE D=1 slack=1 seq=54333333332 def=01:1, nodes=1443872 leaves=0 survivors=0
+CASE D=2 slack=2 seq=44433333332 def=01:1,02:1, nodes=564588 leaves=120 survivors=0
+CASE D=2 slack=2 seq=44433333332 def=01:1,23:1, nodes=382161 leaves=72 survivors=0
+CASE D=2 slack=2 seq=44433333332 def=01:2, nodes=1046241 leaves=0 survivors=0
+CASE D=2 slack=2 seq=53333333333 def=01:1,02:1, nodes=690757 leaves=0 survivors=0
+CASE D=2 slack=2 seq=53333333333 def=01:1,23:1, nodes=406057 leaves=0 survivors=0
+CASE D=2 slack=2 seq=53333333333 def=01:2, nodes=601383 leaves=12 survivors=0
+CASE D=3 slack=3 seq=44333333333 def=01:1,02:1,03:1, nodes=1613797 leaves=0 survivors=0
+CASE D=3 slack=3 seq=44333333333 def=01:1,02:1,12:1, nodes=921836 leaves=0 survivors=0
+CASE D=3 slack=3 seq=44333333333 def=01:1,02:1,13:1, nodes=1145962 leaves=0 survivors=0
+CASE D=3 slack=3 seq=44333333333 def=01:1,02:1,34:1, nodes=815699 leaves=12 survivors=0
+CASE D=3 slack=3 seq=44333333333 def=01:1,23:1,45:1, nodes=514129 leaves=44 survivors=0
+CASE D=3 slack=3 seq=44333333333 def=01:2,02:1, nodes=1460295 leaves=0 survivors=0
+CASE D=3 slack=3 seq=44333333333 def=01:2,23:1, nodes=1102481 leaves=0 survivors=0
+cases=18 totalSurvivors=0
+t=1 allowable lower support types = [(3, (0, 1, 2), 50), (3, (0, 2, 1), 50), (3, (1, 1, 1), 25), (4, (0, 2, 2), 100)]
+t=1 unique B=52 support: 25 IAX triples + 25 A2X2 four-blocks -> fixed A-pair parity 5=2k
+t=2 allowable lower support types = 14
+t=2 exact triple equations give continuous infeasibility for all six profiles
+Erdos #506 n=11 B=52 complete carrier-support terminal: PASSED
+CONCLUSION: B>=53 under q<=40
+B=53 carrier-composition counts for b5=5,6,7 = 1 1 0
+(35,10,7,1): no carrier-support composition
+(33,13,6,1): unique support forces outside point d5=6 -> impossible
+(31,16,5,1): unique support forces d5=5,d4=0 and leaves CXX triples uncovered
+Erdos #506 n=11 B=53 three-profile terminal: PASSED
+raw carrier compositions = 15
+outside-five-set survivors = 6
+survivors split: exceptional outside-5 = 1, involution cases = 5
+D6 fixed-point-free involution cap = 4
+ten outside pairs with multiplicity <=2 require at least 5 involutions
+Erdos #506 n=11 B=53 complete involution terminal: PASSED
+local types = 88
+(33, 18, 0, 3) d6 sequences = [(0, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2), (1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2)] moments = [7, 8] > 6
+(35, 15, 1, 3) d6 sequences = [(0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2), (0, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2), (1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2)] moments = [7, 8, 9] > 6
+(37, 12, 2, 3) d6 sequences = [(0, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2), (1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2)] moments = [7, 8] > 6
+three six-blocks have pair-intersection capacity <= 3*C(2,1) = 6
+Erdos #506 n=11 B=54 all b6=3 profiles: IMPOSSIBLE
+B=54 remaining profiles are exactly the seven b6=0 arithmetic profiles
+PHASE 1 PASSED

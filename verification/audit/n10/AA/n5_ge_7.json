@@ -1,0 +1,12 @@
+{
+  "kind": "AA",
+  "name": "n5_ge_7",
+  "ok": true,
+  "arguments": [
+    "--min-five-circles",
+    "7"
+  ],
+  "elapsed_seconds": 2.381,
+  "solver_output": "status unsatisfiable\nelapsed_seconds 1.206\n",
+  "cnf_sha256": "72529ee078d97ade03b956aeeaea59a90b8ed5968f2bcfcce9f0b5686920c2b6"
+}

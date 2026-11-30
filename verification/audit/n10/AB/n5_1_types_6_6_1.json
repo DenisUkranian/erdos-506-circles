@@ -1,0 +1,22 @@
+{
+  "kind": "AB",
+  "name": "n5_1_types_6_6_1",
+  "ok": true,
+  "arguments": [
+    "--num-five-circles",
+    "1",
+    "--num-four-blocks",
+    "22",
+    "--num-four-lines",
+    "0",
+    "--num-lines",
+    "13",
+    "--line-type-counts",
+    "6",
+    "6",
+    "1"
+  ],
+  "elapsed_seconds": 4.366,
+  "solver_output": "status unsatisfiable\nelapsed_seconds 2.936\n",
+  "cnf_sha256": "c0e8770a8f4d7ad5cabc151c80aa83806f40d98985278d5a4c4887887b8c13c7"
+}

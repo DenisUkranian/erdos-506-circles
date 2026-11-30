@@ -1,43 +1,31 @@
-# Erdős Problem 506 — corrected self-contained proof archive v1.0.2
+# Erdős Problem 506 — proof correction v1.0.3
 
-This patch release corrects reproducibility and package hygiene only; mathematical inputs and claimed values are unchanged.
+This release corrects substantive proof defects. The numerical results are unchanged, including `f(12)=51`, `f(13)=61`, and `f(14)=73`.
 
-## Corrections
+## Mathematical correction
 
-- fixed the `n=14` all-286 verifier invocation;
-- vendored and checksummed `cadical-wasm@0.1.2` for offline `n=10` replay;
-- vendored and checksummed SymPy 1.14.0 and mpmath 1.3.0;
-- restored executable modes required by nested proof runners;
-- explicitly marked the stale `n=13` WIP snapshot as historical and inactive;
-- made the full verifier execute the complete `n=10` and extended `n=14` paths.
+The old twelve-point proof omitted the realizable row `(7,8,4,0)` and used an unjustified fixed initial order to infer nonallowability. The corrected proof uses a full 920-profile domain, a proved restored-centre Melchior inequality, and fresh B65/B66 terminal checks. All corrected local rows and 39 degree tables are regenerated. An exact rational construction attains 51.
 
-## Assets
+The old fourteen-point sigma-one routine double-counted the initial crossings. A corrected diagnostic search and an independent checker produce a positive pseudoline trace, disproving its universal negative claim. Additional root-order coverage gaps were found. These computational entry points are withdrawn from the active proof path. The witness is not asserted to be straight-line realizable and is not a counterexample to the numerical result.
 
-- `Erdos506.zip` and `Erdos506.zip.sha256` — canonical corrected proof archive and checksum;
-- `erdos506_preprint.pdf` — manuscript;
-- `erdos506_computational_supplement.pdf` — verification manual and finite ledgers;
-- `arxiv-source.zip` and `supplement-source.zip` — manuscript sources;
-- `Erdos506_AUDIT_v1.0.2.zip` and its checksum — publication-gate logs;
-- `ASSET_SHA256SUMS.txt` — checksums for the other eight uploaded assets.
+An independently authored Lean proof by Rafał Wrona has been compiled and checked for the full exact real-plane statement, including the literal fourteen-point lower bound 73. It supplies the formal replacement for that case. The disclosed eight-file patch changes imports only; the successful axiom audits report only Lean’s standard `propext`, `Classical.choice`, and `Quot.sound`.
 
-## Canonical proof checksum
+## Reproducibility and preservation
 
-```text
-100316dcf37b1f424cf93df9e36ab539a3e97c3fdb05c87d641fd181bffd6298  Erdos506.zip
-```
+- The full dispatcher requires and executes the pinned Lean proof; retained logs alone cannot certify it.
+- Solver errors, unknown output, and timeouts are rejected; n15 orbit files must be present and complete.
+- Mode-preserving extraction fixes the fresh critical runner.
+- The manuscript and supplement explain the errors and the replacement evidence.
+- Repository name, manuscript titles, source paths, and standard asset filenames are retained. Old releases and tags remain historical, with their original checksums.
 
-## Verification
+Read [ERRATA.md](https://github.com/DenisUkranian/erdos-506-circles/blob/main/ERRATA.md), [reproduction instructions](https://github.com/DenisUkranian/erdos-506-circles/blob/main/REPRODUCIBILITY.md), and [the audit scope](https://github.com/DenisUkranian/erdos-506-circles/blob/main/FINAL_RELEASE_AUDIT.md).
 
-The frozen archive passed deterministic builds, quick and v1.0.2 structural audits, complete clean replay, all 61 AA and 61 AB `n=10` branches, `n=12`, all active `n=13` packages for `B=80,81,82,83`, all 286 `n=14` placements, and fail-closed mutation tests.
-
-Expected markers include:
+## Canonical archive
 
 ```text
-ERDOS506_QUICK_AUDIT=PASSED
-ERDOS506_V102_AUDIT=PASSED
-ERDOS506_FULL_REPLAY=PASSED
+851dbe38d070b2df1f877a4409eefb5a2933d586a7fa8511f58083c9851536fd  Erdos506.zip
 ```
 
-The manuscript PDFs and source ZIPs are byte-identical to their `v1.0.0` counterparts and retain historical first-release text internally. The corrected canonical verification object and checksum are defined by this `v1.0.2` release.
+The release includes `Erdos506.zip`, its checksum, the two PDFs under their existing names, both source ZIPs, `Erdos506_AUDIT_v1.0.3.zip` and its checksum, and `ASSET_SHA256SUMS.txt`. The latter lists the other eight assets.
 
-Rafał Wrona's scoped external cross-check of `v1.0.0` is preserved in issue #5. Independent human mathematical and formal review remains invited. No claim of journal peer review or adjudicated priority is made.
+This is a corrected public preprint with a checked independent formal proof; it is not a claim of journal peer review or an audit of every sentence and every implementation.

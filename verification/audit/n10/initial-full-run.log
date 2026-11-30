@@ -1,0 +1,199 @@
++ sha256sum -c MANIFEST.sha256
+TOP_MANIFEST=PASSED
+PACKAGE=base SHA256=654d1c7be695dc70ded4564e80cf788046d48bd138811dc07d3616fa66d3f5b5 ZIP=OK
+PACKAGE=n12 SHA256=e57062b64befa110e90dfd0fde2fa9f47539b6aa0c9869bea881de5e03787795 ZIP=OK
+PACKAGE=B80 SHA256=9d4ea178221464adef2a20cd16954df910ed96dab21cabdf07d2ae98da68f904 ZIP=OK
+PACKAGE=B81 SHA256=f9d6891fff833e7b6635cfdb216f16c9bda4a6fa1b898f8a2617cd8ccddb3fa2 ZIP=OK
+PACKAGE=B82 SHA256=30c0462d32fdde3203099dea68ff27e4de9ec10f836675e6c485c60ece60364c ZIP=OK
+PACKAGE=B83 SHA256=dacc2e5f488dd7d66464af9d7710e7405be71c47e5202b0b25c3a1295bd87f84 ZIP=OK
++ sha256sum -c MANIFEST_V57.sha256
+MANIFEST=base PASSED
++ sha256sum -c MANIFEST.sha256
+MANIFEST=n12 PASSED
++ sha256sum -c MANIFEST.sha256
+MANIFEST=B80 PASSED
++ sha256sum -c MANIFEST.sha256
+MANIFEST=B81 PASSED
++ sha256sum -c MANIFEST.sha256
+MANIFEST=B82 PASSED
++ sha256sum -c MANIFEST.sha256
+MANIFEST=B83 PASSED
+RETAINED_FINAL_AUDITS=PASSED
++ python3 verify_values.py
+ERDOS506_VALUE_ARITHMETIC=PASSED
+ERDOS506_QUICK_AUDIT=PASSED
++ unzip -q /workspace/scratch/29bd2341b9b2/computation506/Erdos506/packages/base.zip -d /tmp/erdos506_full_r1cyy5sf/base
++ unzip -q /workspace/scratch/29bd2341b9b2/computation506/Erdos506/packages/n12.zip -d /tmp/erdos506_full_r1cyy5sf/n12
++ unzip -q /workspace/scratch/29bd2341b9b2/computation506/Erdos506/packages/n13/B80.zip -d /tmp/erdos506_full_r1cyy5sf/B80
++ unzip -q /workspace/scratch/29bd2341b9b2/computation506/Erdos506/packages/n13/B81.zip -d /tmp/erdos506_full_r1cyy5sf/B81
++ unzip -q /workspace/scratch/29bd2341b9b2/computation506/Erdos506/packages/n13/B82.zip -d /tmp/erdos506_full_r1cyy5sf/B82
++ unzip -q /workspace/scratch/29bd2341b9b2/computation506/Erdos506/packages/n13/B83.zip -d /tmp/erdos506_full_r1cyy5sf/B83
++ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B -S -c import sympy,mpmath; assert sympy.__version__=='1.14.0'; assert mpmath.__version__=='1.3.0'; print('PYTHON_CAS_VENDOR=PASSED')
+PYTHON_CAS_VENDOR=PASSED
++ bash 95_POST_V56_RECOVERY_CHECKPOINT/run_recovery_audit.sh
+N12_LOCAL_LOG_ARITHMETIC=PASSED rows=46 survivors=18 dead=28
+N13_LOCAL_LOG_ARITHMETIC=PASSED B80=3 B81=7 B82=11 B83=7
+N13_B80_DEGREE_CENSUS_LOG=PASSED branches=9 NOTE=no_residual_terminal_in_file
+N12_EXACT_LOGS=PASSED B67_k7=complete B67_k8=partial_18_cases
+N13_B81_EXACT_LOGS=PASSED k7=complete k8=complete k9=partial_11_of_70
+N13_B82_EXACT_LOGS=PASSED k10=complete k11=partial_5_of_12
+N13_B83_MIXED_LOG=PASSED roots=7 nodes=3078107 NOTE=source_missing
+MACHINE_STATUS_FAIL_CLOSED=PASSED
+ERDOS506_POST_V56_RECOVERY_LOG_AUDIT=PASSED
+h3_k0_d4_capacity=126 target_incidence=128
+h3_five_candidates=30 omega5=3 nodes=7
+h3_k=1 five_families=30 maximum_four_clique=27 target=29 clique_nodes=385291
+h3_k=2 five_families=108 maximum_four_clique=21 target=26 clique_nodes=64287
+h3_k=3 five_families=64 maximum_four_clique=16 target=23 clique_nodes=5342
+h4_five_candidates=0
+h4_k0_d4_capacity=96 target_incidence=100
+ERDOS506 n=12 B67/B69 multi-six terminal: PASSED (17 profiles)
+clique_self_test=PASSED graphs_n_le_6
+intersection=0 candidates=0 omega5=0 nodes=1 witness=
+intersection=1 candidates=100 omega5=5 nodes=354 witness={4,5,9,10,11}{2,3,8,10,11}{1,3,7,9,11}{1,5,6,8,11}{2,4,6,7,11}
+intersection=2 candidates=152 omega5=6 nodes=11136 witness={4,5,9,10,11}{1,3,8,10,11}{0,2,7,10,11}{2,3,6,9,11}{2,5,6,8,10}{3,4,6,7,10}
+ERDOS506 n=12 B68 two-six five-capacity terminal: PASSED (4 profiles)
+ERDOS506 n=12 POST-v54 STRUCTURAL AUDIT: PASSED; 46 -> 25 profiles
+per-n file counts: {'n=8': 5, 'n=9': 15, 'n=10': 51, 'n=11': 88, 'n=12': 76, 'n=13': 56, 'n=14': 246, 'n=15': 173, 'n=16': 6, 'n=17_and_above': 6}
+embedded manifest entries verified: {'n=11': 84, 'n=12': 64, 'n=13': 41, 'n=14': 242}
+n=12 remaining profiles: 46 = 17+11+18
+n=13 B=79 profiles remaining: 0; B=80 exact-local frontier: 10
+n=13 B=80 profile ledger: 14 = 4 terminal + 10 open
+master files checked: 2456
+ERDOS506 MASTER BY-N LAYOUT AUDIT: PASSED
+RECOVERY_INPUT_HASH_LEDGER=PRESENT
+ERDOS506_V57_RECOVERY_CHECKPOINT_AUDIT=PASSED
++ python3 erdos506_f8_17_verify.py
+points 1:(10, 5) 2:(5, 0) 3:(9, 3) 4:(5, 5) 5:(0, 0) 6:(10, 0) 7:(6, 3) 8:(15, 0)
+lines 3
+   157 (1, -2, 0)
+   2568 (0, 1, 0)
+   348 (1, 2, -15)
+circles 17
+   1235 (1, -5, -15, 0)
+   1246 (1, -15, -5, 50)
+   1278 (1, -20, 0, 75)
+   1347 (1, -15, -10, 75)
+   1368 (1, -25, -5, 150)
+   1458 (1, -15, 5, 0)
+   156 (1, -10, -5, 0)
+   167 (2, -35, -10, 150)
+   234 (2, -25, -10, 75)
+   2367 (3, -45, -5, 150)
+   238 (1, -20, 5, 75)
+   2457 (1, -5, -5, 0)
+   248 (1, -20, -5, 75)
+   3456 (1, -10, 0, 0)
+   3578 (1, -15, 15, 0)
+   4678 (1, -25, -15, 150)
+   567 (1, -10, 5, 0)
+EXACT CHECK PASSED: 3 lines absorb 6 triples; 17 circles absorb 50 triples
++ bash run_independent_proof.sh
+n=9 direct reductions: PASSED
+large carriers r>=6, small r<=4, ordinary-pair normalizations,
+and no-other-5-block max-5-circle branch are all closed exactly
+c-i1a    PASS
+c-i1b    PASS
+c-l14a   PASS
+c-l14b   PASS
+c-l23b   PASS
+c-l23c   PASS
+line     PASS
+c-i2b    PASS
+c-i2a    PASS
+c-i2c    PASS
+line status=UNSAT nodes=2425147 d3pr=48797 pkt=0 sec=13.590
+c-i1a status=UNSAT nodes=217354 d3pr=0 pkt=0 sec=0.899
+c-i1b status=UNSAT nodes=504614 d3pr=0 pkt=96 sec=2.117
+c-i2a status=UNSAT nodes=8523648 d3pr=339 pkt=0 sec=30.000
+c-i2b status=UNSAT nodes=5264030 d3pr=129 pkt=0 sec=19.637
+c-i2c status=UNSAT nodes=9041892 d3pr=30 pkt=0 sec=30.793
+c-l14a status=UNSAT nodes=1127 d3pr=0 pkt=0 sec=0.005
+c-l14b status=UNSAT nodes=459 d3pr=0 pkt=0 sec=0.002
+c-l23b status=UNSAT nodes=10746 d3pr=0 pkt=0 sec=0.050
+c-l23c status=UNSAT nodes=15898 d3pr=30 pkt=0 sec=0.117
+Erdos #506 n=9 independent proof audit: PASSED; f(9)=25
++ bash run_independent_proof.sh
+Erdos 506 n=10 direct branch-collapse verifier: PASSED
+max-9: 36 cross blocks; circle carrier needs 5 cross lines > matching max 4
+max-8: minimum total blocks = 53 > 47
+max-7: weighted count gives minimum total blocks = 55 > 47
+max-6-line: at least 42 proper AAB-circles > 32
+max-4-line: q=25, t=20, need >=11 line triples but parity gives <=10
+max-3: at least 105 proper circles > 32
+Erdos 506 n=10 terminal exact verifier: PASSED
+size4: q,t,line_need,parity_line_max = 25 20 13 10
+size6 tight profile counts = {44: 1, 46: 1, 47: 7}
+size6 labelled 44-profile cross designs = 9840
+size6 S6xS4 orbits = 8
+size6 max-line orbit census = {9: 4, 10: 1, 11: 1, 13: 2}
+size6 surviving orbit sizes = [360, 2160]
+metric packet determinant certificates = [-2, -2]
+metric packet mod2 nullspaces =
+  ['0000000000', '0000111111', '1111000000', '1111111111']
+  ['0000000000', '0000111111', '1111000000', '1111111111']
+analytic q range: 19 <= q <= 20
+q=19 normalized packings: 51408
+q=19 maximum compatible rich lines: 10
+q=19 clique census: {7: 2880, 8: 17856, 9: 22464, 10: 8208}
+q=20 normalized designs: 1008
+q=20 orbit sizes: [48, 240, 240, 240, 48, 192]
+q=20 determinant certificates: [2, 2, 2, 2, 10, 2]
+regular-pentagon maximum line sets: 9
+regular-pentagon line-orbit data: [(2, 0), (2, 0), (5, 2)]
+exact complementary-5+5 certificate: PASSED
+elapsed seconds: 45.704
+aggregate profiles before line budget = 1820
+aggregate profiles after q/line-pair budget = 2
+line-count patterns before B-edge parity = 15
+line-count patterns after B-edge parity = 3
+elementary cuts = {'B4 / 1A4B circles': 1}
+surviving aggregate profile = (0, 10, 10, 0, 0, 20, 1, 0, 0)
+surviving (ABB lines,q) = [(9, 32), (10, 31)]
+9-line systems = 6048 orbits = 11 cross completions = 28 packet multiplicities = [4, 24]
+10-line systems = 144 orbits = 1 cross completions = 7 packet multiplicities = [1, 6]
+all 9-line and 10-line power packets force carrier-point collision
+Erdos #506 n=10 max-5-line FULL INDEPENDENT TERMINAL: PASSED
+n=10 dependency-free persisted core: PASSED
+AA/AB non-complementary max-5-circle replay uses the pinned external SAT backend; see SAT_BACKEND_REPLAY.md.
+cadical-wasm@0.1.2 import: PASSED
+n5_1_b4_24: UNSAT
+n5_1_b4_22_l4_0_L_14: UNSAT
+n5_1_b4_23: UNSAT
+n5_1_b4_22_l4_0_L_15: UNSAT
+n5_1_b4_22_l4_1_L_14: UNSAT
+n5_1_b4_22_l4_2_L_13: UNSAT
+n5_1_b4_22_l4_0_L_13: UNSAT
+n5_2_b4_21: UNSAT
+n5_2_b4_19_l4_0_L_14: UNSAT
+n5_2_b4_19_l4_0_L_15: UNSAT
+n5_2_b4_20: UNSAT
+n5_1_b4_22_l4_1_L_13: UNSAT
+n5_2_b4_19_l4_1_L_14: UNSAT
+n5_2_types_5_7_1: UNSAT
+n5_2_types_6_6_1: UNSAT
+n5_2_types_7_4_2: UNSAT
+n5_2_b4_19_l4_2_L_13: UNSAT
+n5_2_types_7_5_1_orbit_1: UNSAT
+n5_2_types_7_5_1_orbit_2: UNSAT
+n5_2_types_7_5_1_orbit_0: UNSAT
+n5_2_b4_19_l4_1_L_13: UNSAT
+n5_2_types_7_5_1_orbit_3: UNSAT
+n5_2_types_8_3_2_orbit_0: UNSAT
+n5_2_types_9_1_3: UNSAT
+n5_2_types_9_2_2: UNSAT
+n5_2_types_9_3_1: UNSAT
+n5_2_types_8_4_1: UNSAT
+n5_2_types_8_3_2_orbit_1: UNSAT
+n5_3_b4_18: UNSAT
+n5_3_b4_16_l4_0_L_14: UNSAT
+n5_3_b4_16_l4_0_L_15: UNSAT
+n5_3_b4_19: UNSAT
+n5_3_b4_16_l4_1_L_14: UNSAT
+n5_3_b4_16_l4_2_L_13: UNSAT
+n5_3_types_5_7_1: UNSAT
+n5_3_b4_17: UNSAT
+n5_3_types_6_6_1: UNSAT
+n5_3_types_7_4_2: UNSAT
+n5_3_types_7_5_1_orbit_1: UNSAT
+n5_3_types_7_5_1_orbit_2: UNSAT
