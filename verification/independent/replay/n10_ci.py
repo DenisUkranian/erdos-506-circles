@@ -138,9 +138,31 @@ def prepare(root):
         for member in z.infolist():
             safe_member(member.filename)
         z.extractall(unpacked)
-    found = [p.parent for p in unpacked.rglob('generate_erdos506_n10_max5_circle_cnf.py')
+    outer = unpacked / 'Erdos506'
+    base_zip = outer / 'packages/base.zip'
+    require(base_zip.is_file(), 'The authenticated outer release has no nested base.zip')
+    hashes = {}
+    for line in (outer / 'PACKAGE_HASHES.sha256').read_text().splitlines():
+        expected, name = line.split(None, 1)
+        hashes[name.strip().lstrip('*')] = expected
+    base_hash = digest(base_zip)
+    require(hashes.get('packages/base.zip') == base_hash, 'Nested base archive checksum mismatch')
+    base_dir = root / 'base'
+    with zipfile.ZipFile(base_zip) as z:
+        require(len(z.namelist()) == len(set(z.namelist())), 'Duplicate nested ZIP member')
+        for member in z.infolist():
+            safe_member(member.filename)
+        z.extractall(base_dir)
+    found = [p.parent for p in base_dir.rglob('generate_erdos506_n10_max5_circle_cnf.py')
              if p.parent.name == '01_COMPLETE_WORKING_PACKAGE' and p.parent.parent.name == 'n=10']
-    require(len(found) == 1, 'Canonical package is not uniquely located')
+    require(len(found) == 1, 'Canonical package is not uniquely located in the nested base archive')
+    write_json(logs / 'package-extraction.json', {'status': 'PASSED',
+        'archive_sha256': ARCHIVE_SHA, 'nested_base_sha256': base_hash,
+        'canonical_package': str(found[0])})
+    dispatcher = found[0] / 'run_independent_proof.sh'
+    if dispatcher.is_file():
+        print('N10_REFERENCE_DISPATCHER_BEGIN\n' + dispatcher.read_text()[:30000]
+              + '\nN10_REFERENCE_DISPATCHER_END', flush=True)
     package = bundle / 'package'
     shutil.copytree(found[0], package)
     cases = inventory(package)
@@ -218,7 +240,7 @@ def prepare(root):
       'schema': 'erdos506-n10-ci-plan-v1', 'created_utc': now(),
       'source_commit': os.environ['GITHUB_SHA'], 'run_id': os.environ['GITHUB_RUN_ID'],
       'prepare_run_attempt': os.environ['GITHUB_RUN_ATTEMPT'],
-      'archive_sha256': ARCHIVE_SHA, 'archive_url': ARCHIVE_URL,
+      'archive_sha256': ARCHIVE_SHA, 'archive_url': ARCHIVE_URL, 'nested_base_sha256': base_hash,
       'canonical_source_sha256': PINS, 'groups': GROUPS, 'cases': cases,
       'runner_source_sha256': digest(RUNNER), 'ci_source_sha256': digest(Path(__file__)),
       'binary_sha256': {key: digest(tools_dir / key) for key in ('cadical','drat_trim','lrat_check')},
