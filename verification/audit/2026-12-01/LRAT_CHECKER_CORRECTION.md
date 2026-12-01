@@ -51,6 +51,19 @@ Checking certificates establishes unsatisfiability of the generated formulas. Th
 
 ## Execution status
 
-The local execution environment became unavailable before the replacement canonical sweep was completed. The replacement checker's tiny controls passed, but **no complete 122-case CakeML result is claimed**. The last large local check did not have an observable final result before the interruption. Work is being preserved and a fresh remote execution route is being prepared; preparation is not a completed run.
+The original local execution environment became unavailable before the
+replacement canonical sweep was completed. Its last large local check did
+not have an observable final result before the interruption and is not
+counted as a completed check.
+
+The subsequent remote run
+[46702530753](https://github.com/DenisUkranian/erdos-506-circles/actions/runs/46702530753)
+executes the complete pinned 61-AA/61-AB schedule with the mandatory CakeML
+contract. The [repository-wide follow-up](full-recheck/README.md) independently
+authenticated completed group artifacts, reproduced the original checker
+defect, rechecked two real canonical proofs, and exercised semantic aggregate
+rejection controls. Its [time-stamped checkpoint](full-recheck/STATUS.json)
+records exactly which cases have completed. **No complete 122-case CakeML
+result is claimed until every group and the full aggregate are authenticated.**
 
 The [main audit record](README.md) must retain incomplete status until actual final evidence is available. Published source repairs, completed n=12/n=13 evidence and current manuscripts remain accessible. Historical release assets, names, tags, links, original checker identities and previous logs are preserved.

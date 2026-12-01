@@ -1,5 +1,12 @@
 # Fresh project audit — 1 December 2026
 
+**Later follow-up:** [the repository-wide recheck](full-recheck/README.md)
+adds three finite-replay coverage repairs and independent verification of the
+replacement-checker protocol. It distinguishes its fresh computations from
+this record's preserved earlier runs. Its [time-stamped status](full-recheck/STATUS.json)
+is the current checkpoint for the 47-stage finite run and the separately
+continuing 122-case ten-point sweep.
+
 **Working status: final computational stages are still running. This record is
 being prepared and must not yet be cited as a completed all-case replay.**
 

@@ -1,0 +1,96 @@
+{
+  "schema": "erdos506-repository-followup-status-v1",
+  "checkpoint_utc": "2026-12-01T18:13:22.760468+00:00",
+  "initial_source_commit": "f4218f2986492d3bfc9ef0df3af26cee8788bc57",
+  "fixed_proof_source_commit": "7348f3cc4932a47a8c84ea34c480a10b287a523c",
+  "mathematical_review": "No new false theorem or numerical counterexample established in the reviewed current supported proof paths.",
+  "overall_computational_certification": "INCOMPLETE_N10_REPLACEMENT_SWEEP",
+  "finite_replay": {
+    "status": "PASSED",
+    "run_id": "46710284268",
+    "source_commit": "7348f3cc4932a47a8c84ea34c480a10b287a523c",
+    "publication_commit": "a211ac813d0c26f5c1303cbdc17c463200bfb8e6",
+    "artifact_id": 15521646893,
+    "outer_artifact_sha256": "b85cdf839e8df1f60bd4798d4f25adfce7c0b0eaf645c93779543eb8b276ca23",
+    "archive_sha256": "b16485a5dbe0599fb0199144ccaca01abe19e95e41135fdd53c5b08bbd22d882",
+    "results_sha256": "8dc08178a65d9484607669f72d8e90554b226e87770f9c981e98269982efc8da",
+    "required_stages": 47,
+    "completed_stages": 47,
+    "validation_checks": 19,
+    "artifact_payload_files": 237,
+    "all_checks_passed": true,
+    "original_sources_unchanged": true,
+    "driver_sha256": "26f6c576db6e8c54d8941e518830cb8c757a82db23ee134b5dfabd5aae02ce7c",
+    "verified_utc": "2026-12-01T18:13:04.875847+00:00",
+    "workflow_url": "https://github.com/DenisUkranian/erdos-506-circles/actions/runs/46710284268",
+    "evidence_path": "verification/audit/2026-12-01/finite-ci/46710284268-1/"
+  },
+  "n10_replacement_sweep": {
+    "status": "IN_PROGRESS",
+    "source_commit": "ba31c66fdf6478f9bfffef8c363429e77dd90cbb",
+    "run_id": "46702530753",
+    "authenticated_at_utc": "2026-12-01T18:07:28.695118+00:00",
+    "authenticated_cases": 80,
+    "required_cases": 122,
+    "AA": 41,
+    "AB": 39,
+    "required_AA": 61,
+    "required_AB": 61,
+    "authenticated_groups": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "pending_groups": [
+      0,
+      1,
+      2,
+      11
+    ],
+    "full_aggregate_pass_claimed": false,
+    "workflow_url": "https://github.com/DenisUkranian/erdos-506-circles/actions/runs/46702530753"
+  },
+  "separate_fresh_results": {
+    "repository_quick_gate": "PASSED",
+    "complete_n12_replay": "PASSED",
+    "n13_current_short_proof_arithmetic": "PASSED",
+    "n13_supplementary_B82_B83_replay": "PASSED",
+    "independent_arithmetic_and_50_n11_rooted_jobs": "PASSED",
+    "lean_4_30_nine_conditional_arithmetic_theorems": "PASSED",
+    "n10_exact_common_pole_cases": 72,
+    "protocol_tests": 21,
+    "final_degree_domain_negative_controls": 38,
+    "final_frontier_negative_controls": 4,
+    "release_assets_authenticated": 9,
+    "current_publication_artifacts_authenticated": 4,
+    "live_site_source_identity": "PASSED"
+  },
+  "local_initial_42_stage_replay": {
+    "status": "FAILED",
+    "passed_command_stages": 42,
+    "reason": "The source-integrity guard detected the driver being edited during execution. Only the driver changed; canonical mathematical sources did not.",
+    "executed_driver_sha256": "d497bcc45f2901412b5b344cb4389ac25af39af78881c001fc51563e28026b50"
+  },
+  "limits": [
+    "Independent small Lean file proves arithmetic consequences under explicit hypotheses; full geometry is not formalized by these nine theorems.",
+    "Heavy n13 B80, B81 k10-k13 and local1560 sweep were authenticated from preserved evidence rather than rerun in this follow-up.",
+    "Full external Wrona development was not reimported or rerun.",
+    "Most large n10 proof traces must be regenerated for a new proof check.",
+    "The independent manuscript starts at n8; no independent n4-n7 proof is asserted here."
+  ],
+  "evidence": {
+    "archive": "followup-evidence.zip",
+    "bytes": 1705293,
+    "sha256": "f471441591e35b10f1233b91cf7055b7857802f4c8767b2c31f030a359a75a1f",
+    "payload_files": 1548,
+    "zip_members_including_index": 1549,
+    "payload_uncompressed_bytes": 7195696,
+    "embedded_index_bytes": 324068,
+    "omitted_canonical_cnfs": 80
+  }
+}

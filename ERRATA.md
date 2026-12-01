@@ -13,6 +13,18 @@ their reviewed replacements. Independent
 `n=13,14,15` without relying on Wrona's all-`n` theorem. The account below
 describes the frozen `v1.0.3` correction; its release bytes are unchanged.
 
+**Later replay-coverage correction, 1 December 2026:** the
+[repository-wide follow-up](verification/audit/2026-12-01/full-recheck/README.md)
+found that the finite driver omitted the eight-point leave census and the
+eleven-point B51 membership reduction, and did not explicitly check the full
+B49–B54 profile domain. These prerequisites were regenerated successfully and
+added to the mandatory 47-stage replay. The fifteen-point log protocol now
+checks each of its two complete thirteen-terminal runs separately. A ZIP
+inventory count was also clarified without changing the archive. These
+findings concern replay coverage and reporting; no new numerical counterexample
+was found. The separate ten-point replacement-certificate sweep retains its
+own explicit completion status.
+
 The audit of the `v1.0.2` verification archive found two substantive errors in
 its proof path for `n=12`, and further substantive errors in its `n=14`
 computational certificate. The old programs' successful completion did not

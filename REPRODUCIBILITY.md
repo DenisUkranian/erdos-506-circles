@@ -9,6 +9,13 @@ repository structure and frozen release bytes remain available. The new
 The new `n=13,14,15` geometric arguments do not depend on an external all-`n`
 formalization. Their Lean file proves explicitly conditional integer consequences.
 
+The [repository-wide follow-up](verification/audit/2026-12-01/full-recheck/README.md)
+records the later coverage corrections and separates newly executed work from
+authenticated earlier evidence. The [47-stage finite replay guide](verification/independent/replay/FINITE_REPLAY.md)
+includes the eight-point leave census, complete eleven-point domains and
+membership linkage, both fifteen-point terminal runs and their rejection
+controls. It does not include the separately certified 122 ten-point SAT cases.
+
 ```bash
 python3 verification/independent/run_checks.py \
   --lean /path/to/lean-4.30.0-linux/bin/lean --n11-seven \
