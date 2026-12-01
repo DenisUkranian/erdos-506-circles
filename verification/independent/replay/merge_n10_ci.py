@@ -172,8 +172,7 @@ def check_log(package,step,folder,code,marker,cake):
         require(out==b"" and err.startswith(CAKE_REJECT)
                 and CAKE_SUCCESS.strip() not in err,"CakeML rejection control failed")
     elif marker is not None:
-        require(re.search(rb"^"+re.escape(marker.encode())+rb"$",out,re.M) is not None,
-                "Required stdout marker is absent")
+        require(marker.encode() in out.splitlines(), "Required stdout marker is absent")
     if cake is not None:
         require(step["checker_kind"]=="cake_lpr" and step["expected_acceptance"] is cake
                 and step["accepted"] is cake and step["stderr_empty_required"] is cake

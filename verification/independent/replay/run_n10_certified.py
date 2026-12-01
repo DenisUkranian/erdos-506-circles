@@ -170,8 +170,9 @@ def main() -> int:
                                     stdout=stream, stderr=errors)
         stdout, stderr = log.read_bytes(), error_log.read_bytes()
         contents = stdout.decode(errors='replace')
-        ok = result.returncode == expected_code and (marker is None or
-             re.search('^' + re.escape(marker) + '$', contents, re.M) is not None)
+        # DRAT-trim prefixes progress/status lines with carriage returns.
+        # splitlines preserves the old universal-newline status interpretation.
+        ok = result.returncode == expected_code and (marker is None or marker in contents.splitlines())
         cake_accepted = result.returncode == 0 and stdout == CAKE_SUCCESS and not stderr
         if cake_expect is True:
             ok = cake_accepted
@@ -230,6 +231,10 @@ def main() -> int:
         if record['status'] != 'PASSED':
             state.update(status='FAILED', finished_utc=now(), error='tool control failed: ' + name)
             save()
+            print('N10_TOOL_CONTROL_FAILED=' + name, flush=True)
+            print(json.dumps(record, indent=2), flush=True)
+            print('CONTROL_STDOUT=' + repr((output/record['stdout_log']).read_bytes()[-8000:]), flush=True)
+            print('CONTROL_STDERR=' + repr((output/record['stderr_log']).read_bytes()[-8000:]), flush=True)
             return 1
 
     def verify_case(identifier):

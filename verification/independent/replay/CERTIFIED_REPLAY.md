@@ -51,7 +51,9 @@ final checker. Its old success messages are not relabelled as having passed
 CakeML. See the [diagnosis and consequences](../../audit/2026-12-01/LRAT_CHECKER_CORRECTION.md).
 The positive CakeML preflight also rejects that old binary before canonical
 work starts. Tool paths, hashes, commands, return codes, timings and separate
-stdout/stderr logs are recorded.
+stdout/stderr logs are recorded. Ordinary solver/DRAT status lines use universal
+line boundaries, including DRAT-trim's carriage-return progress prefix. The
+CakeML positive contract continues to compare the original stdout bytes exactly.
 
 ### Build the reference native tools
 

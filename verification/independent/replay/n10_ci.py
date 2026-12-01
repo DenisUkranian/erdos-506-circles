@@ -59,6 +59,9 @@ def checked(command, cwd, log):
     log.parent.mkdir(parents=True, exist_ok=True)
     with log.open('wb') as f:
         r = subprocess.run(command, cwd=cwd, stdout=f, stderr=subprocess.STDOUT)
+    if r.returncode != 0:
+        print('FAILED_COMMAND_OUTPUT_BEGIN\n' + log.read_text(errors='replace')[-24000:]
+              + '\nFAILED_COMMAND_OUTPUT_END', flush=True)
     require(r.returncode == 0, 'Command failed: ' + repr(command) + '; see ' + str(log))
     return {'command': command, 'returncode': r.returncode, 'log': str(log), 'log_sha256': digest(log)}
 
@@ -221,7 +224,8 @@ def prepare(root):
     with (logs / 'legacy-runner-rejection.log').open('wb') as f:
         old = subprocess.run(list(map(str, legacy_cmd)), stdout=f, stderr=subprocess.STDOUT)
     old_state = json.loads((legacy_out / 'status.json').read_text())
-    require(old.returncode != 0 and old_state['status'] == 'FAILED' and not old_state['cases'],
+    require(old.returncode != 0 and old_state['status'] == 'FAILED' and not old_state['cases']
+            and old_state.get('error') == 'tool control failed: lrat_valid',
             'Public runner did not reject the legacy LRAT checker before canonical work')
     smoke = bundle / 'canonical-smoke'
     smoke_cmd = base_args + ['--lrat-check', tools_dir / 'lrat_check', '--output', smoke,
