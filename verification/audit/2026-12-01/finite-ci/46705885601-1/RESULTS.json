@@ -1,0 +1,2141 @@
+{
+  "checks": {
+    "fourteen_malformed_controls": {
+      "details": null,
+      "status": "PASSED"
+    },
+    "n11_m3_census_and_fresh_links": {
+      "details": {
+        "census_method": "Complete eight-region Venn enumeration, then all six permutations of the three block labels",
+        "census_status": "PASSED",
+        "fresh_terminal_log_checked": true,
+        "fresh_terminal_log_sha256": "0bc88371236efddd2618538e4ac899eba0e5d2e95c20ab4b6bf9f637385c4997",
+        "labelled_block_systems_up_to_point_relabelling": 15,
+        "orbits": [
+          {
+            "canonical_masks": [
+              1,
+              1,
+              1,
+              2,
+              2,
+              2,
+              4,
+              5,
+              5,
+              6,
+              6
+            ],
+            "degree_histogram": {
+              "1": 7,
+              "2": 4
+            },
+            "four_block_degree_slack": 1,
+            "id": 0,
+            "terminal_commands": [
+              "verify_n11_B54_M3_complete_terminal.cpp 0"
+            ],
+            "venn_parameters": [
+              {
+                "a": 0,
+                "b": 2,
+                "c": 2,
+                "t": 0
+              },
+              {
+                "a": 2,
+                "b": 0,
+                "c": 2,
+                "t": 0
+              },
+              {
+                "a": 2,
+                "b": 2,
+                "c": 0,
+                "t": 0
+              }
+            ]
+          },
+          {
+            "canonical_masks": [
+              1,
+              1,
+              1,
+              2,
+              2,
+              3,
+              4,
+              4,
+              5,
+              6,
+              6
+            ],
+            "degree_histogram": {
+              "1": 7,
+              "2": 4
+            },
+            "four_block_degree_slack": 1,
+            "id": 1,
+            "terminal_commands": [
+              "verify_n11_B54_M3_complete_terminal.cpp 1"
+            ],
+            "venn_parameters": [
+              {
+                "a": 1,
+                "b": 1,
+                "c": 2,
+                "t": 0
+              },
+              {
+                "a": 1,
+                "b": 2,
+                "c": 1,
+                "t": 0
+              },
+              {
+                "a": 2,
+                "b": 1,
+                "c": 1,
+                "t": 0
+              }
+            ]
+          },
+          {
+            "canonical_masks": [
+              1,
+              1,
+              1,
+              2,
+              2,
+              2,
+              4,
+              4,
+              5,
+              6,
+              7
+            ],
+            "degree_histogram": {
+              "1": 8,
+              "2": 2,
+              "3": 1
+            },
+            "four_block_degree_slack": 1,
+            "id": 2,
+            "terminal_commands": [
+              "verify_n11_B54_M3_complete_terminal.cpp 2"
+            ],
+            "venn_parameters": [
+              {
+                "a": 1,
+                "b": 2,
+                "c": 2,
+                "t": 1
+              },
+              {
+                "a": 2,
+                "b": 1,
+                "c": 2,
+                "t": 1
+              },
+              {
+                "a": 2,
+                "b": 2,
+                "c": 1,
+                "t": 1
+              }
+            ]
+          },
+          {
+            "canonical_masks": [
+              1,
+              1,
+              1,
+              2,
+              2,
+              2,
+              4,
+              4,
+              4,
+              7,
+              7
+            ],
+            "degree_histogram": {
+              "1": 9,
+              "3": 2
+            },
+            "four_block_degree_slack": 1,
+            "id": 3,
+            "terminal_commands": [
+              "verify_n11_B54_M3_orbit3_private_deficit.cpp 3 0",
+              "verify_n11_B54_M3_orbit3_common_deficit.py"
+            ],
+            "venn_parameters": [
+              {
+                "a": 2,
+                "b": 2,
+                "c": 2,
+                "t": 2
+              }
+            ]
+          },
+          {
+            "canonical_masks": [
+              0,
+              1,
+              1,
+              2,
+              2,
+              3,
+              4,
+              5,
+              5,
+              6,
+              6
+            ],
+            "degree_histogram": {
+              "0": 1,
+              "1": 5,
+              "2": 5
+            },
+            "four_block_degree_slack": 1,
+            "id": 4,
+            "terminal_commands": [
+              "verify_n11_B54_M3_complete_terminal.cpp 4"
+            ],
+            "venn_parameters": [
+              {
+                "a": 1,
+                "b": 2,
+                "c": 2,
+                "t": 0
+              },
+              {
+                "a": 2,
+                "b": 1,
+                "c": 2,
+                "t": 0
+              },
+              {
+                "a": 2,
+                "b": 2,
+                "c": 1,
+                "t": 0
+              }
+            ]
+          },
+          {
+            "canonical_masks": [
+              0,
+              1,
+              1,
+              2,
+              2,
+              3,
+              4,
+              4,
+              5,
+              6,
+              7
+            ],
+            "degree_histogram": {
+              "0": 1,
+              "1": 6,
+              "2": 3,
+              "3": 1
+            },
+            "four_block_degree_slack": 1,
+            "id": 5,
+            "terminal_commands": [
+              "verify_n11_B54_M3_complete_terminal.cpp 5"
+            ],
+            "venn_parameters": [
+              {
+                "a": 2,
+                "b": 2,
+                "c": 2,
+                "t": 1
+              }
+            ]
+          },
+          {
+            "canonical_masks": [
+              0,
+              0,
+              1,
+              2,
+              3,
+              3,
+              4,
+              5,
+              5,
+              6,
+              6
+            ],
+            "degree_histogram": {
+              "0": 2,
+              "1": 3,
+              "2": 6
+            },
+            "four_block_degree_slack": 1,
+            "id": 6,
+            "terminal_commands": [
+              "verify_n11_B54_M3_complete_terminal.cpp 6"
+            ],
+            "venn_parameters": [
+              {
+                "a": 2,
+                "b": 2,
+                "c": 2,
+                "t": 0
+              }
+            ]
+          }
+        ],
+        "retained_file_sha256": "81c49c83b2e0ddc0d52edd6bebc24281141df09ae1fd6b859d0d8f834be70362",
+        "scope": "census_and_terminal_links",
+        "status": "PASSED",
+        "support_orbits": 7,
+        "terminal_coverage_status": "PASSED"
+      },
+      "status": "PASSED"
+    },
+    "n11_m3_optimized_has_no_result": {
+      "details": null,
+      "status": "PASSED"
+    },
+    "n15_all_13_fresh_terminals": {
+      "details": {
+        "batches": [
+          [
+            [
+              17,
+              0,
+              42,
+              2,
+              847560,
+              2,
+              0
+            ],
+            [
+              16,
+              0,
+              45,
+              0,
+              805375,
+              0,
+              0
+            ],
+            [
+              16,
+              1,
+              50,
+              144,
+              11500623,
+              144,
+              0
+            ],
+            [
+              15,
+              0,
+              63,
+              0,
+              19053795,
+              0,
+              0
+            ],
+            [
+              14,
+              0,
+              77,
+              0,
+              1039714,
+              0,
+              0
+            ],
+            [
+              14,
+              1,
+              59,
+              0,
+              129,
+              0,
+              0
+            ],
+            [
+              14,
+              2,
+              41,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              14,
+              3,
+              33,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              14,
+              4,
+              51,
+              0,
+              9,
+              0,
+              0
+            ],
+            [
+              14,
+              5,
+              25,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              14,
+              6,
+              65,
+              0,
+              23147675,
+              0,
+              0
+            ],
+            [
+              14,
+              7,
+              33,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              14,
+              8,
+              53,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              17,
+              0,
+              42,
+              2,
+              847560,
+              2,
+              0
+            ],
+            [
+              16,
+              0,
+              45,
+              0,
+              805375,
+              0,
+              0
+            ],
+            [
+              16,
+              1,
+              50,
+              144,
+              11500623,
+              144,
+              0
+            ],
+            [
+              15,
+              0,
+              63,
+              0,
+              19053795,
+              0,
+              0
+            ],
+            [
+              14,
+              0,
+              77,
+              0,
+              1039714,
+              0,
+              0
+            ],
+            [
+              14,
+              1,
+              59,
+              0,
+              129,
+              0,
+              0
+            ],
+            [
+              14,
+              2,
+              41,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              14,
+              3,
+              33,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              14,
+              4,
+              51,
+              0,
+              9,
+              0,
+              0
+            ],
+            [
+              14,
+              5,
+              25,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              14,
+              6,
+              65,
+              0,
+              23147675,
+              0,
+              0
+            ],
+            [
+              14,
+              7,
+              33,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              14,
+              8,
+              53,
+              0,
+              1,
+              0,
+              0
+            ]
+          ]
+        ],
+        "complete_batches": 2,
+        "distinct_terminals_per_batch": 13,
+        "malformed_terminal_lines": [],
+        "row_fields": [
+          "t",
+          "orbit",
+          "candidate4",
+          "exact4pack",
+          "nodes4",
+          "nodesL",
+          "line32"
+        ],
+        "unclosed_rows": []
+      },
+      "status": "PASSED"
+    },
+    "n15_d0_complete_census": {
+      "details": {
+        "allowed_five_blocks": 221,
+        "cases": [
+          {
+            "archived_family_sha256": "a768d8f6b421be747599a59fb3a279d85d529639ccffe0c721eb6f7507ed81d8",
+            "archived_representative_sha256": "3d84de286746e422ec3141d234acd1814968c99060247aef5b3010f6bcd08e53",
+            "fresh_sha256": "3a73b4053f266b163098f137e4c6fc6d7d6a79c999bb49b54e1e4bb53b51b864",
+            "labelled_families": 768,
+            "orbit_sizes": [
+              96,
+              48,
+              192,
+              96,
+              48,
+              96,
+              48,
+              96,
+              48
+            ],
+            "orbits": 9,
+            "target": 14
+          },
+          {
+            "archived_family_sha256": "f3b5d3eddd10a30ceabe3a2a0399edccef2195a5faf25060abec078675dc403a",
+            "archived_representative_sha256": "af1ee6f0df77a0bd2a96848a7fe7ff9ce716012edb8a21d0c6e1e232d3746308",
+            "fresh_sha256": "394d98970d6e20e559819814c30790dd550f9ca29b0caebc6872c6369a01e68a",
+            "labelled_families": 96,
+            "orbit_sizes": [
+              96
+            ],
+            "orbits": 1,
+            "target": 15
+          },
+          {
+            "archived_family_sha256": "1f23585c14038807bdae883265fbf3a00c8ad40320cff5111269ebbd4a2e15c0",
+            "archived_representative_sha256": "392451471387a03c81f94c61b47dd42075c29ab0bcb8f8eb4e517011e49bd7b3",
+            "fresh_sha256": "edd2908699096def0da4edcbf54b1b47241f2df581a3df87a3982b6ea104affa",
+            "labelled_families": 192,
+            "orbit_sizes": [
+              96,
+              96
+            ],
+            "orbits": 2,
+            "target": 16
+          },
+          {
+            "archived_family_sha256": "0de8b25e4b5210777d7c69d8e87f291e61a989b6e2a2c045a9d3cee86b996ef4",
+            "archived_representative_sha256": "95ac86b22568b9a192fc7ca5deb5ea47f2418d1aaaf7c2a2d78d142148e77b1b",
+            "fresh_sha256": "f74320e96c32a9c9065f144e888558fce0eac7b32fa8c59b1ec96783855cf772",
+            "labelled_families": 24,
+            "orbit_sizes": [
+              24
+            ],
+            "orbits": 1,
+            "target": 17
+          }
+        ],
+        "checked_residue_targets": 42,
+        "circle_permutations": 48,
+        "finished_utc": "2026-12-01T17:48:08.586394+00:00",
+        "five_family_orbits": 13,
+        "labelled_families": 1080,
+        "point_automorphisms": 384,
+        "scope": "canonical h6/D0 support and five-family census; terminal four-block/line searches are separate",
+        "source_sha256": {
+          "five_family_generator": "657ada987c549e0d8814fd1c49aad1435ea6797326d60d9a45073d2d1fa37e74",
+          "support_generator": "5d08f3dbcdff97885e73b317edbf1f0bc66e134c0532b85d07d0aee805b9d10e"
+        },
+        "started_utc": "2026-12-01T17:47:56.439620+00:00",
+        "status": "PASSED",
+        "steps": [
+          {
+            "command": [
+              "g++",
+              "-O3",
+              "-std=c++17",
+              "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=15/01_COMPLETE_WORKING_PACKAGE/recovered_m6_full_independent/enumerate_h6_D0_design_orbits.cpp",
+              "-o",
+              "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/n15-d0-census/enumerate_supports"
+            ],
+            "elapsed_seconds": 1.5332,
+            "log": "compile_supports.log",
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "name": "compile_supports",
+            "returncode": 0
+          },
+          {
+            "command": [
+              "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/n15-d0-census/enumerate_supports"
+            ],
+            "elapsed_seconds": 0.4387,
+            "log": "regenerate_supports.log",
+            "log_sha256": "a480b61a8d60ba71973db001cc734a3efd6a1e0d537d410dac9f0a5bb05622e8",
+            "name": "regenerate_supports",
+            "returncode": 0
+          },
+          {
+            "command": [
+              "g++",
+              "-O3",
+              "-std=c++17",
+              "/home/runner/work/erdos-506-circles/erdos-506-circles/verification/independent/replay/regenerate_n15_d0_fives.cpp",
+              "-o",
+              "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/n15-d0-census/enumerate_five_families"
+            ],
+            "elapsed_seconds": 0.8566,
+            "log": "compile_five_families.log",
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "name": "compile_five_families",
+            "returncode": 0
+          },
+          {
+            "command": [
+              "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/n15-d0-census/enumerate_five_families",
+              "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/n15-d0-census/supports",
+              "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/n15-d0-census/families"
+            ],
+            "elapsed_seconds": 9.1456,
+            "log": "enumerate_five_families.log",
+            "log_sha256": "2383dbf9ba2a90775d98b2871f2f34732fbc709d655b0647b73e9c219b02ab74",
+            "name": "enumerate_five_families",
+            "returncode": 0
+          }
+        ],
+        "support_orbits": 14,
+        "support_record_counts": [
+          0,
+          1,
+          1,
+          5,
+          1,
+          6
+        ],
+        "terminal_searches": "NOT_RUN_BY_THIS_CENSUS_SUPPLEMENT"
+      },
+      "status": "PASSED"
+    },
+    "n15_d0_optimized_has_no_result": {
+      "details": null,
+      "status": "PASSED"
+    },
+    "n15_d0_partial_has_no_output": {
+      "details": null,
+      "status": "PASSED"
+    },
+    "n15_d0_support_generator_pin": {
+      "details": null,
+      "status": "PASSED"
+    },
+    "n15_h6_strict_profile_counts": {
+      "details": {
+        "profiles": {
+          "D1p0": 1,
+          "D1p1": 18,
+          "D1p2": 17,
+          "D2p0": 19,
+          "D2p1": 74,
+          "D3p0": 73
+        },
+        "total": 202
+      },
+      "status": "PASSED"
+    },
+    "n15_h7_strict_profile_counts": {
+      "details": {
+        "profiles": {
+          "D0p0": 0,
+          "D0p1": 6,
+          "D0p2": 5,
+          "D0p3": 0,
+          "D0p4": 4,
+          "D1p0": 22,
+          "D1p1": 6,
+          "D2p0": 76,
+          "D2p1": 8,
+          "D3p0": 63
+        },
+        "total": 190
+      },
+      "status": "PASSED"
+    },
+    "original_sources_unchanged": {
+      "details": {
+        "changed_or_missing_original_sources": [],
+        "new_generated_code_files": [],
+        "new_generated_code_files_are_not_original_source_changes": true,
+        "original_source_files": 1891,
+        "status": "PASSED"
+      },
+      "status": "PASSED"
+    },
+    "public_source_pins": {
+      "details": {
+        "verification/independent/overrides/n15/check_h6_D123_five_residue.cpp": "6d3b70e7448a6b8cec608c0f8cc98fdac0d7ad1381bcbd30d8fb90fcb559849c",
+        "verification/independent/overrides/n15/check_h7_D03_five_residue.cpp": "69b427751954c0ca8f1180e07b2b2c5143c828ec3934de5a7639732b736c07ec",
+        "verification/independent/replay/regenerate_n11_m3_supports.py": "0eb6df922ab0005046684587198fade96184329512137b54eef9c932b945a5b0",
+        "verification/independent/replay/regenerate_n15_d0_fives.cpp": "657ada987c549e0d8814fd1c49aad1435ea6797326d60d9a45073d2d1fa37e74",
+        "verification/independent/replay/run_n15_d0_census.py": "b354554a357fb4f766a37aba1ebfab6ed4c3220a28cc169e263982b69465956e"
+      },
+      "status": "PASSED"
+    },
+    "release_archives_unchanged": {
+      "details": null,
+      "status": "PASSED"
+    },
+    "required_stage_inventory": {
+      "details": {
+        "completed": 42,
+        "required": 42
+      },
+      "status": "PASSED"
+    },
+    "two_forced_survivor_controls": {
+      "details": null,
+      "status": "PASSED"
+    }
+  },
+  "compiled_binaries": {
+    "d0_five_families": {
+      "bytes": 51536,
+      "sha256": "4773116c2f5bdd1e3e22beb3acee6b2b4c2851a4f54142367489e3f368f4b72c"
+    },
+    "d0_supports": {
+      "bytes": 58928,
+      "sha256": "ef1bd966c64eefbc6075e5d56332bb80a6aeefdb8ad33755af0c0028123ba1b0"
+    },
+    "h6_fault": {
+      "bytes": 51112,
+      "sha256": "9dc36791dab839279538ab0c08c4a76d99e9298c88647671472292e0984dc29b"
+    },
+    "h6_strict": {
+      "bytes": 55216,
+      "sha256": "e0844a0e8ccf3a6bab5ecaf3aad75133cf8ea481caf58d3ef3251679cde0bbe8"
+    },
+    "h7_fault": {
+      "bytes": 55776,
+      "sha256": "4bed13669f39a6945b704790e07c46bc989eabd5b2150b07cabf4247426ac700"
+    },
+    "h7_strict": {
+      "bytes": 59880,
+      "sha256": "c8242faf760502d97e9205fe83682c8a7a63d23193d4d204be7ccb0f88586204"
+    }
+  },
+  "driver_sha256": "f1b476b7d6b379bc63e640b0b338a2538fc9596a811e94c999089516084a0414",
+  "fault_injections": {
+    "h6": {
+      "fault_source": "test-only/h6_forced_survivor.cpp",
+      "fault_source_sha256": "dd712f8160720dce0bd6f46f1f9b693c7cb5c9a7847c9ad094726a2e979c2c28",
+      "kind": "test_only_forced_search_return",
+      "original_source_sha256": "6d3b70e7448a6b8cec608c0f8cc98fdac0d7ad1381bcbd30d8fb90fcb559849c",
+      "replacement": [
+        "bool yes=dfs(P,0);",
+        "bool yes=true;"
+      ]
+    },
+    "h7": {
+      "fault_source": "test-only/h7_forced_survivor.cpp",
+      "fault_source_sha256": "ce531d8e210bb67b3a6f1650353ab0bae9a28ea839b3b1f3b195049b1535dc38",
+      "kind": "test_only_forced_search_return",
+      "original_source_sha256": "69b427751954c0ca8f1180e07b2b2c5143c828ec3934de5a7639732b736c07ec",
+      "replacement": [
+        "bool yes=dfs(P,0);",
+        "bool yes=true;"
+      ]
+    }
+  },
+  "finished_utc": "2026-12-01T17:48:30.199413+00:00",
+  "inputs": {
+    "base_zip": {
+      "bytes": 9888617,
+      "sha256": "701659ae999fb6404d8624fb8a9d38a84d8faba6ccb583d24119357c28675d6a",
+      "zip_validation": {
+        "members": 2458,
+        "uncompressed_bytes": 40543588
+      }
+    },
+    "n10_core_entrypoint": {
+      "archive_relative_path": "n=10/01_COMPLETE_WORKING_PACKAGE/run_dependency_free_core.sh",
+      "bytes": 479,
+      "sha256": "325a0071c71102006419e507bdb8c51ba5c82227c34da4b671c00fcb3c9e26be"
+    },
+    "outer_zip": {
+      "bytes": 14134351,
+      "download_finished_utc": "2026-12-01T17:40:40.757480+00:00",
+      "download_started_utc": "2026-12-01T17:40:40.335808+00:00",
+      "sha256": "851dbe38d070b2df1f877a4409eefb5a2933d586a7fa8511f58083c9851536fd",
+      "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/Erdos506.zip",
+      "zip_validation": {
+        "members": 64,
+        "uncompressed_bytes": 16222542
+      }
+    }
+  },
+  "not_run": {
+    "Lean": "fresh evidence already durable",
+    "n10_122_sat_cases": "separate certificate workflow",
+    "n12": "fresh evidence already durable",
+    "n13": "fresh evidence already durable"
+  },
+  "paths": {
+    "output": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-results",
+    "repo": "/home/runner/work/erdos-506-circles/erdos-506-circles",
+    "work": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work"
+  },
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "repository": "DenisUkranian/erdos-506-circles",
+  "required_stages": [
+    "unzip_outer",
+    "unzip_base",
+    "manifest_v57",
+    "python_vendor",
+    "compiler_version",
+    "n8",
+    "n9",
+    "n10_core",
+    "n11_phase1",
+    "n11_phase2",
+    "n11_phase3",
+    "n11_m3_census",
+    "n11_m3_reject_optimize",
+    "n15_full",
+    "n15_d0_census",
+    "n15_d0_reject_optimize",
+    "n15_d0_reject_partial",
+    "n15_d0_reject_write_failure",
+    "n15_h6_compile",
+    "n15_h6_positive",
+    "n15_h6_missing",
+    "n15_h6_truncated",
+    "n15_h6_wrong_count",
+    "n15_h6_bad_mask",
+    "n15_h6_duplicate",
+    "n15_h6_bad_terminator",
+    "n15_h6_bad_shape",
+    "n15_h6_fault_compile",
+    "n15_h6_forced_survivor",
+    "n15_h7_compile",
+    "n15_h7_positive",
+    "n15_h7_missing",
+    "n15_h7_truncated",
+    "n15_h7_wrong_count",
+    "n15_h7_bad_mask",
+    "n15_h7_duplicate",
+    "n15_h7_bad_terminator",
+    "n15_h7_bad_shape",
+    "n15_h7_fault_compile",
+    "n15_h7_forced_survivor",
+    "n16",
+    "tail"
+  ],
+  "retention": {
+    "artifact_manifest": "ARTIFACTS.json",
+    "excluded_work_manifest": "EXCLUDED_WORK_ARTIFACTS.json",
+    "note": "No generated executable or unsafe symlink is a public artifact.",
+    "work_directory_included": false
+  },
+  "run_attempt": "1",
+  "run_id": "46705885601",
+  "schema": "erdos506-finite-reaudit-ci-v1",
+  "scope": [
+    "n8",
+    "n9",
+    "n10_non_sat_core",
+    "n11_three_phases_and_m3_census_links",
+    "n15_full_fresh_and_independent_census_and_strict_controls",
+    "n16",
+    "uniform_tail"
+  ],
+  "source_commit": "b89b8b7b26ed052ea1548a2b00135573c40b5365",
+  "source_integrity": {
+    "changed_or_missing_original_sources": [],
+    "new_generated_code_files": [],
+    "new_generated_code_files_are_not_original_source_changes": true,
+    "original_source_files": 1891,
+    "status": "PASSED"
+  },
+  "stages": [
+    {
+      "command": [
+        "unzip",
+        "-q",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/Erdos506.zip",
+        "-d",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/outer"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work",
+      "elapsed_seconds": 0.0918,
+      "expected_returncode": 0,
+      "finished_utc": "2026-12-01T17:40:40.908553+00:00",
+      "forbidden_markers": [],
+      "kind": "verification",
+      "name": "unzip_outer",
+      "required_markers": [],
+      "returncode": 0,
+      "started_utc": "2026-12-01T17:40:40.816403+00:00",
+      "status": "PASSED",
+      "stderr": "logs/unzip_outer.stderr.log",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "logs/unzip_outer.stdout.log",
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "unzip",
+        "-q",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/outer/Erdos506/packages/base.zip",
+        "-d",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/base"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work",
+      "elapsed_seconds": 0.2577,
+      "expected_returncode": 0,
+      "finished_utc": "2026-12-01T17:40:41.327362+00:00",
+      "forbidden_markers": [],
+      "kind": "verification",
+      "name": "unzip_base",
+      "required_markers": [],
+      "returncode": 0,
+      "started_utc": "2026-12-01T17:40:41.069364+00:00",
+      "status": "PASSED",
+      "stderr": "logs/unzip_base.stderr.log",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "logs/unzip_base.stdout.log",
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "sha256sum",
+        "-c",
+        "MANIFEST_V57.sha256"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT",
+      "elapsed_seconds": 0.0698,
+      "expected_returncode": 0,
+      "finished_utc": "2026-12-01T17:40:41.398019+00:00",
+      "forbidden_markers": [],
+      "kind": "verification",
+      "name": "manifest_v57",
+      "required_markers": [],
+      "returncode": 0,
+      "started_utc": "2026-12-01T17:40:41.327885+00:00",
+      "status": "PASSED",
+      "stderr": "logs/manifest_v57.stderr.log",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "logs/manifest_v57.stdout.log",
+      "stdout_bytes": 163096,
+      "stdout_sha256": "a5ff145d62c46a2066b43afdd21a4e27ccadce181ae83fafca7f2a41b08ecd15"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "-S",
+        "-c",
+        "from pathlib import Path\nimport sys, sympy, mpmath\nroot = Path(sys.argv[1]).resolve()\npairs = ((sympy, '1.14.0'), (mpmath, '1.3.0'))\nfor module, expected in pairs:\n    actual = module.__version__\n    origin = Path(module.__file__).resolve()\n    if actual != expected or not origin.is_relative_to(root):\n        raise RuntimeError((module.__name__, actual, str(origin)))\n    print(module.__name__, actual, str(origin))\nprint('PYTHON_CAS_VENDOR=PASSED')\n",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/third_party/python"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT",
+      "elapsed_seconds": 1.2955,
+      "expected_returncode": 0,
+      "finished_utc": "2026-12-01T17:40:42.827276+00:00",
+      "forbidden_markers": [],
+      "kind": "verification",
+      "name": "python_vendor",
+      "required_markers": [
+        "PYTHON_CAS_VENDOR=PASSED"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-12-01T17:40:41.531399+00:00",
+      "status": "PASSED",
+      "stderr": "logs/python_vendor.stderr.log",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "logs/python_vendor.stdout.log",
+      "stdout_bytes": 386,
+      "stdout_sha256": "079c05779679dae036c4408590b6dcd3440894e43a851ea516838d4aca37f84e"
+    },
+    {
+      "command": [
+        "g++",
+        "--version"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work",
+      "elapsed_seconds": 0.0681,
+      "expected_returncode": 0,
+      "finished_utc": "2026-12-01T17:40:42.896500+00:00",
+      "forbidden_markers": [],
+      "kind": "verification",
+      "name": "compiler_version",
+      "required_markers": [],
+      "returncode": 0,
+      "started_utc": "2026-12-01T17:40:42.827820+00:00",
+      "status": "PASSED",
+      "stderr": "logs/compiler_version.stderr.log",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "logs/compiler_version.stdout.log",
+      "stdout_bytes": 246,
+      "stdout_sha256": "59d1cbef41d4ae78d5063d525b7aa13d18dc0493ea00537efc19b2ee398cb5a8"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "erdos506_f8_17_verify.py"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=8/01_COMPLETE_WORKING_PACKAGE",
+      "elapsed_seconds": 0.0144,
+      "expected_returncode": 0,
+      "finished_utc": "2026-12-01T17:40:42.912068+00:00",
+      "forbidden_markers": [],
+      "kind": "verification",
+      "name": "n8",
+      "required_markers": [
+        "EXACT CHECK PASSED"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-12-01T17:40:42.897029+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n8.stderr.log",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "logs/n8.stdout.log",
+      "stdout_bytes": 645,
+      "stdout_sha256": "0811d78a4d24b5f9cd20c4ae433262469f2e7b9489dae52ea2e04e33eac1101f"
+    },
+    {
+      "command": [
+        "bash",
+        "run_independent_proof.sh"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=9/01_COMPLETE_WORKING_PACKAGE",
+      "elapsed_seconds": 43.0083,
+      "expected_returncode": 0,
+      "finished_utc": "2026-12-01T17:41:25.921194+00:00",
+      "forbidden_markers": [],
+      "kind": "verification",
+      "name": "n9",
+      "required_markers": [
+        "Erdos #506 n=9 independent proof audit: PASSED; f(9)=25"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-12-01T17:40:42.912525+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n9.stderr.log",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "logs/n9.stdout.log",
+      "stdout_bytes": 918,
+      "stdout_sha256": "c76d6edd708373559d4782ea1c59e2dd5246e5605c8c433d9acc9a0ce24260da"
+    },
+    {
+      "command": [
+        "bash",
+        "run_dependency_free_core.sh"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=10/01_COMPLETE_WORKING_PACKAGE",
+      "elapsed_seconds": 42.5317,
+      "expected_returncode": 0,
+      "finished_utc": "2026-12-01T17:42:08.454259+00:00",
+      "forbidden_markers": [],
+      "kind": "verification",
+      "name": "n10_core",
+      "required_markers": [
+        "n=10 dependency-free persisted core: PASSED"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-12-01T17:41:25.922252+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n10_core.stderr.log",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "logs/n10_core.stdout.log",
+      "stdout_bytes": 2149,
+      "stdout_sha256": "8f7606afaa09ab746614c9e17ffc3b135f63f82366cfa13e40609bdc407e27a4"
+    },
+    {
+      "command": [
+        "bash",
+        "run_phase_1_B48_B53.sh"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=11/01_COMPLETE_WORKING_PACKAGE",
+      "elapsed_seconds": 30.0706,
+      "expected_returncode": 0,
+      "finished_utc": "2026-12-01T17:42:38.526100+00:00",
+      "forbidden_markers": [],
+      "kind": "verification",
+      "name": "n11_phase1",
+      "required_markers": [
+        "PHASE 1 PASSED"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-12-01T17:42:08.454915+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n11_phase1.stderr.log",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "logs/n11_phase1.stdout.log",
+      "stdout_bytes": 6968,
+      "stdout_sha256": "120ccbb050265e05aebb320c9158e37f1a1c06bfcd925f42f3c7a571516c14c8"
+    },
+    {
+      "command": [
+        "bash",
+        "run_phase_2_B54_B55.sh"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=11/01_COMPLETE_WORKING_PACKAGE",
+      "elapsed_seconds": 107.4496,
+      "expected_returncode": 0,
+      "finished_utc": "2026-12-01T17:44:25.976963+00:00",
+      "forbidden_markers": [],
+      "kind": "verification",
+      "name": "n11_phase2",
+      "required_markers": [
+        "PHASE 2 PASSED"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-12-01T17:42:38.526854+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n11_phase2.stderr.log",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "logs/n11_phase2.stdout.log",
+      "stdout_bytes": 4763,
+      "stdout_sha256": "f1627968ae4aed13bfbaa2312d44fc7eb32c0207209d1773976c4ea202c42d2d"
+    },
+    {
+      "command": [
+        "bash",
+        "run_phase_3_B56.sh"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=11/01_COMPLETE_WORKING_PACKAGE",
+      "elapsed_seconds": 50.0494,
+      "expected_returncode": 0,
+      "finished_utc": "2026-12-01T17:45:16.027457+00:00",
+      "forbidden_markers": [],
+      "kind": "verification",
+      "name": "n11_phase3",
+      "required_markers": [
+        "PHASE 3 PASSED"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-12-01T17:44:25.977663+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n11_phase3.stderr.log",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "logs/n11_phase3.stdout.log",
+      "stdout_bytes": 4028,
+      "stdout_sha256": "c2206c8d8ea3a2afb4dd277c34d3794b08fb9041436abd37955ce6a648fa89e2"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-I",
+        "-B",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/verification/independent/replay/regenerate_n11_m3_supports.py",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=11/01_COMPLETE_WORKING_PACKAGE/02_B54_B55",
+        "--terminal-log",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-results/n11-phase2-terminal-input.log",
+        "--json",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-results/n11-m3-census.json"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work",
+      "elapsed_seconds": 0.0285,
+      "expected_returncode": 0,
+      "finished_utc": "2026-12-01T17:45:16.057187+00:00",
+      "forbidden_markers": [],
+      "kind": "verification",
+      "name": "n11_m3_census",
+      "required_markers": [
+        "N11_M3_COMPLETE_SUPPORT_CENSUS=PASSED orbits=7",
+        "N11_M3_TERMINAL_LINKS=PASSED orbits=7"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-12-01T17:45:16.028203+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n11_m3_census.stderr.log",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "logs/n11_m3_census.stdout.log",
+      "stdout_bytes": 5066,
+      "stdout_sha256": "ba3b3b478f4f1e842d50d96d763446a5eafb86133cbd1a63319df02f7320c7ee"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-I",
+        "-B",
+        "-O",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/verification/independent/replay/regenerate_n11_m3_supports.py",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=11/01_COMPLETE_WORKING_PACKAGE/02_B54_B55",
+        "--terminal-log",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-results/n11-phase2-terminal-input.log",
+        "--json",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/must-not-exist-m3-optimized.json"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work",
+      "elapsed_seconds": 0.3036,
+      "expected_returncode": 1,
+      "finished_utc": "2026-12-01T17:45:16.362510+00:00",
+      "forbidden_markers": [
+        "N11_M3_COMPLETE_SUPPORT_CENSUS=PASSED"
+      ],
+      "kind": "harness_negative",
+      "name": "n11_m3_reject_optimize",
+      "required_markers": [
+        "Run without Python -O/-OO"
+      ],
+      "returncode": 1,
+      "started_utc": "2026-12-01T17:45:16.058377+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n11_m3_reject_optimize.stderr.log",
+      "stderr_bytes": 79,
+      "stderr_sha256": "605ca263573cc693d2da4f59ba55ec679683a197c5f4dad13449ead481236b9b",
+      "stdout": "logs/n11_m3_reject_optimize.stdout.log",
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "bash",
+        "run_independent_proof.sh",
+        "--fresh",
+        "--full-regenerate"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=15/01_COMPLETE_WORKING_PACKAGE",
+      "elapsed_seconds": 160.0453,
+      "expected_returncode": 0,
+      "finished_utc": "2026-12-01T17:47:56.410448+00:00",
+      "forbidden_markers": [],
+      "kind": "verification",
+      "name": "n15_full",
+      "required_markers": [
+        "PHASE 01 preterminal: PASSED",
+        "PHASE 02 m=6 support/residue terminals: PASSED",
+        "PHASE 03 h6=4 terminal: PASSED",
+        "PHASE 04 h6=3 final chain: PASSED",
+        "PHASE 05 m=7 chain: PASSED",
+        "Erdos 506 h6 D0 all 13 five-family orbit terminals: PASSED",
+        "Erdos #506 n=15 one-folder independent audit: PASSED; f(15)=85"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-12-01T17:45:16.364480+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_full.stderr.log",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "logs/n15_full.stdout.log",
+      "stdout_bytes": 56177,
+      "stdout_sha256": "2de7f80a60783ff035d95735213b13bacd67814f231b289ed200c9eecb5129c0"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-I",
+        "-B",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/verification/independent/replay/run_n15_d0_census.py",
+        "--package",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=15/01_COMPLETE_WORKING_PACKAGE/recovered_m6_full_independent",
+        "--output",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/n15-d0-census"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work",
+      "elapsed_seconds": 12.18,
+      "expected_returncode": 0,
+      "finished_utc": "2026-12-01T17:48:08.593134+00:00",
+      "forbidden_markers": [],
+      "kind": "verification",
+      "name": "n15_d0_census",
+      "required_markers": [
+        "N15_D0_CENSUS_SUPPLEMENT=PASSED supports=14 labelled_families=1080 orbits=13"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-12-01T17:47:56.412464+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_d0_census.stderr.log",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "logs/n15_d0_census.stdout.log",
+      "stdout_bytes": 77,
+      "stdout_sha256": "9ca02de41423f8af3ade176105c2467c9045ad5834b9bc65ee67bedcf569a280"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-I",
+        "-B",
+        "-O",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/verification/independent/replay/run_n15_d0_census.py",
+        "--package",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=15/01_COMPLETE_WORKING_PACKAGE/recovered_m6_full_independent",
+        "--output",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/must-not-exist-d0-optimized"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work",
+      "elapsed_seconds": 0.5122,
+      "expected_returncode": 1,
+      "finished_utc": "2026-12-01T17:48:09.109682+00:00",
+      "forbidden_markers": [
+        "N15_D0_CENSUS_SUPPLEMENT=PASSED"
+      ],
+      "kind": "harness_negative",
+      "name": "n15_d0_reject_optimize",
+      "required_markers": [
+        "Run without Python -O/-OO"
+      ],
+      "returncode": 1,
+      "started_utc": "2026-12-01T17:48:08.596690+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_d0_reject_optimize.stderr.log",
+      "stderr_bytes": 677,
+      "stderr_sha256": "c9b654dc8eb6229b8125667edf2731e4f6ecd81d5448430bedd72d671ae4ef4f",
+      "stdout": "logs/n15_d0_reject_optimize.stdout.log",
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/n15-d0-census/enumerate_five_families",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/n15-d0-census/supports",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/must-not-exist-d0-partial",
+        "obsolete-partial-mode"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work",
+      "elapsed_seconds": 0.0013,
+      "expected_returncode": 2,
+      "finished_utc": "2026-12-01T17:48:09.113648+00:00",
+      "forbidden_markers": [
+        "N15_D0_FRESH_FIVE_FAMILY_ENUMERATION=PASSED"
+      ],
+      "kind": "harness_negative",
+      "name": "n15_d0_reject_partial",
+      "required_markers": [
+        "usage: regenerate SUPPORT_DIR OUTPUT_DIR"
+      ],
+      "returncode": 2,
+      "started_utc": "2026-12-01T17:48:09.111554+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_d0_reject_partial.stderr.log",
+      "stderr_bytes": 47,
+      "stderr_sha256": "dedc7c48d31efcb9989195ec3f91f44b8c06d21eb60bde24db24e49d58ca36c9",
+      "stdout": "logs/n15_d0_reject_partial.stdout.log",
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/n15-d0-census/enumerate_five_families",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/n15-d0-census/supports",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/n15-d0-dev-full"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work",
+      "elapsed_seconds": 7.8551,
+      "expected_returncode": 2,
+      "finished_utc": "2026-12-01T17:48:16.971977+00:00",
+      "forbidden_markers": [
+        "N15_D0_FRESH_FIVE_FAMILY_ENUMERATION=PASSED"
+      ],
+      "kind": "harness_negative",
+      "name": "n15_d0_reject_write_failure",
+      "required_markers": [
+        "failed to flush family output"
+      ],
+      "returncode": 2,
+      "started_utc": "2026-12-01T17:48:09.116091+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_d0_reject_write_failure.stderr.log",
+      "stderr_bytes": 36,
+      "stderr_sha256": "645e700dbf9bde6b1ab61dbca9158dd8a522abfa4fd7b82c9e8b23373f516d98",
+      "stdout": "logs/n15_d0_reject_write_failure.stdout.log",
+      "stdout_bytes": 2602,
+      "stdout_sha256": "cfd798740efbd3d2ca9d496a53ecf1eeac1adb55fa233208e9fdc2d6b04beaa4"
+    },
+    {
+      "command": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/verification/independent/overrides/n15/check_h6_D123_five_residue.cpp",
+        "-o",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/bin/check_h6_strict"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work",
+      "elapsed_seconds": 1.2175,
+      "expected_returncode": 0,
+      "finished_utc": "2026-12-01T17:48:18.191766+00:00",
+      "forbidden_markers": [],
+      "kind": "compilation",
+      "name": "n15_h6_compile",
+      "required_markers": [],
+      "returncode": 0,
+      "started_utc": "2026-12-01T17:48:16.973385+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_h6_compile.stderr.log",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "logs/n15_h6_compile.stdout.log",
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/bin/check_h6_strict"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=15/01_COMPLETE_WORKING_PACKAGE/recovered_m6_full_independent",
+      "elapsed_seconds": 7.3626,
+      "expected_returncode": 0,
+      "finished_utc": "2026-12-01T17:48:25.556446+00:00",
+      "forbidden_markers": [],
+      "kind": "verification",
+      "name": "n15_h6_positive",
+      "required_markers": [
+        "n=15 h6 D1-D3 strict residue verification: PASSED"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-12-01T17:48:18.192937+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_h6_positive.stderr.log",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "logs/n15_h6_positive.stdout.log",
+      "stdout_bytes": 340,
+      "stdout_sha256": "a801d71acb12db466421ba32bcbc565e872032de1492b1dbfe7f422cb11ebc9f"
+    },
+    {
+      "command": [
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/bin/check_h6_strict"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-results/fixtures/h6-missing",
+      "elapsed_seconds": 0.0014,
+      "expected_returncode": 2,
+      "finished_utc": "2026-12-01T17:48:25.562761+00:00",
+      "forbidden_markers": [
+        "n=15 h6 D1-D3 strict residue verification: PASSED"
+      ],
+      "kind": "malformed_input_negative",
+      "name": "n15_h6_missing",
+      "required_markers": [
+        "cannot open support file"
+      ],
+      "returncode": 2,
+      "started_utc": "2026-12-01T17:48:25.560447+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_h6_missing.stderr.log",
+      "stderr_bytes": 61,
+      "stderr_sha256": "f5386748591c977d2e92189531db5f96dbebda8136032d872ef9d1bd7d983832",
+      "stdout": "logs/n15_h6_missing.stdout.log",
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/bin/check_h6_strict"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-results/fixtures/h6-truncated",
+      "elapsed_seconds": 0.0013,
+      "expected_returncode": 2,
+      "finished_utc": "2026-12-01T17:48:25.566204+00:00",
+      "forbidden_markers": [
+        "n=15 h6 D1-D3 strict residue verification: PASSED"
+      ],
+      "kind": "malformed_input_negative",
+      "name": "n15_h6_truncated",
+      "required_markers": [
+        "truncated support record"
+      ],
+      "returncode": 2,
+      "started_utc": "2026-12-01T17:48:25.564039+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_h6_truncated.stderr.log",
+      "stderr_bytes": 61,
+      "stderr_sha256": "b4f13a96849d088493cd25ef1457697207c2482547038e1a5521d9d412583858",
+      "stdout": "logs/n15_h6_truncated.stdout.log",
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/bin/check_h6_strict"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-results/fixtures/h6-wrong_count",
+      "elapsed_seconds": 0.0011,
+      "expected_returncode": 2,
+      "finished_utc": "2026-12-01T17:48:25.569489+00:00",
+      "forbidden_markers": [
+        "n=15 h6 D1-D3 strict residue verification: PASSED"
+      ],
+      "kind": "malformed_input_negative",
+      "name": "n15_h6_wrong_count",
+      "required_markers": [
+        "wrong support record count"
+      ],
+      "returncode": 2,
+      "started_utc": "2026-12-01T17:48:25.567470+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_h6_wrong_count.stderr.log",
+      "stderr_bytes": 63,
+      "stderr_sha256": "6435096e006874f2b6e2af9a8b3bb7d802d0d7147017f10e81dac66dde2bbbb6",
+      "stdout": "logs/n15_h6_wrong_count.stdout.log",
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/bin/check_h6_strict"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-results/fixtures/h6-bad_mask",
+      "elapsed_seconds": 0.0011,
+      "expected_returncode": 2,
+      "finished_utc": "2026-12-01T17:48:25.572722+00:00",
+      "forbidden_markers": [
+        "n=15 h6 D1-D3 strict residue verification: PASSED"
+      ],
+      "kind": "malformed_input_negative",
+      "name": "n15_h6_bad_mask",
+      "required_markers": [
+        "out-of-range support mask"
+      ],
+      "returncode": 2,
+      "started_utc": "2026-12-01T17:48:25.570722+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_h6_bad_mask.stderr.log",
+      "stderr_bytes": 62,
+      "stderr_sha256": "466c292ad1dcde34b2a97d4f9b86e6a4ee55717635c06ba90b61b29eb81b8638",
+      "stdout": "logs/n15_h6_bad_mask.stdout.log",
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/bin/check_h6_strict"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-results/fixtures/h6-duplicate",
+      "elapsed_seconds": 0.1115,
+      "expected_returncode": 2,
+      "finished_utc": "2026-12-01T17:48:25.686342+00:00",
+      "forbidden_markers": [
+        "n=15 h6 D1-D3 strict residue verification: PASSED"
+      ],
+      "kind": "malformed_input_negative",
+      "name": "n15_h6_duplicate",
+      "required_markers": [
+        "duplicate support record"
+      ],
+      "returncode": 2,
+      "started_utc": "2026-12-01T17:48:25.573949+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_h6_duplicate.stderr.log",
+      "stderr_bytes": 61,
+      "stderr_sha256": "a50599024c64d0348e6d900240a0241cddf07e8688c4b8811066553fbaae355f",
+      "stdout": "logs/n15_h6_duplicate.stdout.log",
+      "stdout_bytes": 47,
+      "stdout_sha256": "afafd91466688f8f7113277e60ba1ec600b06bd3f689010bad84aac0736dd0b9"
+    },
+    {
+      "command": [
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/bin/check_h6_strict"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-results/fixtures/h6-bad_terminator",
+      "elapsed_seconds": 0.0011,
+      "expected_returncode": 2,
+      "finished_utc": "2026-12-01T17:48:25.689745+00:00",
+      "forbidden_markers": [
+        "n=15 h6 D1-D3 strict residue verification: PASSED"
+      ],
+      "kind": "malformed_input_negative",
+      "name": "n15_h6_bad_terminator",
+      "required_markers": [
+        "bad support record terminator"
+      ],
+      "returncode": 2,
+      "started_utc": "2026-12-01T17:48:25.687702+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_h6_bad_terminator.stderr.log",
+      "stderr_bytes": 66,
+      "stderr_sha256": "55667a214712d8e6251df6b776cdbe41202dca84b8ce44d02e4f7a701615303d",
+      "stdout": "logs/n15_h6_bad_terminator.stdout.log",
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/bin/check_h6_strict"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-results/fixtures/h6-bad_shape",
+      "elapsed_seconds": 0.001,
+      "expected_returncode": 2,
+      "finished_utc": "2026-12-01T17:48:25.693187+00:00",
+      "forbidden_markers": [
+        "n=15 h6 D1-D3 strict residue verification: PASSED"
+      ],
+      "kind": "malformed_input_negative",
+      "name": "n15_h6_bad_shape",
+      "required_markers": [
+        "support circle does not have six points"
+      ],
+      "returncode": 2,
+      "started_utc": "2026-12-01T17:48:25.691088+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_h6_bad_shape.stderr.log",
+      "stderr_bytes": 76,
+      "stderr_sha256": "eb9937643cae55a274e86244c3a1891085f8cf9b61a780756138b86633baf880",
+      "stdout": "logs/n15_h6_bad_shape.stdout.log",
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-results/test-only/h6_forced_survivor.cpp",
+        "-o",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/bin/check_h6_forced_survivor"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work",
+      "elapsed_seconds": 1.1742,
+      "expected_returncode": 0,
+      "finished_utc": "2026-12-01T17:48:26.869780+00:00",
+      "forbidden_markers": [],
+      "kind": "test_only_compilation",
+      "name": "n15_h6_fault_compile",
+      "required_markers": [],
+      "returncode": 0,
+      "started_utc": "2026-12-01T17:48:25.694593+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_h6_fault_compile.stderr.log",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "logs/n15_h6_fault_compile.stdout.log",
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/bin/check_h6_forced_survivor"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=15/01_COMPLETE_WORKING_PACKAGE/recovered_m6_full_independent",
+      "elapsed_seconds": 0.0014,
+      "expected_returncode": 2,
+      "finished_utc": "2026-12-01T17:48:26.873514+00:00",
+      "forbidden_markers": [
+        "n=15 h6 D1-D3 strict residue verification: PASSED"
+      ],
+      "kind": "forced_survivor_negative",
+      "name": "n15_h6_forced_survivor",
+      "required_markers": [
+        "residue survivors found"
+      ],
+      "returncode": 2,
+      "started_utc": "2026-12-01T17:48:26.871008+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_h6_forced_survivor.stderr.log",
+      "stderr_bytes": 37,
+      "stderr_sha256": "5e137bbc5c754fedfbf09b298b7c903adfc5c410fd4b944f9d5a61d5747dae13",
+      "stdout": "logs/n15_h6_forced_survivor.stdout.log",
+      "stdout_bytes": 115,
+      "stdout_sha256": "515979a0289c1d03edda9833bcc43ae182fff488e2c56f10ed6c36e672004051"
+    },
+    {
+      "command": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/verification/independent/overrides/n15/check_h7_D03_five_residue.cpp",
+        "-o",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/bin/check_h7_strict"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work",
+      "elapsed_seconds": 1.3218,
+      "expected_returncode": 0,
+      "finished_utc": "2026-12-01T17:48:28.197376+00:00",
+      "forbidden_markers": [],
+      "kind": "compilation",
+      "name": "n15_h7_compile",
+      "required_markers": [],
+      "returncode": 0,
+      "started_utc": "2026-12-01T17:48:26.874521+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_h7_compile.stderr.log",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "logs/n15_h7_compile.stdout.log",
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/bin/check_h7_strict"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=15/01_COMPLETE_WORKING_PACKAGE/recovered_m6_full_independent",
+      "elapsed_seconds": 0.0345,
+      "expected_returncode": 0,
+      "finished_utc": "2026-12-01T17:48:28.234317+00:00",
+      "forbidden_markers": [],
+      "kind": "verification",
+      "name": "n15_h7_positive",
+      "required_markers": [
+        "n=15 h7 D0-D3 strict residue verification: PASSED"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-12-01T17:48:28.198791+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_h7_positive.stderr.log",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "logs/n15_h7_positive.stdout.log",
+      "stdout_bytes": 495,
+      "stdout_sha256": "6fcc0fce0211663c5857619bfe4feb791788e7c7b5574426dd92051026fbada8"
+    },
+    {
+      "command": [
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/bin/check_h7_strict"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-results/fixtures/h7-missing",
+      "elapsed_seconds": 0.0012,
+      "expected_returncode": 2,
+      "finished_utc": "2026-12-01T17:48:28.240398+00:00",
+      "forbidden_markers": [
+        "n=15 h7 D0-D3 strict residue verification: PASSED"
+      ],
+      "kind": "malformed_input_negative",
+      "name": "n15_h7_missing",
+      "required_markers": [
+        "cannot open support file"
+      ],
+      "returncode": 2,
+      "started_utc": "2026-12-01T17:48:28.238068+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_h7_missing.stderr.log",
+      "stderr_bytes": 61,
+      "stderr_sha256": "0ae62c26140c4ad77555c96d52b1aef758b539e6d75c47885c18c1524920b7e0",
+      "stdout": "logs/n15_h7_missing.stdout.log",
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/bin/check_h7_strict"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-results/fixtures/h7-truncated",
+      "elapsed_seconds": 0.0011,
+      "expected_returncode": 2,
+      "finished_utc": "2026-12-01T17:48:28.244128+00:00",
+      "forbidden_markers": [
+        "n=15 h7 D0-D3 strict residue verification: PASSED"
+      ],
+      "kind": "malformed_input_negative",
+      "name": "n15_h7_truncated",
+      "required_markers": [
+        "truncated support record"
+      ],
+      "returncode": 2,
+      "started_utc": "2026-12-01T17:48:28.241884+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_h7_truncated.stderr.log",
+      "stderr_bytes": 61,
+      "stderr_sha256": "baf1f78bcee156ce37e59297a836cf37e3d173f40e1c812d3585cdb751358e40",
+      "stdout": "logs/n15_h7_truncated.stdout.log",
+      "stdout_bytes": 42,
+      "stdout_sha256": "1e477ace30574db3f5b31dcbb18668110882617c2d44673b7854aa5d938f3198"
+    },
+    {
+      "command": [
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/bin/check_h7_strict"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-results/fixtures/h7-wrong_count",
+      "elapsed_seconds": 0.0011,
+      "expected_returncode": 2,
+      "finished_utc": "2026-12-01T17:48:28.247929+00:00",
+      "forbidden_markers": [
+        "n=15 h7 D0-D3 strict residue verification: PASSED"
+      ],
+      "kind": "malformed_input_negative",
+      "name": "n15_h7_wrong_count",
+      "required_markers": [
+        "wrong support record count"
+      ],
+      "returncode": 2,
+      "started_utc": "2026-12-01T17:48:28.245655+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_h7_wrong_count.stderr.log",
+      "stderr_bytes": 63,
+      "stderr_sha256": "ae8f684e2a8d90fca0a8d62892c14dd2b11cb81a945fc8e6768b5d8cc3111166",
+      "stdout": "logs/n15_h7_wrong_count.stdout.log",
+      "stdout_bytes": 42,
+      "stdout_sha256": "1e477ace30574db3f5b31dcbb18668110882617c2d44673b7854aa5d938f3198"
+    },
+    {
+      "command": [
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/bin/check_h7_strict"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-results/fixtures/h7-bad_mask",
+      "elapsed_seconds": 0.0012,
+      "expected_returncode": 2,
+      "finished_utc": "2026-12-01T17:48:28.251697+00:00",
+      "forbidden_markers": [
+        "n=15 h7 D0-D3 strict residue verification: PASSED"
+      ],
+      "kind": "malformed_input_negative",
+      "name": "n15_h7_bad_mask",
+      "required_markers": [
+        "out-of-range support mask"
+      ],
+      "returncode": 2,
+      "started_utc": "2026-12-01T17:48:28.249481+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_h7_bad_mask.stderr.log",
+      "stderr_bytes": 62,
+      "stderr_sha256": "28d1bd742337d6c043ee0023ceb52421afe9441bfc0bce1428389578d3d03054",
+      "stdout": "logs/n15_h7_bad_mask.stdout.log",
+      "stdout_bytes": 42,
+      "stdout_sha256": "1e477ace30574db3f5b31dcbb18668110882617c2d44673b7854aa5d938f3198"
+    },
+    {
+      "command": [
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/bin/check_h7_strict"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-results/fixtures/h7-duplicate",
+      "elapsed_seconds": 0.0013,
+      "expected_returncode": 2,
+      "finished_utc": "2026-12-01T17:48:28.255711+00:00",
+      "forbidden_markers": [
+        "n=15 h7 D0-D3 strict residue verification: PASSED"
+      ],
+      "kind": "malformed_input_negative",
+      "name": "n15_h7_duplicate",
+      "required_markers": [
+        "duplicate support record"
+      ],
+      "returncode": 2,
+      "started_utc": "2026-12-01T17:48:28.253257+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_h7_duplicate.stderr.log",
+      "stderr_bytes": 61,
+      "stderr_sha256": "50dc9cdabb00596e5344928c732805551f8d63b2ac0e912af17ee972d72b3911",
+      "stdout": "logs/n15_h7_duplicate.stdout.log",
+      "stdout_bytes": 42,
+      "stdout_sha256": "1e477ace30574db3f5b31dcbb18668110882617c2d44673b7854aa5d938f3198"
+    },
+    {
+      "command": [
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/bin/check_h7_strict"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-results/fixtures/h7-bad_terminator",
+      "elapsed_seconds": 0.0011,
+      "expected_returncode": 2,
+      "finished_utc": "2026-12-01T17:48:28.259395+00:00",
+      "forbidden_markers": [
+        "n=15 h7 D0-D3 strict residue verification: PASSED"
+      ],
+      "kind": "malformed_input_negative",
+      "name": "n15_h7_bad_terminator",
+      "required_markers": [
+        "bad support record terminator"
+      ],
+      "returncode": 2,
+      "started_utc": "2026-12-01T17:48:28.257235+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_h7_bad_terminator.stderr.log",
+      "stderr_bytes": 66,
+      "stderr_sha256": "d4f8ddd3703501cd36831e97fc748d810c91d61fe723bd79badc2c9370cae693",
+      "stdout": "logs/n15_h7_bad_terminator.stdout.log",
+      "stdout_bytes": 42,
+      "stdout_sha256": "1e477ace30574db3f5b31dcbb18668110882617c2d44673b7854aa5d938f3198"
+    },
+    {
+      "command": [
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/bin/check_h7_strict"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-results/fixtures/h7-bad_shape",
+      "elapsed_seconds": 0.0011,
+      "expected_returncode": 2,
+      "finished_utc": "2026-12-01T17:48:28.263085+00:00",
+      "forbidden_markers": [
+        "n=15 h7 D0-D3 strict residue verification: PASSED"
+      ],
+      "kind": "malformed_input_negative",
+      "name": "n15_h7_bad_shape",
+      "required_markers": [
+        "support circle does not have six points"
+      ],
+      "returncode": 2,
+      "started_utc": "2026-12-01T17:48:28.260932+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_h7_bad_shape.stderr.log",
+      "stderr_bytes": 76,
+      "stderr_sha256": "cc0c410592c4e06334d4d0ace88d683974c47628d025789f0280901cc8609f30",
+      "stdout": "logs/n15_h7_bad_shape.stdout.log",
+      "stdout_bytes": 42,
+      "stdout_sha256": "1e477ace30574db3f5b31dcbb18668110882617c2d44673b7854aa5d938f3198"
+    },
+    {
+      "command": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-results/test-only/h7_forced_survivor.cpp",
+        "-o",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/bin/check_h7_forced_survivor"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work",
+      "elapsed_seconds": 1.2887,
+      "expected_returncode": 0,
+      "finished_utc": "2026-12-01T17:48:29.554621+00:00",
+      "forbidden_markers": [],
+      "kind": "test_only_compilation",
+      "name": "n15_h7_fault_compile",
+      "required_markers": [],
+      "returncode": 0,
+      "started_utc": "2026-12-01T17:48:28.264814+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_h7_fault_compile.stderr.log",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "logs/n15_h7_fault_compile.stdout.log",
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/bin/check_h7_forced_survivor"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=15/01_COMPLETE_WORKING_PACKAGE/recovered_m6_full_independent",
+      "elapsed_seconds": 0.0017,
+      "expected_returncode": 2,
+      "finished_utc": "2026-12-01T17:48:29.559042+00:00",
+      "forbidden_markers": [
+        "n=15 h7 D0-D3 strict residue verification: PASSED"
+      ],
+      "kind": "forced_survivor_negative",
+      "name": "n15_h7_forced_survivor",
+      "required_markers": [
+        "residue survivors found"
+      ],
+      "returncode": 2,
+      "started_utc": "2026-12-01T17:48:29.556132+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n15_h7_forced_survivor.stderr.log",
+      "stderr_bytes": 37,
+      "stderr_sha256": "42802fafa685075e2fb1b4003fa82ea1495a514a6b54fb6fa6dd9fe3ace2ecf4",
+      "stdout": "logs/n15_h7_forced_survivor.stdout.log",
+      "stdout_bytes": 486,
+      "stdout_sha256": "f02cfac5de73f8dea3eae36c5de586a5d69aced06d77e43d95e13b8c5f231b2d"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "verify_erdos506_f16_99.py"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=16/01_REVIEW_READY_PACKAGE",
+      "elapsed_seconds": 0.0191,
+      "expected_returncode": 0,
+      "finished_utc": "2026-12-01T17:48:29.580356+00:00",
+      "forbidden_markers": [],
+      "kind": "verification",
+      "name": "n16",
+      "required_markers": [
+        "n=16 exact-arithmetic certificate: PASSED"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-12-01T17:48:29.560193+00:00",
+      "status": "PASSED",
+      "stderr": "logs/n16.stderr.log",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "logs/n16.stdout.log",
+      "stdout_bytes": 825,
+      "stdout_sha256": "3b5ad6b11e4a07b40f410f4316a978d9977f02bbe5fd85c0e24e0c86aa2da90b"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "verify_erdos506_global_n_ge_17.py"
+      ],
+      "cwd": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=17_and_above/01_REVIEW_READY_PACKAGE",
+      "elapsed_seconds": 0.3109,
+      "expected_returncode": 0,
+      "finished_utc": "2026-12-01T17:48:29.893461+00:00",
+      "forbidden_markers": [],
+      "kind": "verification",
+      "name": "tail",
+      "required_markers": [
+        "all large-carrier arithmetic cells"
+      ],
+      "returncode": 0,
+      "started_utc": "2026-12-01T17:48:29.581483+00:00",
+      "status": "PASSED",
+      "stderr": "logs/tail.stderr.log",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "logs/tail.stdout.log",
+      "stdout_bytes": 216,
+      "stdout_sha256": "2b2dcbdbe45150efd87a266aad3c3e1fd83d4909d6e73e7f159836a9e6b214fd"
+    }
+  ],
+  "started_utc": "2026-12-01T17:40:40.335063+00:00",
+  "status": "PASSED",
+  "strict_fixture_inputs": {
+    "h6": {
+      "h6_D1_profile0_orbits.bin": {
+        "bytes": 16,
+        "sha256": "1ba9dfca16ed4ae981c5b49fcc7c3b8750cb25705f1c43b23a9b78d7644d9302"
+      },
+      "h6_D1_profile1_orbits.bin": {
+        "bytes": 288,
+        "sha256": "d26d4787960fa235236daaf1981c62d2ee91208da0a84c65ee5b57b31c21772e"
+      },
+      "h6_D1_profile2_orbits.bin": {
+        "bytes": 272,
+        "sha256": "138578988f5e843d0c49beface6927dc789a53553d558c3e630018c586595628"
+      },
+      "h6_D2_profile0_orbits.bin": {
+        "bytes": 304,
+        "sha256": "dacaee3727fbe16e4009c0279aaf4660356df2672f63eaea86372507e1cf8fec"
+      },
+      "h6_D2_profile1_orbits.bin": {
+        "bytes": 1184,
+        "sha256": "e6544c56ae5cf9a0c3691902d29c0e43cdfd2ee57774152a8a69dca9f9adde7c"
+      },
+      "h6_D3_profile0_orbits.bin": {
+        "bytes": 1168,
+        "sha256": "405077d598917ab503875c2a4e9b633dec84ebd682a69edab5ccbae6d56f3163"
+      }
+    },
+    "h7": {
+      "h7_D0_profile0_orbits.bin": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "h7_D0_profile1_orbits.bin": {
+        "bytes": 96,
+        "sha256": "05c6b80c075f67384824ecea997d3bcddf2e092296eb9ea781a5fc45656a1439"
+      },
+      "h7_D0_profile2_orbits.bin": {
+        "bytes": 80,
+        "sha256": "f4068d306bca12f49c2e7c25f7c1011caafd05221873e68008bf68b7b9fccfca"
+      },
+      "h7_D0_profile3_orbits.bin": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "h7_D0_profile4_orbits.bin": {
+        "bytes": 64,
+        "sha256": "4ce337e95610ab6badceda9450d67950801b3f86a2c5b84044751a163530ba72"
+      },
+      "h7_D1_profile0_orbits.bin": {
+        "bytes": 352,
+        "sha256": "f59dcbc3cdbb282ea1b20ec6677824108b7c49f3d9f83de625dbc77bd1223200"
+      },
+      "h7_D1_profile1_orbits.bin": {
+        "bytes": 96,
+        "sha256": "a32daaaaeabbd13c1d71bbb031421b4a02a6185b2ae068ebce4db44e2c2c7e4d"
+      },
+      "h7_D2_profile0_orbits.bin": {
+        "bytes": 1216,
+        "sha256": "482efbd51d63802a8065b7a02717aeb69e5487e817e84048bc86f16ff86f3040"
+      },
+      "h7_D2_profile1_orbits.bin": {
+        "bytes": 128,
+        "sha256": "7bf75dee9c97cd8664368d3a6447c0d0f2aab4da5e14facf5be0ac6202734156"
+      },
+      "h7_D3_profile0_orbits.bin": {
+        "bytes": 1008,
+        "sha256": "ab4e52efd7726607d827da581f7b69e831763a72a121ca42d2bbf2d5e5b7515c"
+      }
+    }
+  }
+}
