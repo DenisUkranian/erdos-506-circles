@@ -15,9 +15,11 @@ test-only source copies, and small input/census fixtures enter --output.
 from __future__ import annotations
 
 import argparse
+import ast
 import datetime as dt
 import difflib
 import hashlib
+from itertools import combinations_with_replacement
 import json
 import os
 from pathlib import Path, PurePosixPath
@@ -48,6 +50,8 @@ BASE_NAME = "Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT"
 REPLAY = "verification/independent/replay/"
 OVERRIDES = "verification/independent/overrides/n15/"
 PUBLIC_PINS = {
+    REPLAY + "verify_n11_frontier_coverage.py":
+        "5ecb50c34df8b22a272860c21ba5def7c6a2aeabef06d86914b6d3514b83f84e",
     REPLAY + "regenerate_n11_m3_supports.py":
         "0eb6df922ab0005046684587198fade96184329512137b54eef9c932b945a5b0",
     REPLAY + "run_n15_d0_census.py":
@@ -167,6 +171,195 @@ def file_record(path):
     return {"bytes": path.stat().st_size, "sha256": sha256(path)}
 
 
+def validate_n8_leave(text):
+    """Require the complete three-type leave census used by the lower bound."""
+    rows = []
+    for line in text.splitlines():
+        if not line.startswith("type count "):
+            continue
+        match = re.fullmatch(
+            r"type count (\d+):((?: [1-8]{3}){8}) = boundary\(([1-8]{4})\)"
+            r" \+ boundary\(([1-8]{4})\), intersection (\d+)", line
+        )
+        require(match is not None, "n8: malformed leave-census row")
+        count, triples, left, right, intersection = match.groups()
+        triples = {tuple(map(int, word)) for word in triples.split()}
+        blocks = [set(map(int, word)) for word in (left, right)]
+        require(all(len(block) == 4 for block in blocks),
+                "n8: malformed four-point boundary")
+        boundaries = [{tuple(sorted(block - {point})) for point in block}
+                      for block in blocks]
+        require(len(triples) == 8 and not boundaries[0] & boundaries[1]
+                and triples == boundaries[0] | boundaries[1]
+                and len(blocks[0] & blocks[1]) == int(intersection),
+                "n8: displayed leave does not equal the two stated boundaries")
+        rows.append({"labelled_count": int(count), "intersection": int(intersection)})
+    require(len(rows) == 3
+            and {(row["labelled_count"], row["intersection"]) for row in rows}
+            == {(1260, 2), (560, 1), (35, 0)},
+            "n8: incomplete or repeated leave classification")
+    require(text.splitlines().count("isomorphism_types 3") == 1
+            and text.splitlines().count("EXACT LEAVE CLASSIFICATION PASSED") == 1,
+            "n8: missing or repeated complete-census markers")
+    return {"isomorphism_types": 3, "labelled_leaves": 1855, "types": rows}
+
+
+def validate_n11_b51_census(text, terminal_source):
+    """Link all fresh 32-system results to the actual geometric terminal."""
+    literal_names = {"DISJOINT", "COLLINEAR", "TRIANGLE"}
+    literals = {}
+    survivor_names = None
+    for node in ast.parse(terminal_source).body:
+        if not isinstance(node, ast.Assign) or len(node.targets) != 1:
+            continue
+        target = node.targets[0]
+        if not isinstance(target, ast.Name):
+            continue
+        if target.id in literal_names:
+            require(target.id not in literals, "n11: duplicate terminal literal")
+            literals[target.id] = ast.literal_eval(node.value)
+        elif target.id == "SURVIVORS":
+            require(survivor_names is None and isinstance(node.value, ast.Set)
+                    and all(isinstance(item, ast.Name) for item in node.value.elts),
+                    "n11: unexpected geometric terminal survivor declaration")
+            survivor_names = {item.id for item in node.value.elts}
+    require(set(literals) == literal_names and survivor_names == literal_names,
+            "n11: geometric terminal does not declare all three named survivors")
+    require(all(isinstance(row, tuple) and len(row) == 11
+                and all(type(mask) is int and 0 <= mask < 64 for mask in row)
+                for row in literals.values()), "n11: malformed terminal membership literal")
+    expected = set(literals.values())
+    require(len(expected) == 3, "n11: repeated geometric terminal survivor")
+    rows, survivors = [], []
+    pattern = re.compile(
+        r"system (\d+) completion=(UNSAT|SAT) search_nodes=(\d+)"
+        r"(?: masks=((?:\d+,){11}))?"
+    )
+    for line in text.splitlines():
+        if not line.startswith("system "):
+            continue
+        match = pattern.fullmatch(line)
+        require(match is not None, "n11: malformed B51 completion result")
+        index, status, nodes, masks = match.groups()
+        require((status == "SAT") == (masks is not None),
+                "n11: survivor membership is absent or attached to UNSAT")
+        rows.append({"id": int(index), "status": status, "nodes": int(nodes)})
+        if masks is not None:
+            survivors.append(tuple(map(int, masks.rstrip(",").split(","))))
+    require(len(rows) == 32 and {row["id"] for row in rows} == set(range(32)),
+            "n11: B51 completion census does not cover all 32 systems exactly once")
+    require(len(survivors) == 3 and set(survivors) == expected,
+            "n11: fresh survivors differ from the geometric terminal input")
+    lines = text.splitlines()
+    require(lines.count("canonical five-block membership systems = 32") == 1
+            and lines.count("surviving systems=3") == 1,
+            "n11: incomplete or repeated B51 census summaries")
+    totals = re.findall(r"^enumeration_nodes=(\d+) completion_search_nodes=(\d+)$",
+                        text, re.M)
+    require(len(totals) == 1
+            and int(totals[0][1]) == sum(row["nodes"] for row in rows),
+            "n11: completion node total differs from the per-system records")
+    return {"systems": len(rows), "unsat": 29, "survivors": len(survivors),
+            "enumeration_nodes": int(totals[0][0]),
+            "completion_search_nodes": int(totals[0][1]),
+            "geometric_terminal_inputs": literals,
+            "fresh_survivors": survivors, "rows": rows}
+
+
+def validate_n11_b51_degree_domain(census_source):
+    """Regenerate the hard-coded degree domain before its incidence search.
+
+    The cap proof is in the authenticated B51 terminal note: Melchior gives
+    the middle caps; ordinary-line parity gives cap[0]=13; five intersecting
+    carriers give cap[5]=0. Six carriers through one point are impossible by
+    the pair-intersection moment bound. Their geometric justification is a
+    written proof obligation, not inferred from this arithmetic check.
+    """
+    caps = (13, 11, 9, 7, 4, 0)
+    cap_match = re.search(r"CAP\[6\]\s*=\s*\{([^}]+)\}", census_source)
+    require(cap_match is not None
+            and tuple(map(int, cap_match.group(1).split(","))) == caps,
+            "n11: changed local four-block degree caps")
+    matches = re.findall(r"seqs\s*=\s*(\{\{.*?\}\});", census_source, re.S)
+    require(len(matches) == 1, "n11: ambiguous hard-coded B51 degree domain")
+    retained = json.loads(matches[0].replace("{", "[").replace("}", "]"))
+    retained = [tuple(row) for row in retained]
+    generated = {
+        degrees for degrees in combinations_with_replacement(range(6), 11)
+        if sum(degrees) == 30
+        and sum(d * (d - 1) // 2 for d in degrees) <= 30
+        and sum(caps[d] for d in degrees) >= 80
+    }
+    require(len(retained) == len(set(retained)) == len(generated) == 10
+            and set(retained) == generated,
+            "n11: retained degree sequences differ from the complete arithmetic domain")
+    return {"degree_sequences": 10, "local_caps": caps,
+            "total_five_block_degree": 30, "pair_intersection_moment_cap": 30,
+            "required_four_block_degree": 80, "sequences": sorted(generated)}
+
+
+def validate_n15_terminal_passes(text):
+    """Check both complete D0 terminal runs made by --full-regenerate.
+
+    The pinned phase-2 script first calls regenerate_supports.sh, which runs
+    all residue terminals, and then calls run_residue_terminals.sh --fresh.
+    Each invocation must independently cover all thirteen orbits. Do not
+    deduplicate the combined log: that would hide an incomplete second run.
+    """
+    start = "== residue step h6_D0_all =="
+    end = "Erdos 506 h6 D0 all 13 five-family orbit terminals: PASSED"
+    expected = ({(14, index) for index in range(9)}
+                | {(15, 0), (16, 0), (16, 1), (17, 0)})
+    row_pattern = re.compile(
+        r"t=(\d+) orbit=(\d+) candidate4=(\d+) exact4pack=(\d+) "
+        r"nodes4=(\d+) nodesL=(\d+) line32=(\d+)"
+    )
+    total_pattern = re.compile(
+        r"total_nodes4=(\d+) total_nodesL=(\d+) elapsed=\d+(?:\.\d+)?"
+    )
+    passes, current = [], None
+    for line in text.splitlines():
+        if line == start:
+            require(current is None, "n15: nested or unfinished D0 terminal run")
+            current = {"rows": [], "allowed_five_blocks": [], "totals": []}
+        elif line == end:
+            require(current is not None, "n15: D0 success marker without a run")
+            rows = current["rows"]
+            require(len(rows) == 13
+                    and {(row[0], row[1]) for row in rows} == expected,
+                    "n15: a D0 run does not cover all thirteen orbits exactly once")
+            require(all(row[-1] == 0 for row in rows),
+                    "n15: a D0 terminal has a line32 survivor")
+            require(current["allowed_five_blocks"] == [221],
+                    "n15: missing or duplicate D0 candidate-domain count")
+            require(current["totals"] == [
+                (sum(row[4] for row in rows), sum(row[5] for row in rows))
+            ], "n15: D0 node totals do not match the complete terminal rows")
+            passes.append(current)
+            current = None
+        elif line.startswith("t="):
+            require(current is not None, "n15: terminal row outside a D0 run")
+            match = row_pattern.fullmatch(line)
+            require(match is not None, "n15: malformed D0 terminal row")
+            current["rows"].append(tuple(map(int, match.groups())))
+        elif current is not None and line.startswith("allow5="):
+            match = re.fullmatch(r"allow5=(\d+)", line)
+            require(match is not None, "n15: malformed D0 candidate count")
+            current["allowed_five_blocks"].append(int(match.group(1)))
+        elif current is not None and line.startswith("total_nodes4="):
+            match = total_pattern.fullmatch(line)
+            require(match is not None, "n15: malformed D0 node totals")
+            current["totals"].append(tuple(map(int, match.groups())))
+    require(current is None, "n15: unfinished D0 terminal run")
+    require(len(passes) == 2,
+            "n15: full regeneration must contain both complete D0 runs")
+    require(passes[0] == passes[1],
+            "n15: repeated deterministic D0 runs disagree")
+    return {"complete_runs": len(passes), "unique_terminal_ids": len(expected),
+            "executed_terminal_jobs": sum(len(item["rows"]) for item in passes),
+            "passes": passes}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--work", type=Path, required=True)
@@ -191,7 +384,8 @@ def main():
 
     required_stages = [
         "unzip_outer", "unzip_base", "manifest_v57", "python_vendor",
-        "compiler_version", "n8", "n9", "n10_core",
+        "compiler_version", "n8", "n8_leave_compile", "n8_leave_census",
+        "n9", "n10_core", "n11_frontier_coverage", "n11_b51_compile", "n11_b51_census",
         "n11_phase1", "n11_phase2", "n11_phase3",
         "n11_m3_census", "n11_m3_reject_optimize",
         "n15_full", "n15_d0_census", "n15_d0_reject_optimize",
@@ -216,8 +410,8 @@ def main():
         "python": sys.version,
         "driver_sha256": sha256(Path(__file__).resolve()),
         "scope": [
-            "n8", "n9", "n10_non_sat_core",
-            "n11_three_phases_and_m3_census_links",
+            "n8_construction_and_complete_leave_census", "n9", "n10_non_sat_core",
+            "n11_complete_frontier_three_phases_b51_census_linkage_and_m3_census_links",
             "n15_full_fresh_and_independent_census_and_strict_controls",
             "n16", "uniform_tail",
         ],
@@ -505,6 +699,15 @@ def main():
 
         run("n8", [sys.executable, "-B", "erdos506_f8_17_verify.py"], n8,
             markers=("EXACT CHECK PASSED",))
+        n8_leave_binary = work / "bin" / "n8_leave_census"
+        run("n8_leave_compile", [
+            "g++", "-O3", "-std=c++17", n9 / "erdos506_leave8_enum.cpp",
+            "-o", n8_leave_binary,
+        ], work, kind="compilation")
+        n8_leave = run("n8_leave_census", [n8_leave_binary], work,
+                       markers=("EXACT LEAVE CLASSIFICATION PASSED",))
+        check("n8_complete_lower_bound_leave_census", True,
+              validate_n8_leave(n8_leave))
         run("n9", ["bash", "run_independent_proof.sh"], n9,
             markers=("Erdos #506 n=9 independent proof audit: PASSED; f(9)=25",))
         core = n10 / "run_dependency_free_core.sh"
@@ -516,6 +719,33 @@ def main():
         save()
         run("n10_core", ["bash", "run_dependency_free_core.sh"], n10,
             markers=("n=10 dependency-free persisted core: PASSED",))
+
+        b51 = n11 / "01_B48_B53"
+        frontier_result = output / "n11-frontier-coverage.json"
+        run("n11_frontier_coverage", [
+            sys.executable, "-I", "-B", repo / (REPLAY + "verify_n11_frontier_coverage.py"),
+            "--source", b51 / "verify_n11_B49_frontier.py", "--json", frontier_result,
+        ], work, markers=("N11_GLOBAL_FRONTIER_COVERAGE=PASSED B49_B54=3,5,4,6,8,10",))
+        frontier = read_json(frontier_result)
+        check("n11_global_profile_frontier_coverage", (
+            frontier.get("status") == "PASSED" and frontier.get("local_rows") == 88
+            and frontier.get("minimum_B") == 49
+            and frontier.get("counts") == {"49": 3, "50": 5, "51": 4, "52": 6, "53": 8, "54": 10}
+        ), frontier)
+        b51_binary = work / "bin" / "n11_b51_membership_census"
+        b51_source = b51 / "verify_n11_B51_252060_mask_reduction.cpp"
+        check("n11_b51_complete_degree_domain", True,
+              validate_n11_b51_degree_domain(b51_source.read_text(encoding="utf-8")))
+        run("n11_b51_compile", [
+            "g++", "-O3", "-std=c++17",
+            b51_source, "-o", b51_binary,
+        ], work, kind="compilation")
+        b51_text = run("n11_b51_census", [b51_binary], work, markers=(
+            "Erdos #506 n=11 B=51 profile (25,20,6,0): reduced to 3 membership systems",
+        ))
+        b51_terminal = b51 / "verify_n11_B51_252060_Cuntz_terminal.py"
+        check("n11_b51_complete_census_and_terminal_linkage", True,
+              validate_n11_b51_census(b51_text, b51_terminal.read_text(encoding="utf-8")))
 
         for number, script in (
             (1, "run_phase_1_B48_B53.sh"),
@@ -573,46 +803,8 @@ def main():
             "Erdos 506 h6 D0 all 13 five-family orbit terminals: PASSED",
             "Erdos #506 n=15 one-folder independent audit: PASSED; f(15)=85",
         ))
-        # The authenticated full dispatcher emits this complete terminal block
-        # twice. Validate both complete batches; duplicates must not replace a
-        # missing terminal within either batch.
-        terminal_batches, pending_terminals, malformed_terminal_lines = [], [], []
-        terminal_end = "Erdos 506 h6 D0 all 13 five-family orbit terminals: PASSED"
-        terminal_pattern = re.compile(
-            r"t=(\d+) orbit=(\d+) candidate4=(\d+) exact4pack=(\d+) "
-            r"nodes4=(\d+) nodesL=(\d+) line32=(\d+)"
-        )
-        for line in n15_text.splitlines():
-            match = terminal_pattern.fullmatch(line)
-            if match is not None:
-                pending_terminals.append(tuple(map(int, match.groups())))
-            elif line == terminal_end:
-                terminal_batches.append(pending_terminals)
-                pending_terminals = []
-            elif line.startswith("t="):
-                malformed_terminal_lines.append(line)
-        expected_terminal_ids = (
-            {(14, index) for index in range(9)}
-            | {(15, 0), (16, 0), (16, 1), (17, 0)}
-        )
-        check("n15_all_13_fresh_terminals", (
-            len(terminal_batches) == 2
-            and not pending_terminals and not malformed_terminal_lines
-            and all(
-                len(batch) == 13
-                and {(row[0], row[1]) for row in batch} == expected_terminal_ids
-                and all(row[-1] == 0 for row in batch)
-                for batch in terminal_batches
-            )
-        ), {
-            "complete_batches": len(terminal_batches),
-            "distinct_terminals_per_batch": 13,
-            "row_fields": ["t", "orbit", "candidate4", "exact4pack",
-                           "nodes4", "nodesL", "line32"],
-            "batches": terminal_batches,
-            "unclosed_rows": pending_terminals,
-            "malformed_terminal_lines": malformed_terminal_lines,
-        })
+        terminal_passes = validate_n15_terminal_passes(n15_text)
+        check("n15_all_13_fresh_terminals", True, terminal_passes)
 
         d0_script = repo / (REPLAY + "run_n15_d0_census.py")
         d0_work = work / "n15-d0-census"
@@ -825,7 +1017,7 @@ def main():
         ) == 2)
         observed_names = [step["name"] for step in report["stages"]]
         check("required_stage_inventory", (
-            len(observed_names) == len(required_stages) == 42
+            len(observed_names) == len(required_stages) == 47
             and set(observed_names) == set(required_stages)
             and all(step["status"] == "PASSED" for step in report["stages"])
         ), {"required": len(required_stages), "completed": len(observed_names)})
@@ -844,14 +1036,18 @@ def main():
         save()
         (output / "REPORT.md").write_text(
             "# Fresh finite computational replay\n\n"
-            "Status: **PASSED**. All 42 required command stages completed, "
+            "Status: **PASSED**. All 47 required command stages completed, "
             "all additional validation checks passed, and all original code "
             "sources and both authenticated release archives remained unchanged.\n\n"
-            "The replay covered n=8, n=9, the n=10 dependency-free core, "
-            "all three n=11 phases, and a fresh seven-orbit M3 census linked "
+            "The replay covered the n=8 construction and complete three-type "
+            "lower-bound leave census, n=9, the n=10 dependency-free core, "
+            "the complete B49--B54 global-profile domain, all three n=11 phases, "
+            "the complete 32-system B51 membership "
+            "census linked to its three geometric terminal inputs, "
+            "and a fresh seven-orbit M3 census linked "
             "to this run's phase-2 terminal output. It also covered the full "
             "five-phase n=15 regeneration, all 13 distinct D0 terminal searches "
-            "in each of the dispatcher's two emitted complete batches, an "
+            "in each of the dispatcher's two complete runs, an "
             "independent D0 census of 14 supports and 1,080 labelled families "
             "in 13 orbits, the separately compiled strict h6/h7 helpers, "
             "14 malformed-input controls, two test-only forced-survivor "
@@ -873,7 +1069,7 @@ def main():
             encoding="utf-8",
         )
         write_artifact_manifest()
-        print("FINITE_REAUDIT_CI=PASSED required_stages=42")
+        print("FINITE_REAUDIT_CI=PASSED required_stages=47")
         return 0
     except BaseException as error:
         report.update(

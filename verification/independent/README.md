@@ -78,3 +78,10 @@ Its [reproduction guide](../audit/2026-12-01/n13/patches/README.md) gives the co
 run its relative `scripts/` and `patches/` commands from that n13 package directory.
 The dated [project audit](../audit/2026-12-01/README.md)
 records completed computations and the exact boundaries of each result.
+
+The [complete finite replay supplement](replay/FINITE_REPLAY.md) additionally
+executes the eight-point lower-bound leave census, the eleven-point global
+frontier and 32-system membership reduction, and validates both full
+thirteen-terminal executions in the fifteen-point regeneration. It also
+documents the independent exact common-pole check for the complementary
+ten-point metric branch.

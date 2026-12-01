@@ -1,0 +1,36 @@
+canonical five-block membership systems = 32
+system 0 completion=UNSAT search_nodes=20906
+system 1 completion=UNSAT search_nodes=123
+system 2 completion=UNSAT search_nodes=200
+system 3 completion=UNSAT search_nodes=286
+system 4 completion=UNSAT search_nodes=7482
+system 5 completion=UNSAT search_nodes=81
+system 6 completion=UNSAT search_nodes=1
+system 7 completion=UNSAT search_nodes=2
+system 8 completion=UNSAT search_nodes=11
+system 9 completion=UNSAT search_nodes=167
+system 10 completion=UNSAT search_nodes=14
+system 11 completion=UNSAT search_nodes=167
+system 12 completion=UNSAT search_nodes=93
+system 13 completion=UNSAT search_nodes=315
+system 14 completion=UNSAT search_nodes=286
+system 15 completion=UNSAT search_nodes=91
+system 16 completion=UNSAT search_nodes=69
+system 17 completion=UNSAT search_nodes=342
+system 18 completion=UNSAT search_nodes=68
+system 19 completion=UNSAT search_nodes=269
+system 20 completion=SAT search_nodes=239 masks=3,5,11,21,25,30,38,40,44,48,50,
+system 21 completion=UNSAT search_nodes=291
+system 22 completion=UNSAT search_nodes=181
+system 23 completion=UNSAT search_nodes=292
+system 24 completion=UNSAT search_nodes=290
+system 25 completion=UNSAT search_nodes=290
+system 26 completion=UNSAT search_nodes=286
+system 27 completion=UNSAT search_nodes=286
+system 28 completion=UNSAT search_nodes=286
+system 29 completion=UNSAT search_nodes=286
+system 30 completion=SAT search_nodes=220704 masks=3,12,21,21,26,26,38,38,41,41,48,
+system 31 completion=SAT search_nodes=10097 masks=3,12,21,22,25,26,37,38,41,42,48,
+enumeration_nodes=897841 completion_search_nodes=264501
+surviving systems=3
+Erdos #506 n=11 B=51 profile (25,20,6,0): reduced to 3 membership systems

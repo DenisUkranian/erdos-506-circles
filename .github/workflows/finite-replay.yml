@@ -7,6 +7,9 @@ on:
       - .github/workflows/finite-replay.yml
       - verification/independent/replay/run_finite_reaudit_ci.py
       - verification/independent/replay/finite_ci_package.py
+      - verification/independent/replay/test_finite_terminal_protocol.py
+      - verification/independent/replay/test-data/**
+      - verification/independent/replay/verify_n11_frontier_coverage.py
   workflow_dispatch:
 
 permissions:
@@ -26,6 +29,8 @@ jobs:
           persist-credentials: false
       - name: Check Python syntax
         run: python3 -m py_compile verification/independent/replay/run_finite_reaudit_ci.py verification/independent/replay/finite_ci_package.py
+      - name: Check complete terminal-log coverage and rejection controls
+        run: python3 -I -B verification/independent/replay/test_finite_terminal_protocol.py
       - name: Fresh finite computations and error-path controls
         timeout-minutes: 55
         run: >-

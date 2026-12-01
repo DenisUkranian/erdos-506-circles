@@ -1,0 +1,5 @@
+isomorphism_types 3
+type count 1260: 123 124 125 126 136 145 236 245 = boundary(1236) + boundary(1245), intersection 2
+type count 560: 126 127 134 135 145 167 267 345 = boundary(1267) + boundary(1345), intersection 1
+type count 35: 127 128 178 278 345 346 356 456 = boundary(1278) + boundary(3456), intersection 0
+EXACT LEAVE CLASSIFICATION PASSED
