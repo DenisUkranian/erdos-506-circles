@@ -1,0 +1,68 @@
+name: Independent finite replay supplement
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/finite-replay.yml
+      - verification/independent/replay/run_finite_reaudit_ci.py
+      - verification/independent/replay/finite_ci_package.py
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 65
+    outputs:
+      artifact_sha256: ${{ steps.package.outputs.artifact_sha256 }}
+      results_sha256: ${{ steps.package.outputs.results_sha256 }}
+      artifact_name: ${{ steps.package.outputs.artifact_name }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Check Python syntax
+        run: python3 -m py_compile verification/independent/replay/run_finite_reaudit_ci.py verification/independent/replay/finite_ci_package.py
+      - name: Fresh finite computations and error-path controls
+        timeout-minutes: 55
+        run: >-
+          python3 -I -B verification/independent/replay/run_finite_reaudit_ci.py
+          --work ci-finite-work --output ci-finite-results --repo .
+      - name: Package all completed or failed observations
+        id: package
+        if: always()
+        run: >-
+          python3 -I -B verification/independent/replay/finite_ci_package.py pack
+          --output ci-finite-results --destination ci-finite-artifacts
+      - name: Preserve finite evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: ${{ steps.package.outputs.artifact_name }}
+          path: ci-finite-artifacts/*
+          if-no-files-found: error
+          retention-days: 30
+
+  publish:
+    needs: replay
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: ${{ needs.replay.outputs.artifact_name }}
+          path: ci-finite-download
+      - name: Authenticate and preserve the successful replay
+        env:
+          FINITE_ARCHIVE_SHA: ${{ needs.replay.outputs.artifact_sha256 }}
+          FINITE_RESULTS_SHA: ${{ needs.replay.outputs.results_sha256 }}
+        run: >-
+          python3 -I -B verification/independent/replay/finite_ci_package.py publish
+          --source ci-finite-download --artifact-sha256 "$FINITE_ARCHIVE_SHA"
+          --results-sha256 "$FINITE_RESULTS_SHA"
