@@ -1,0 +1,44 @@
+name: Inspect audit preparation evidence
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/audit-diagnostics.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: n10-prepare-46699206060-1
+          run-id: '46699206060'
+          github-token: ${{ github.token }}
+          path: diagnostic
+      - name: Read failed command records and their exact output
+        shell: python
+        run: |
+          from pathlib import Path
+          import json
+          root=Path('diagnostic')
+          states=[p for p in root.rglob('status.json') if 'canonical-smoke' in p.parts]
+          if len(states)!=1: raise RuntimeError('Expected one canonical smoke status: '+repr(states))
+          p=states[0]
+          d=json.loads(p.read_text())
+          print(json.dumps({k:v for k,v in d.items() if k not in ['controls','cases']},indent=2))
+          for row in d.get('controls',[])+[s for c in d.get('cases',{}).values() for s in c.get('steps',[])]:
+              print('STEP',row['name'],row['status'],row.get('returncode'))
+              if row['status']=='FAILED':
+                  print(json.dumps(row,indent=2))
+                  for key in ['log','stderr_log']:
+                      if key in row:
+                          path=p.parent/row[key]
+                          print('LOG',str(path))
+                          print(path.read_text(errors='replace')[-20000:])
+          for case in d.get('cases',{}).values():
+              if case.get('status')!='PASSED': print('CASE',json.dumps(case,indent=2))
+          for log in root.rglob('canonical-smoke.log'):
+              print('PARENT_LOG',log.read_text(errors='replace')[-20000:])
