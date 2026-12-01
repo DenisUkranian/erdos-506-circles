@@ -1,0 +1,12 @@
+{
+  "status": "PASSED",
+  "immutable_files": 3086,
+  "source_table_nested_local_tampering_rejected": 4,
+  "added_source_rejected": true,
+  "genuine_before_and_after_accepted": true,
+  "orchestrator_rejected_before_search": true,
+  "optimized_helpers_rejected": 17,
+  "heavy_searches_repeated": false,
+  "commands": "../../SOURCE_COMMAND_MANIFEST.json",
+  "combined_log": "../../logs/prepared-authentication.log"
+}

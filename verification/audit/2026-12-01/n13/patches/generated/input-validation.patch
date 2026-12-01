@@ -1,0 +1,142 @@
+--- original/dynamic.cpp
++++ checked/dynamic.cpp
+@@ -1,3 +1,4 @@
++#include "b81_input_checks.hpp"
+ #include <algorithm>
+ #include <array>
+ #include <bit>
+@@ -21,4 +22,26 @@
+  bool line(){++lt;auto R=res();if((int)R.size()!=b3)exit(92);CT C;for(M f:five){if(C.run(R,{f},20)){ln+=C.nodes;typ="P5+20T";return true;}ln+=C.nodes;}if(C.run(R,{},21)){ln+=C.nodes;typ="21T";return true;}ln+=C.nodes;for(int i=0;i<b4;i++){if(C.run(R,{chosen[i]},20)){ln+=C.nodes;typ="Q+20T";return true;}ln+=C.nodes;for(int j=i+1;j<b4;j++)if(pc(chosen[i]&chosen[j])<=1){if(C.run(R,{chosen[i],chosen[j]},19)){ln+=C.nodes;typ="2Q+19T";return true;}ln+=C.nodes;for(int k=j+1;k<b4;k++)if(pc(chosen[i]&chosen[k])<=1&&pc(chosen[j]&chosen[k])<=1){if(C.run(R,{chosen[i],chosen[j],chosen[k]},18)){ln+=C.nodes;typ="3Q+18T";return true;}ln+=C.nodes;}}}return false;}
+  bool dfs(Bits C,int dep,vector<int>d){++nodes;if(!reach(C,d,dep))return false;if(dep==b4){for(int p=0;p<13;p++)if(!ok[p][d[p]])return false;++full;if(line()){wit=chosen;return true;}return false;}if(color(C)<b4-dep)return false;while(!C.empty()){int v=C.first();C.reset(v);auto nd=d;for(int p=0;p<13;p++)if(F[v]>>p&1)nd[p]++;chosen.push_back(F[v]);if(dfs(C&A[v],dep+1,nd))return true;chosen.pop_back();}return false;}
+  bool run(){return dfs(Bits(F.size(),true),0,vector<int>(13));}};
+-int main(int ac,char**av){if(ac!=7)return 64;int b3=stoi(av[1]),b4=stoi(av[2]),b5=stoi(av[3]);vector<LR>L;{ifstream f(av[4]);LR r;while(f>>r.d3>>r.d4>>r.d5>>r.d6)L.push_back(r);}ifstream in(av[5]);ofstream out(av[6]);string line;int n=0,su=0;long long nodes=0,full=0,lt=0,ln=0;while(getline(in,line)){if(line.empty())continue;stringstream z(line);vector<M>five;int x;while(z>>x)five.push_back(x);S s;s.b3=b3;s.b4=b4;s.b5=b5;s.L=L;s.five=five;s.build();bool q=s.run();++n;nodes+=s.nodes;full+=s.full;lt+=s.lt;ln+=s.ln;cout<<"system="<<n<<" cand="<<s.F.size()<<" nodes="<<s.nodes<<" full="<<s.full<<" lt="<<s.lt<<" ln="<<s.ln<<" result="<<(q?s.typ:"NO")<<"\n";if(q){++su;out<<line<<"\n";}}cout<<"FINAL systems="<<n<<" survivors="<<su<<" nodes="<<nodes<<" full="<<full<<" line_tests="<<lt<<" line_nodes="<<ln<<"\n";return su?2:0;}
++int erdos506_original_main(int ac,char**av){if(ac!=7)return 64;int b3=stoi(av[1]),b4=stoi(av[2]),b5=stoi(av[3]);vector<LR>L;{ifstream f(av[4]);LR r;while(f>>r.d3>>r.d4>>r.d5>>r.d6)L.push_back(r);}ifstream in(av[5]);ofstream out(av[6]);string line;int n=0,su=0;long long nodes=0,full=0,lt=0,ln=0;while(getline(in,line)){if(line.empty())continue;stringstream z(line);vector<M>five;int x;while(z>>x)five.push_back(x);S s;s.b3=b3;s.b4=b4;s.b5=b5;s.L=L;s.five=five;s.build();bool q=s.run();++n;nodes+=s.nodes;full+=s.full;lt+=s.lt;ln+=s.ln;cout<<"system="<<n<<" cand="<<s.F.size()<<" nodes="<<s.nodes<<" full="<<s.full<<" lt="<<s.lt<<" ln="<<s.ln<<" result="<<(q?s.typ:"NO")<<"\n";if(q){++su;out<<line<<"\n";}}cout<<"FINAL systems="<<n<<" survivors="<<su<<" nodes="<<nodes<<" full="<<full<<" line_tests="<<lt<<" line_nodes="<<ln<<"\n";return su?2:0;}
++
++int main(int argc, char** argv) {
++    try {
++        const auto count = erdos506_audit::validate(argc, argv, false);
++        std::cerr << "INPUT_VALIDATION=PASSED systems=" << count << "\n";
++        std::ostringstream captured;
++        auto* previous = std::cout.rdbuf(captured.rdbuf());
++        int code;
++        try { code = erdos506_original_main(argc, argv); }
++        catch (...) { std::cout.rdbuf(previous); throw; }
++        std::cout.rdbuf(previous);
++        erdos506_audit::validate_output(captured.str(), code, count, argv[6], std::stoi(argv[3]), true, false);
++        std::cerr << "OUTPUT_VALIDATION=PASSED systems=" << count << "\n";
++        std::cout << captured.str();
++        std::cout.flush();
++        if (!std::cout.good()) throw std::runtime_error("terminal stdout write failure");
++        return code;
++    } catch (const std::exception& error) {
++        std::cerr << "INPUT_OR_OUTPUT_VALIDATION=FAILED " << error.what() << "\n";
++        return 65;
++    }
++}
+--- original/k11_128.cpp
++++ checked/k11_128.cpp
+@@ -1,3 +1,4 @@
++#include "b81_input_checks.hpp"
+ #include <algorithm>
+ #include <array>
+ #include <bit>
+@@ -19,4 +20,26 @@
+  bool line21(){++lineTests;auto R=residual();if((int)R.size()!=b3){cerr<<"bad residual "<<R.size()<<"\n";exit(83);}CliqueT C;for(M f:five){if(C.run(R,{f},20)){lineNodes+=C.nodes;witType="1P5+20T";return true;}lineNodes+=C.nodes;}if(C.run(R,{},21)){lineNodes+=C.nodes;witType="21T";return true;}lineNodes+=C.nodes;for(int i=0;i<b4;i++){if(C.run(R,{chosen[i]},20)){lineNodes+=C.nodes;witType="1Q+20T";return true;}lineNodes+=C.nodes;for(int j=i+1;j<b4;j++)if(pc(chosen[i]&chosen[j])<=1){if(C.run(R,{chosen[i],chosen[j]},19)){lineNodes+=C.nodes;witType="2Q+19T";return true;}lineNodes+=C.nodes;for(int k=j+1;k<b4;k++)if(pc(chosen[i]&chosen[k])<=1&&pc(chosen[j]&chosen[k])<=1){if(C.run(R,{chosen[i],chosen[j],chosen[k]},18)){lineNodes+=C.nodes;witType="3Q+18T";return true;}lineNodes+=C.nodes;}}}return false;}
+  bool dfs(X C,int dep,array<int,13>d){++nodes;if(!reach(C,d,dep))return false;if(dep==b4){for(int p=0;p<13;p++)if(!ok[p][d[p]])return false;++full;if(line21()){wit4=chosen;return true;}return false;}if(color(C)<b4-dep)return false;while(C){int v=tzX(C);X b=bx(v);C&=~b;auto nd=d;for(int p=0;p<13;p++)if(F[v]>>p&1)nd[p]++;chosen.push_back(F[v]);if(dfs(C&adj[v],dep+1,nd))return true;chosen.pop_back();}return false;}
+  bool solve(){if(F.empty())return false;array<int,13>d{};return dfs((((X)1)<<F.size())-1,0,d);}};
+-int main(int ac,char**av){if(ac!=7){cerr<<"b3 b4 b5 allowed five witness\n";return 64;}int B3=stoi(av[1]),B4=stoi(av[2]),B5=stoi(av[3]);vector<LR>A;{ifstream in(av[4]);LR r;while(in>>r.d3>>r.d4>>r.d5>>r.d6)A.push_back(r);}ifstream in(av[5]);ofstream out(av[6]);string line;int sys=0,surv=0;long long nodes=0,full=0,lt=0,ln=0;while(getline(in,line)){if(line.empty())continue;stringstream ss(line);vector<M>five;int x;while(ss>>x)five.push_back(x);if((int)five.size()!=B5){cerr<<"bad five\n";return 65;}Solver S;S.b3=B3;S.b4=B4;S.b5=B5;S.allowed=A;S.five=five;S.build();bool f=S.solve();++sys;nodes+=S.nodes;full+=S.full;lt+=S.lineTests;ln+=S.lineNodes;cout<<"system="<<sys<<" candidates="<<S.F.size()<<" nodes="<<S.nodes<<" full="<<S.full<<" lineTests="<<S.lineTests<<" lineNodes="<<S.lineNodes<<" result="<<(f?S.witType:"NO")<<"\n";if(f){++surv;out<<"FIVE";for(M m:five)out<<' '<<m;out<<"\nFOUR";for(M m:S.wit4)out<<' '<<m;out<<"\nTYPE "<<S.witType<<"\n";}}cout<<"FINAL systems="<<sys<<" line21_survivors="<<surv<<" nodes="<<nodes<<" full_four_families="<<full<<" line_tests="<<lt<<" line_nodes="<<ln<<"\n";return surv?2:0;}
++int erdos506_original_main(int ac,char**av){if(ac!=7){cerr<<"b3 b4 b5 allowed five witness\n";return 64;}int B3=stoi(av[1]),B4=stoi(av[2]),B5=stoi(av[3]);vector<LR>A;{ifstream in(av[4]);LR r;while(in>>r.d3>>r.d4>>r.d5>>r.d6)A.push_back(r);}ifstream in(av[5]);ofstream out(av[6]);string line;int sys=0,surv=0;long long nodes=0,full=0,lt=0,ln=0;while(getline(in,line)){if(line.empty())continue;stringstream ss(line);vector<M>five;int x;while(ss>>x)five.push_back(x);if((int)five.size()!=B5){cerr<<"bad five\n";return 65;}Solver S;S.b3=B3;S.b4=B4;S.b5=B5;S.allowed=A;S.five=five;S.build();bool f=S.solve();++sys;nodes+=S.nodes;full+=S.full;lt+=S.lineTests;ln+=S.lineNodes;cout<<"system="<<sys<<" candidates="<<S.F.size()<<" nodes="<<S.nodes<<" full="<<S.full<<" lineTests="<<S.lineTests<<" lineNodes="<<S.lineNodes<<" result="<<(f?S.witType:"NO")<<"\n";if(f){++surv;out<<"FIVE";for(M m:five)out<<' '<<m;out<<"\nFOUR";for(M m:S.wit4)out<<' '<<m;out<<"\nTYPE "<<S.witType<<"\n";}}cout<<"FINAL systems="<<sys<<" line21_survivors="<<surv<<" nodes="<<nodes<<" full_four_families="<<full<<" line_tests="<<lt<<" line_nodes="<<ln<<"\n";return surv?2:0;}
++
++int main(int argc, char** argv) {
++    try {
++        const auto count = erdos506_audit::validate(argc, argv, false);
++        std::cerr << "INPUT_VALIDATION=PASSED systems=" << count << "\n";
++        std::ostringstream captured;
++        auto* previous = std::cout.rdbuf(captured.rdbuf());
++        int code;
++        try { code = erdos506_original_main(argc, argv); }
++        catch (...) { std::cout.rdbuf(previous); throw; }
++        std::cout.rdbuf(previous);
++        erdos506_audit::validate_output(captured.str(), code, count, argv[6], std::stoi(argv[3]), false, true);
++        std::cerr << "OUTPUT_VALIDATION=PASSED systems=" << count << "\n";
++        std::cout << captured.str();
++        std::cout.flush();
++        if (!std::cout.good()) throw std::runtime_error("terminal stdout write failure");
++        return code;
++    } catch (const std::exception& error) {
++        std::cerr << "INPUT_OR_OUTPUT_VALIDATION=FAILED " << error.what() << "\n";
++        return 65;
++    }
++}
+--- original/k12_64.cpp
++++ checked/k12_64.cpp
+@@ -1,3 +1,4 @@
++#include "b81_input_checks.hpp"
+ #include <algorithm>
+ #include <array>
+ #include <bit>
+@@ -55,5 +56,27 @@
+  }
+  bool solve(){if(F.empty())return false;array<int,13>d{};U C=(1ULL<<F.size())-1;return dfs(C,0,d);}
+ };
+-int main(int ac,char**av){if(ac!=7){cerr<<"b3 b4 b5 allowed.tsv five_systems.txt witness.txt\n";return 64;}int B3=stoi(av[1]),B4=stoi(av[2]),B5=stoi(av[3]);vector<LR>A;{ifstream in(av[4]);LR r;while(in>>r.d3>>r.d4>>r.d5>>r.d6)A.push_back(r);}ifstream in(av[5]);ofstream out(av[6]);string line;int sys=0,surv=0;long long nodes=0,full=0,lt=0,ln=0;while(getline(in,line)){if(line.empty())continue;stringstream ss(line);vector<M>five;int x;while(ss>>x)five.push_back(x);if((int)five.size()!=B5){cerr<<"bad five line\n";return 65;}Solver S;S.b3=B3;S.b4=B4;S.b5=B5;S.allowed=A;S.five=five;S.build();bool f=S.solve();++sys;nodes+=S.nodes;full+=S.full;lt+=S.lineTests;ln+=S.lineNodes;cout<<"system="<<sys<<" candidates="<<S.F.size()<<" nodes="<<S.nodes<<" full="<<S.full<<" lineTests="<<S.lineTests<<" lineNodes="<<S.lineNodes<<" result="<<(f?"LINE21":"NO")<<"\n";if(f){++surv;out<<"FIVE";for(M m:five)out<<' '<<m;out<<"\nFOUR";for(M m:S.chosen)out<<' '<<m;out<<"\n";}}
++int erdos506_original_main(int ac,char**av){if(ac!=7){cerr<<"b3 b4 b5 allowed.tsv five_systems.txt witness.txt\n";return 64;}int B3=stoi(av[1]),B4=stoi(av[2]),B5=stoi(av[3]);vector<LR>A;{ifstream in(av[4]);LR r;while(in>>r.d3>>r.d4>>r.d5>>r.d6)A.push_back(r);}ifstream in(av[5]);ofstream out(av[6]);string line;int sys=0,surv=0;long long nodes=0,full=0,lt=0,ln=0;while(getline(in,line)){if(line.empty())continue;stringstream ss(line);vector<M>five;int x;while(ss>>x)five.push_back(x);if((int)five.size()!=B5){cerr<<"bad five line\n";return 65;}Solver S;S.b3=B3;S.b4=B4;S.b5=B5;S.allowed=A;S.five=five;S.build();bool f=S.solve();++sys;nodes+=S.nodes;full+=S.full;lt+=S.lineTests;ln+=S.lineNodes;cout<<"system="<<sys<<" candidates="<<S.F.size()<<" nodes="<<S.nodes<<" full="<<S.full<<" lineTests="<<S.lineTests<<" lineNodes="<<S.lineNodes<<" result="<<(f?"LINE21":"NO")<<"\n";if(f){++surv;out<<"FIVE";for(M m:five)out<<' '<<m;out<<"\nFOUR";for(M m:S.chosen)out<<' '<<m;out<<"\n";}}
+  cout<<"FINAL systems="<<sys<<" line21_survivors="<<surv<<" nodes="<<nodes<<" full_four_families="<<full<<" line_tests="<<lt<<" line_nodes="<<ln<<"\n";return surv?2:0;}
++
++int main(int argc, char** argv) {
++    try {
++        const auto count = erdos506_audit::validate(argc, argv, false);
++        std::cerr << "INPUT_VALIDATION=PASSED systems=" << count << "\n";
++        std::ostringstream captured;
++        auto* previous = std::cout.rdbuf(captured.rdbuf());
++        int code;
++        try { code = erdos506_original_main(argc, argv); }
++        catch (...) { std::cout.rdbuf(previous); throw; }
++        std::cout.rdbuf(previous);
++        erdos506_audit::validate_output(captured.str(), code, count, argv[6], std::stoi(argv[3]), false, false);
++        std::cerr << "OUTPUT_VALIDATION=PASSED systems=" << count << "\n";
++        std::cout << captured.str();
++        std::cout.flush();
++        if (!std::cout.good()) throw std::runtime_error("terminal stdout write failure");
++        return code;
++    } catch (const std::exception& error) {
++        std::cerr << "INPUT_OR_OUTPUT_VALIDATION=FAILED " << error.what() << "\n";
++        return 65;
++    }
++}
+--- original/k13.cpp
++++ checked/k13.cpp
+@@ -1,3 +1,4 @@
++#include "b81_input_checks.hpp"
+ #include <algorithm>
+ #include <array>
+ #include <bit>
+@@ -54,5 +55,27 @@
+  }
+  bool solve(){if(F.empty())return false;array<int,13>d{};U C=(1ULL<<F.size())-1;return dfs(C,0,d);}
+ };
+-int main(int ac,char**av){if(ac!=4){cerr<<"allowed.tsv five_systems.txt witness.txt\n";return 64;}vector<LR>A;{ifstream in(av[1]);LR r;while(in>>r.d3>>r.d4>>r.d5>>r.d6)A.push_back(r);}ifstream in(av[2]);ofstream out(av[3]);string line;int sys=0,surv=0;long long nodes=0,full=0,lt=0,ln=0;while(getline(in,line)){if(line.empty())continue;stringstream ss(line);vector<M>five;int x;while(ss>>x)five.push_back(x);if(five.size()!=13){cerr<<"bad five line\n";return 65;}Solver S;S.allowed=A;S.five=five;S.build();bool f=S.solve();++sys;nodes+=S.nodes;full+=S.full;lt+=S.lineTests;ln+=S.lineNodes;cout<<"system="<<sys<<" candidates="<<S.F.size()<<" nodes="<<S.nodes<<" full="<<S.full<<" lineTests="<<S.lineTests<<" lineNodes="<<S.lineNodes<<" result="<<(f?"LINE21":"NO")<<"\n";if(f){++surv;out<<"FIVE";for(M m:five)out<<' '<<m;out<<"\nFOUR";for(M m:S.chosen)out<<' '<<m;out<<"\n";}}
++int erdos506_original_main(int ac,char**av){if(ac!=4){cerr<<"allowed.tsv five_systems.txt witness.txt\n";return 64;}vector<LR>A;{ifstream in(av[1]);LR r;while(in>>r.d3>>r.d4>>r.d5>>r.d6)A.push_back(r);}ifstream in(av[2]);ofstream out(av[3]);string line;int sys=0,surv=0;long long nodes=0,full=0,lt=0,ln=0;while(getline(in,line)){if(line.empty())continue;stringstream ss(line);vector<M>five;int x;while(ss>>x)five.push_back(x);if(five.size()!=13){cerr<<"bad five line\n";return 65;}Solver S;S.allowed=A;S.five=five;S.build();bool f=S.solve();++sys;nodes+=S.nodes;full+=S.full;lt+=S.lineTests;ln+=S.lineNodes;cout<<"system="<<sys<<" candidates="<<S.F.size()<<" nodes="<<S.nodes<<" full="<<S.full<<" lineTests="<<S.lineTests<<" lineNodes="<<S.lineNodes<<" result="<<(f?"LINE21":"NO")<<"\n";if(f){++surv;out<<"FIVE";for(M m:five)out<<' '<<m;out<<"\nFOUR";for(M m:S.chosen)out<<' '<<m;out<<"\n";}}
+  cout<<"FINAL systems="<<sys<<" line21_survivors="<<surv<<" nodes="<<nodes<<" full_four_families="<<full<<" line_tests="<<lt<<" line_nodes="<<ln<<"\n";return surv?2:0;}
++
++int main(int argc, char** argv) {
++    try {
++        const auto count = erdos506_audit::validate(argc, argv, true);
++        std::cerr << "INPUT_VALIDATION=PASSED systems=" << count << "\n";
++        std::ostringstream captured;
++        auto* previous = std::cout.rdbuf(captured.rdbuf());
++        int code;
++        try { code = erdos506_original_main(argc, argv); }
++        catch (...) { std::cout.rdbuf(previous); throw; }
++        std::cout.rdbuf(previous);
++        erdos506_audit::validate_output(captured.str(), code, count, argv[3], 13, false, false);
++        std::cerr << "OUTPUT_VALIDATION=PASSED systems=" << count << "\n";
++        std::cout << captured.str();
++        std::cout.flush();
++        if (!std::cout.good()) throw std::runtime_error("terminal stdout write failure");
++        return code;
++    } catch (const std::exception& error) {
++        std::cerr << "INPUT_OR_OUTPUT_VALIDATION=FAILED " << error.what() << "\n";
++        return 65;
++    }
++}

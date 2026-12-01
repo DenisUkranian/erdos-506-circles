@@ -1,0 +1,17 @@
+{
+  "status": "PASSED",
+  "source_commit": "ca4b7c301ff0c5daa46d18bb07afc858c3fad533",
+  "scope": "Reconstruction of the immutable v1.0.3 source ZIPs, before later manuscript edits",
+  "assets": {
+    "arxiv-source.zip": {
+      "rebuilt_sha256": "88b6d4310be91d91802e01df674a1d3055883c858da7391e3e190a28cc004b3b",
+      "published_sha256": "88b6d4310be91d91802e01df674a1d3055883c858da7391e3e190a28cc004b3b",
+      "bytes": 22737
+    },
+    "supplement-source.zip": {
+      "rebuilt_sha256": "c4042550326c12554657943cdb0999f3703266f29a72b5a8c76fcfa2ab57da22",
+      "published_sha256": "c4042550326c12554657943cdb0999f3703266f29a72b5a8c76fcfa2ab57da22",
+      "bytes": 11015
+    }
+  }
+}

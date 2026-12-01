@@ -1,0 +1,50 @@
+{
+  "tag": "v1.0.3",
+  "assets": [
+    {
+      "name": "arxiv-source.zip",
+      "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/arxiv-source.zip",
+      "size": 22737
+    },
+    {
+      "name": "ASSET_SHA256SUMS.txt",
+      "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/ASSET_SHA256SUMS.txt",
+      "size": 719
+    },
+    {
+      "name": "Erdos506.zip",
+      "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/Erdos506.zip",
+      "size": 14134351
+    },
+    {
+      "name": "Erdos506.zip.sha256",
+      "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/Erdos506.zip.sha256",
+      "size": 79
+    },
+    {
+      "name": "Erdos506_AUDIT_v1.0.3.zip",
+      "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/Erdos506_AUDIT_v1.0.3.zip",
+      "size": 249233
+    },
+    {
+      "name": "Erdos506_AUDIT_v1.0.3.zip.sha256",
+      "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/Erdos506_AUDIT_v1.0.3.zip.sha256",
+      "size": 92
+    },
+    {
+      "name": "erdos506_computational_supplement.pdf",
+      "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/erdos506_computational_supplement.pdf",
+      "size": 285004
+    },
+    {
+      "name": "erdos506_preprint.pdf",
+      "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/erdos506_preprint.pdf",
+      "size": 386052
+    },
+    {
+      "name": "supplement-source.zip",
+      "url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/supplement-source.zip",
+      "size": 11015
+    }
+  ]
+}

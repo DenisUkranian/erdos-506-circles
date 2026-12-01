@@ -1,0 +1,77 @@
+{
+  "status": "PASSED",
+  "search_logic_changed": false,
+  "correction": "Reset Clique21.nodes at the start of each independent run query",
+  "retained_positive_system_index": 163,
+  "fixture_sha256": "2ccfd45b283c6a6283541a5f1f1c91f4c0b317b809eb84b82ccf140223030bc7",
+  "sources": [
+    {
+      "name": "k12_64",
+      "before_sha256": "98e5b0a46ad8d2d5669edfaba912d9073ff0a0d593df4d98fd0cf5bca712055b",
+      "after_sha256": "022402196c3cdcbc5d65c64aad351538a61ec9bc08219b3f78125861827ead56",
+      "compile_command": [
+        "g++",
+        "-O3",
+        "-std=c++20",
+        "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/counter-correction/k12_64.cpp",
+        "-o",
+        "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/counter-correction/k12_64"
+      ],
+      "compile_returncode": 0
+    },
+    {
+      "name": "k13",
+      "before_sha256": "006b98a97b2047417934205998348eb93bf6fd698b4ee6c647ee48db9daf42a4",
+      "after_sha256": "58793da1396d779f581319823785a8286aefde37cc2d39973b148c5350f65ef3",
+      "compile_command": [
+        "g++",
+        "-O3",
+        "-std=c++20",
+        "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/counter-correction/k13.cpp",
+        "-o",
+        "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/counter-correction/k13"
+      ],
+      "compile_returncode": 0
+    }
+  ],
+  "runs": [
+    {
+      "label": "before",
+      "command": [
+        "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/generated/k13",
+        "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B81/lower/allowed214.tsv",
+        "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/counter-correction/k13-positive-full-family.txt",
+        "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/counter-correction/before.witness"
+      ],
+      "returncode": 0,
+      "final_counts": [
+        1,
+        0,
+        497355,
+        7,
+        7,
+        1108807
+      ],
+      "stdout_sha256": "41686b1891d40030869c7986f28d1ed54b3253375481bd3fe492031357f2ea4d"
+    },
+    {
+      "label": "after",
+      "command": [
+        "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/counter-correction/k13",
+        "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B81/lower/allowed214.tsv",
+        "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/counter-correction/k13-positive-full-family.txt",
+        "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/counter-correction/after.witness"
+      ],
+      "returncode": 0,
+      "final_counts": [
+        1,
+        0,
+        497355,
+        7,
+        7,
+        3682
+      ],
+      "stdout_sha256": "7f4638ebff9655250c7343676c16728976ccf3931aa7d2384f78b5e93710df61"
+    }
+  ]
+}

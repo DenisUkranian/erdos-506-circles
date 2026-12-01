@@ -1,0 +1,39 @@
+RECORD {"command": ["g++", "-O3", "-std=c++17", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/inherited_v57/verify_n13_B80_local_frontier.cpp", "-o", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80-census/local-census"], "kind": "log", "name": "compile-local-census", "original_path": "results/B80-census/compile-local-census.log", "returncode": 0, "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80-census/local-census"], "kind": "log", "name": "local-census", "original_path": "results/B80-census/local-census.log", "returncode": 0, "sha256": "b564392593491f1094375ec3fb258c0291e3e2d716d88d6457127fd6f429e086"}
+B=79 aggregate=24 exact_local_survivors=13
+(36,30,13,0)
+(38,27,14,0)
+(40,24,15,0)
+(42,21,16,0)
+(44,18,17,0)
+(46,15,18,0)
+(48,12,19,0)
+(50,9,20,0)
+(38,32,6,3)
+(40,29,7,3)
+(42,26,8,3)
+(44,23,9,3)
+(46,20,10,3)
+B=80 aggregate=24 exact_local_survivors=14
+(34,38,6,2)
+(36,35,7,2)
+(38,32,8,2)
+(40,29,9,2)
+(42,26,10,2)
+(44,23,11,2)
+(46,20,12,2)
+(48,17,13,2)
+(50,14,14,2)
+(52,11,15,2)
+(54,8,16,2)
+(46,25,4,5)
+(48,22,5,5)
+(50,19,6,5)
+B=80 exact-local rows=14 certified terminals=4 unresolved frontier rows=10
+
+RECORD {"command": ["python3", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/inherited_v57/verify_n13_five_six_blocks_impossible.py"], "kind": "log", "name": "five-six-blocks", "original_path": "results/B80-census/five-six-blocks.log", "returncode": 0, "sha256": "4b9c4762211e6a375264e55605b3b39900e025d949ca5d6079656b8eee45099c"}
+minimum point-pair count=21
+maximum allowed by pairwise block intersections=20
+five six-point generalized-circle blocks on 13 points: IMPOSSIBLE
+

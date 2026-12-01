@@ -29,3 +29,31 @@ the coefficientwise slack for a $j$-point line factors as
 \]
 This is the weighted Langer--Melchior certificate used in the global range and in the $n=16$ boundary case.  Simplicial-arrangement classifications and pseudoline inequalities are used only in explicitly identified finite branches \cite{cuntz2012,shnurnikov2016}.
 
+\paragraph{Restoring the centre.}
+Write $d_s(p)$ for the number of size-$s$ generalized-circle blocks through
+$p$, and $r_s(p)$ for the number of those blocks that are lines. The
+Melchior slack of the inverted set is
+\[
+ \sigma_p=d_3(p)-\sum_{s\ge5}(s-4)d_s(p)-3\ge0.
+\]
+Restore $p$ to this inverted set. Each rich radial line gains one point,
+decreasing its Melchior weight by one; each ordinary radial direction
+creates a two-point line, increasing that weight by one. The directions
+partition the other $n-1$ points. Consequently the restored slack is
+\begin{equation}\label{eq:restored-slack}
+ \kappa_p=(n-1)+\sigma_p-\sum_{s\ge3}s r_s(p)\ge0.
+\end{equation}
+Both configurations are noncollinear: a collinear inverted set would put
+the original set on a single generalized circle through $p$.
+If $K=\sum_p\sigma_p$, summing \cref{eq:restored-slack} gives
+\begin{equation}\label{eq:restored-global}
+ \sum_p\kappa_p=n(n-1)+K-\sum_{s\ge3}s^2\ell_s.
+\end{equation}
+In particular, under $q\le q_0$ and $B=\sum_s b_s$,
+\begin{equation}\label{eq:restored-U}
+ U=n(n-1)+K-9(B-q_0)\ge0,
+\end{equation}
+since the number of rich lines is $B-q\ge B-q_0$.
+This is a direct geometric identity, not an assumption obtained from a
+retained local candidate list.
+

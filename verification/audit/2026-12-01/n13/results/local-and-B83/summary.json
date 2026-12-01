@@ -1,0 +1,13 @@
+{
+  "status": "PASSED",
+  "fresh": true,
+  "cached_results_used": false,
+  "B83": "PASSED",
+  "local41_rooted_jobs": 1560,
+  "local41_NO": 1560,
+  "local41_timeouts": 0,
+  "original_summary_sha256": "9b01e7c26b2fe18892bd6614def3ca60d8c4017e85bf248255bce94befda3265",
+  "full_summary_in_evidence_archive": "results/local-and-B83/summary.json",
+  "commands": "../../SOURCE_COMMAND_MANIFEST.json",
+  "combined_log": "../../logs/local-and-B83.log"
+}

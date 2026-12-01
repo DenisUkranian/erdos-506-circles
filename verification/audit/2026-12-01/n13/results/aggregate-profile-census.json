@@ -1,0 +1,259 @@
+{
+  "status": "PASSED",
+  "expected_profile_sets_matched": true,
+  "local_domain_ledger": {
+    "basic_pair_Melchior_Langer_rows": 264,
+    "Cuntz_removed": [
+      [
+        3,
+        21,
+        0,
+        0
+      ],
+      [
+        5,
+        17,
+        0,
+        1
+      ],
+      [
+        6,
+        14,
+        3,
+        0
+      ],
+      [
+        7,
+        13,
+        0,
+        2
+      ],
+      [
+        9,
+        9,
+        0,
+        3
+      ],
+      [
+        10,
+        6,
+        3,
+        2
+      ],
+      [
+        11,
+        3,
+        6,
+        1
+      ],
+      [
+        12,
+        0,
+        9,
+        0
+      ]
+    ],
+    "after_Cuntz": 256,
+    "Shnurnikov_removed": [
+      [
+        15,
+        1,
+        3,
+        3
+      ]
+    ],
+    "after_Shnurnikov": 255,
+    "rooted_exclusions": 41,
+    "allowed": 214,
+    "disjoint_exact_partition": true,
+    "excluded41_sha256": "271b95d4aca56080c2f40c1370dcf37363b93a542ac20cdaae8bddb18ab11b83",
+    "Shnurnikov_primary_statement": "arXiv:1203.1296v1, Theorem 3, printed page 11; DOI 10.1007/s00454-015-9744-4 abstract",
+    "Shnurnikov_applicability": "The dual 12-line arrangement has maximum concurrency at most 5; hence t12=t11=t10=0. The nontriviality and high-pencil exclusions hold.",
+    "Shnurnikov_substitution": "(t2,t3,t4,t5)=(d3,d4,d5,d6); 2d3+3d4>=16+d5+5d6; (15,1,3,3) violates 33>=34."
+  },
+  "scope": "Aggregate integer compositions of 13 rows from allowed214; conditional on that local domain",
+  "source_sha256": "77e324db8c6fa407805b83e3e25ce02acc97a32f1de63654afa3ac6e81b648fa",
+  "table": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B81/lower/allowed214.tsv",
+  "table_sha256": "d57dea2fbae28776abeb2c492890d57b9c97b110d27b0ca22511884e84cb92cb",
+  "table_rows": 214,
+  "candidate_domain": "All nonnegative (b3,b4,b5,b6) with T=286, B in {81,82}, b6<=4; no other global filters",
+  "profile_order": [
+    "b3",
+    "b4",
+    "b5",
+    "b6"
+  ],
+  "candidate_counts": {
+    "81": 36,
+    "82": 40
+  },
+  "survivors": {
+    "81": [
+      [
+        32,
+        41,
+        7,
+        1
+      ],
+      [
+        34,
+        38,
+        8,
+        1
+      ],
+      [
+        36,
+        35,
+        9,
+        1
+      ],
+      [
+        38,
+        32,
+        10,
+        1
+      ],
+      [
+        40,
+        29,
+        11,
+        1
+      ],
+      [
+        42,
+        26,
+        12,
+        1
+      ],
+      [
+        44,
+        23,
+        13,
+        1
+      ]
+    ],
+    "82": [
+      [
+        34,
+        38,
+        10,
+        0
+      ],
+      [
+        36,
+        35,
+        11,
+        0
+      ],
+      [
+        38,
+        32,
+        12,
+        0
+      ],
+      [
+        40,
+        29,
+        13,
+        0
+      ],
+      [
+        40,
+        34,
+        5,
+        3
+      ],
+      [
+        42,
+        26,
+        14,
+        0
+      ],
+      [
+        42,
+        31,
+        6,
+        3
+      ],
+      [
+        44,
+        23,
+        15,
+        0
+      ],
+      [
+        44,
+        28,
+        7,
+        3
+      ],
+      [
+        46,
+        20,
+        16,
+        0
+      ],
+      [
+        48,
+        17,
+        17,
+        0
+      ]
+    ]
+  },
+  "layers": [
+    {
+      "points": 1,
+      "degree56_states": 19
+    },
+    {
+      "points": 2,
+      "degree56_states": 60
+    },
+    {
+      "points": 3,
+      "degree56_states": 124
+    },
+    {
+      "points": 4,
+      "degree56_states": 211
+    },
+    {
+      "points": 5,
+      "degree56_states": 321
+    },
+    {
+      "points": 6,
+      "degree56_states": 454
+    },
+    {
+      "points": 7,
+      "degree56_states": 610
+    },
+    {
+      "points": 8,
+      "degree56_states": 789
+    },
+    {
+      "points": 9,
+      "degree56_states": 979
+    },
+    {
+      "points": 10,
+      "degree56_states": 1165
+    },
+    {
+      "points": 11,
+      "degree56_states": 1347
+    },
+    {
+      "points": 12,
+      "degree56_states": 1525
+    },
+    {
+      "points": 13,
+      "degree56_states": 1700
+    }
+  ],
+  "seconds": 0.44830048699986946
+}

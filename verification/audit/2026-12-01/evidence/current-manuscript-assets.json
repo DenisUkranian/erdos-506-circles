@@ -1,0 +1,49 @@
+{
+  "status": "PASSED",
+  "date": "2026-12-01",
+  "assets": [
+    {
+      "name": "arxiv-source.zip",
+      "bytes": 26997,
+      "sha256": "4449851887a9a24a2de9d4a1d782184a599f6c952c5d322725dcb6ccd1b89141"
+    },
+    {
+      "name": "erdos506_computational_supplement.pdf",
+      "bytes": 289794,
+      "sha256": "3846d68d821993f150e02931ece4f0f28c68e48d6fa5e4fbf9362574fe69a31a"
+    },
+    {
+      "name": "erdos506_preprint.pdf",
+      "bytes": 402276,
+      "sha256": "8ef94d90c387f2317afa5cd8f958a0371081e6ca828a0282cff3f9fe60375c7d"
+    },
+    {
+      "name": "supplement-source.zip",
+      "bytes": 12070,
+      "sha256": "766ac50b0dea8e882bcd4cfe56957fb2b739671bbb8be1307024b3de706478b4"
+    }
+  ],
+  "source_archive_commands": [
+    [
+      "python3",
+      "tools/make_deterministic_zip.py",
+      "--base",
+      "paper",
+      "--output",
+      "/workspace/scratch/29bd2341b9b2/reaudit506/repo/publication/2026-12-01/arxiv-source.zip",
+      "paper/main.tex",
+      "paper/main-sections",
+      "paper/references.bib"
+    ],
+    [
+      "python3",
+      "tools/make_deterministic_zip.py",
+      "--base",
+      "paper",
+      "--output",
+      "/workspace/scratch/29bd2341b9b2/reaudit506/repo/publication/2026-12-01/supplement-source.zip",
+      "paper/supplement.tex"
+    ]
+  ],
+  "frozen_release_overwritten": false
+}

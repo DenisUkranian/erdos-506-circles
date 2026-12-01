@@ -1,0 +1,8 @@
+{
+  "archive": "root-evidence.zip",
+  "bytes": 97434,
+  "sha256": "d51d1b087f4f24ee0b93296c4362bce9340c3a335fe5ec359d08f8c3f3137f82",
+  "files": 77,
+  "scope": "Fresh root checks, complete new arithmetic/Lean run, document QA, release downloads, separately completed optional external Lean replay, and an injected n10 checker-failure/trace-retention control",
+  "n10_retention_control": "Actual small native solve followed by an intentionally failing checker; no mathematical certificate is counted. The preserved 13,103,025-byte trace is not included; its hash and retention checks are recorded."
+}

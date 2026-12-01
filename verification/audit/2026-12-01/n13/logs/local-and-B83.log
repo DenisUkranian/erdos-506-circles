@@ -1,0 +1,87 @@
+RECORD {"command": ["bash", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B83/run_reaudit_serial.sh"], "kind": "log", "name": "B83-fresh", "original_path": "results/local-and-B83/B83-fresh.log", "returncode": 0, "sha256": "ea916269df6e4e595ad73203c207283bc14d524aa62b57b200d34d0919033293"}
+nodes=15565063 leaves=3496 unique_labeled=96 duplicates=3400 dead=8144138 timed=0 sec=11.3152
+HYPERGRAPH_ISOMORPHISM_CERTIFICATES=PASSED labeled=96 unrooted_classes=1
+REFERENCE_TO_ALGEBRAIC_CANONICAL=PASSED degrees=5,5,5,5,5,5,5,5,5,6,6,6,6
+PROJECTIVE_PARAMETERIZATION_DETERMINANTS=PASSED
+POLYNOMIAL_IDENTITY=PASSED
+ALGEBRAIC_OBSTRUCTION=PASSED contradiction=w_nonzero_and_w_zero
+LINE_COUNT_REDUCTION=PASSED
+L>=24: [(6, 24, 0, 0, 0, 24), (3, 25, 0, 0, 0, 25)]
+L>=23: [(6, 22, 1, 0, 0, 23), (9, 23, 0, 0, 0, 23), (6, 24, 0, 0, 0, 24), (3, 25, 0, 0, 0, 25)]
+FRESH_ROOTED_ALLOWABLE_REPLAY=PASSED L24=19NO L25=4NO B83mixed=44NO B83alltriple=3YES+21NO
+ERDOS506_N13_B83_COMPLETE=PASSED
+
+RECORD {"command": ["g++", "-O3", "-std=c++17", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/local63/root_allowable.cpp", "-o", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/local63/root_allowable"], "kind": "log", "name": "local63-compile", "original_path": "results/local-and-B83/local63-compile.log", "returncode": 0, "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+
+RECORD {"command": ["python3", "-u", "run_root_classification.py", "600", "1"], "kind": "log", "name": "local63-fresh", "original_path": "results/local-and-B83/local63-fresh.log", "returncode": 0, "sha256": "5b9ecae47125dbceaf541e5f3afa6ccc073b7ccaefdd827cf64084d4ac31c443"}
+jobs 1560
+done 25 yes 0 no 25 to 0
+done 50 yes 0 no 50 to 0
+done 75 yes 0 no 75 to 0
+done 100 yes 0 no 100 to 0
+done 125 yes 0 no 125 to 0
+done 150 yes 0 no 150 to 0
+done 175 yes 0 no 175 to 0
+done 200 yes 0 no 200 to 0
+done 225 yes 0 no 225 to 0
+done 250 yes 0 no 250 to 0
+done 275 yes 0 no 275 to 0
+done 300 yes 0 no 300 to 0
+done 325 yes 0 no 325 to 0
+done 350 yes 0 no 350 to 0
+done 375 yes 0 no 375 to 0
+done 400 yes 0 no 400 to 0
+done 425 yes 0 no 425 to 0
+done 450 yes 0 no 450 to 0
+done 475 yes 0 no 475 to 0
+done 500 yes 0 no 500 to 0
+done 525 yes 0 no 525 to 0
+done 550 yes 0 no 550 to 0
+done 575 yes 0 no 575 to 0
+done 600 yes 0 no 600 to 0
+done 625 yes 0 no 625 to 0
+done 650 yes 0 no 650 to 0
+done 675 yes 0 no 675 to 0
+done 700 yes 0 no 700 to 0
+done 725 yes 0 no 725 to 0
+done 750 yes 0 no 750 to 0
+done 775 yes 0 no 775 to 0
+done 800 yes 0 no 800 to 0
+done 825 yes 0 no 825 to 0
+done 850 yes 0 no 850 to 0
+done 875 yes 0 no 875 to 0
+done 900 yes 0 no 900 to 0
+done 925 yes 0 no 925 to 0
+done 950 yes 0 no 950 to 0
+done 975 yes 0 no 975 to 0
+done 1000 yes 0 no 1000 to 0
+done 1025 yes 0 no 1025 to 0
+done 1050 yes 0 no 1050 to 0
+done 1075 yes 0 no 1075 to 0
+done 1100 yes 0 no 1100 to 0
+done 1125 yes 0 no 1125 to 0
+done 1150 yes 0 no 1150 to 0
+done 1175 yes 0 no 1175 to 0
+done 1200 yes 0 no 1200 to 0
+done 1225 yes 0 no 1225 to 0
+done 1250 yes 0 no 1250 to 0
+done 1275 yes 0 no 1275 to 0
+done 1300 yes 0 no 1300 to 0
+done 1325 yes 0 no 1325 to 0
+done 1350 yes 0 no 1350 to 0
+done 1375 yes 0 no 1375 to 0
+done 1400 yes 0 no 1400 to 0
+done 1425 yes 0 no 1425 to 0
+done 1450 yes 0 no 1450 to 0
+done 1475 yes 0 no 1475 to 0
+done 1500 yes 0 no 1500 to 0
+done 1525 yes 0 no 1525 to 0
+done 1550 yes 0 no 1550 to 0
+FINAL jobs 1560 yes 0 no 1560 to 0
+
+RECORD {"command": ["python3", "verify_root_classification.py", "root_classification_progress.json", "n13_local_impossible_41.tsv"], "kind": "log", "name": "local63-independent-aggregation", "original_path": "results/local-and-B83/local63-independent-aggregation.log", "returncode": 0, "sha256": "e4a0ae6e1cecd02df35116f42f4cf0aed755c67c5f8d56de9ebb3e52e02384c4"}
+ROOT_CLASSIFICATION_ROWS 41
+TOTAL_INSTANCES 1560
+PARTIAL_ROOT_ROWS 0
+ERDOS506_LOCAL_41_ROOT_CLASSIFICATION=PASSED
+

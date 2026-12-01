@@ -1,0 +1,328 @@
+RECORD {"command": ["python3", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/scripts/check_inherited_linkage.py"], "kind": "log", "name": "input-linkage", "original_path": "results/B80-inherited/input-linkage.log", "returncode": 0, "sha256": "98cd5cb59d8336b7e2ef8a881c2c874f8f91f2f6370bd7e69fba6cfe6bb66203"}
+B80_INHERITED_INPUT_LINKAGE=PASSED rows=135
+
+RECORD {"command": ["g++", "-O3", "-std=c++17", "-Wall", "-Wextra", "-Werror", "-pedantic", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/inherited_v57/verify_n13_B80_4620122_Cuntz_terminal.cpp", "-o", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80-inherited/k12"], "kind": "log", "name": "compile-k12", "original_path": "results/B80-inherited/compile-k12.log", "returncode": 0, "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80-inherited/k12"], "kind": "log", "name": "k12", "original_path": "results/B80-inherited/k12.log", "returncode": 0, "sha256": "cbde15d0d244d20599141652fdb736ecd7f12d963c968b4c78a7576d4129ba7b"}
+unconstrained regression: candidates=393 nodes=323180 survivor=verified
+inactive=2 common=6:2, candidates=294 nodes=980 leaves=0 found=0
+inactive=2 common=6:3, candidates=294 nodes=836 leaves=0 found=0
+inactive=2 common=6:4, candidates=294 nodes=836 leaves=0 found=0
+inactive=2 common=6:5, candidates=294 nodes=836 leaves=0 found=0
+inactive=2 common=6:10, candidates=315 nodes=4879 leaves=0 found=0
+inactive=2 common=6:11, candidates=315 nodes=5383 leaves=0 found=0
+inactive=2 common=6:12, candidates=315 nodes=6175 leaves=0 found=0
+inactive=6 common=2:6, candidates=294 nodes=980 leaves=0 found=0
+inactive=6 common=2:7, candidates=294 nodes=836 leaves=0 found=0
+inactive=6 common=2:8, candidates=294 nodes=836 leaves=0 found=0
+inactive=6 common=2:9, candidates=294 nodes=836 leaves=0 found=0
+inactive=6 common=2:10, candidates=315 nodes=5419 leaves=0 found=0
+inactive=6 common=2:11, candidates=315 nodes=6175 leaves=0 found=0
+inactive=6 common=2:12, candidates=315 nodes=6175 leaves=0 found=0
+inactive=10 common=2:6,6:2, candidates=196 nodes=1133 leaves=0 found=0
+inactive=10 common=2:6,6:3, candidates=205 nodes=11 leaves=0 found=0
+inactive=10 common=2:6,6:4, candidates=205 nodes=11 leaves=0 found=0
+inactive=10 common=2:6,6:5, candidates=205 nodes=11 leaves=0 found=0
+inactive=10 common=2:6,6:10, candidates=220 nodes=15 leaves=0 found=0
+inactive=10 common=2:6,6:11, candidates=220 nodes=15 leaves=0 found=0
+inactive=10 common=2:6,6:12, candidates=220 nodes=15 leaves=0 found=0
+inactive=10 common=2:7,6:2, candidates=205 nodes=11 leaves=0 found=0
+inactive=10 common=2:7,6:3, candidates=232 nodes=222 leaves=0 found=0
+inactive=10 common=2:7,6:4, candidates=232 nodes=222 leaves=0 found=0
+inactive=10 common=2:7,6:5, candidates=232 nodes=222 leaves=0 found=0
+inactive=10 common=2:7,6:10, candidates=243 nodes=374 leaves=0 found=0
+inactive=10 common=2:7,6:11, candidates=243 nodes=374 leaves=0 found=0
+inactive=10 common=2:7,6:12, candidates=243 nodes=374 leaves=0 found=0
+inactive=10 common=2:8,6:2, candidates=205 nodes=11 leaves=0 found=0
+inactive=10 common=2:8,6:3, candidates=232 nodes=222 leaves=0 found=0
+inactive=10 common=2:8,6:4, candidates=232 nodes=222 leaves=0 found=0
+inactive=10 common=2:8,6:5, candidates=232 nodes=222 leaves=0 found=0
+inactive=10 common=2:8,6:10, candidates=243 nodes=374 leaves=0 found=0
+inactive=10 common=2:8,6:11, candidates=243 nodes=374 leaves=0 found=0
+inactive=10 common=2:8,6:12, candidates=243 nodes=374 leaves=0 found=0
+inactive=10 common=2:9,6:2, candidates=205 nodes=11 leaves=0 found=0
+inactive=10 common=2:9,6:3, candidates=232 nodes=222 leaves=0 found=0
+inactive=10 common=2:9,6:4, candidates=232 nodes=222 leaves=0 found=0
+inactive=10 common=2:9,6:5, candidates=232 nodes=222 leaves=0 found=0
+inactive=10 common=2:9,6:10, candidates=243 nodes=374 leaves=0 found=0
+inactive=10 common=2:9,6:11, candidates=243 nodes=374 leaves=0 found=0
+inactive=10 common=2:9,6:12, candidates=243 nodes=374 leaves=0 found=0
+inactive=10 common=2:10,6:2, candidates=220 nodes=15 leaves=0 found=0
+inactive=10 common=2:10,6:3, candidates=243 nodes=374 leaves=0 found=0
+inactive=10 common=2:10,6:4, candidates=243 nodes=374 leaves=0 found=0
+inactive=10 common=2:10,6:5, candidates=243 nodes=374 leaves=0 found=0
+inactive=10 common=2:10,6:10, candidates=264 nodes=5800 leaves=0 found=0
+inactive=10 common=2:10,6:11, candidates=253 nodes=504 leaves=0 found=0
+inactive=10 common=2:10,6:12, candidates=253 nodes=660 leaves=0 found=0
+inactive=10 common=2:11,6:2, candidates=220 nodes=15 leaves=0 found=0
+inactive=10 common=2:11,6:3, candidates=243 nodes=374 leaves=0 found=0
+inactive=10 common=2:11,6:4, candidates=243 nodes=374 leaves=0 found=0
+inactive=10 common=2:11,6:5, candidates=243 nodes=374 leaves=0 found=0
+inactive=10 common=2:11,6:10, candidates=253 nodes=1056 leaves=0 found=0
+inactive=10 common=2:11,6:11, candidates=264 nodes=3430 leaves=0 found=0
+inactive=10 common=2:11,6:12, candidates=253 nodes=468 leaves=0 found=0
+inactive=10 common=2:12,6:2, candidates=220 nodes=15 leaves=0 found=0
+inactive=10 common=2:12,6:3, candidates=243 nodes=374 leaves=0 found=0
+inactive=10 common=2:12,6:4, candidates=243 nodes=374 leaves=0 found=0
+inactive=10 common=2:12,6:5, candidates=243 nodes=374 leaves=0 found=0
+inactive=10 common=2:12,6:10, candidates=253 nodes=1056 leaves=0 found=0
+inactive=10 common=2:12,6:11, candidates=253 nodes=468 leaves=0 found=0
+inactive=10 common=2:12,6:12, candidates=264 nodes=2554 leaves=0 found=0
+inactive=11 common=2:6,6:2, candidates=196 nodes=1205 leaves=0 found=0
+inactive=11 common=2:6,6:3, candidates=205 nodes=11 leaves=0 found=0
+inactive=11 common=2:6,6:4, candidates=205 nodes=11 leaves=0 found=0
+inactive=11 common=2:6,6:5, candidates=205 nodes=11 leaves=0 found=0
+inactive=11 common=2:6,6:10, candidates=220 nodes=15 leaves=0 found=0
+inactive=11 common=2:6,6:11, candidates=220 nodes=15 leaves=0 found=0
+inactive=11 common=2:6,6:12, candidates=220 nodes=15 leaves=0 found=0
+inactive=11 common=2:7,6:2, candidates=205 nodes=11 leaves=0 found=0
+inactive=11 common=2:7,6:3, candidates=232 nodes=250 leaves=0 found=0
+inactive=11 common=2:7,6:4, candidates=232 nodes=250 leaves=0 found=0
+inactive=11 common=2:7,6:5, candidates=232 nodes=250 leaves=0 found=0
+inactive=11 common=2:7,6:10, candidates=243 nodes=374 leaves=0 found=0
+inactive=11 common=2:7,6:11, candidates=243 nodes=374 leaves=0 found=0
+inactive=11 common=2:7,6:12, candidates=243 nodes=374 leaves=0 found=0
+inactive=11 common=2:8,6:2, candidates=205 nodes=11 leaves=0 found=0
+inactive=11 common=2:8,6:3, candidates=232 nodes=250 leaves=0 found=0
+inactive=11 common=2:8,6:4, candidates=232 nodes=250 leaves=0 found=0
+inactive=11 common=2:8,6:5, candidates=232 nodes=250 leaves=0 found=0
+inactive=11 common=2:8,6:10, candidates=243 nodes=374 leaves=0 found=0
+inactive=11 common=2:8,6:11, candidates=243 nodes=374 leaves=0 found=0
+inactive=11 common=2:8,6:12, candidates=243 nodes=374 leaves=0 found=0
+inactive=11 common=2:9,6:2, candidates=205 nodes=11 leaves=0 found=0
+inactive=11 common=2:9,6:3, candidates=232 nodes=250 leaves=0 found=0
+inactive=11 common=2:9,6:4, candidates=232 nodes=250 leaves=0 found=0
+inactive=11 common=2:9,6:5, candidates=232 nodes=250 leaves=0 found=0
+inactive=11 common=2:9,6:10, candidates=243 nodes=374 leaves=0 found=0
+inactive=11 common=2:9,6:11, candidates=243 nodes=374 leaves=0 found=0
+inactive=11 common=2:9,6:12, candidates=243 nodes=374 leaves=0 found=0
+inactive=11 common=2:10,6:2, candidates=220 nodes=15 leaves=0 found=0
+inactive=11 common=2:10,6:3, candidates=243 nodes=374 leaves=0 found=0
+inactive=11 common=2:10,6:4, candidates=243 nodes=374 leaves=0 found=0
+inactive=11 common=2:10,6:5, candidates=243 nodes=374 leaves=0 found=0
+inactive=11 common=2:10,6:10, candidates=264 nodes=3610 leaves=0 found=0
+inactive=11 common=2:10,6:11, candidates=253 nodes=1056 leaves=0 found=0
+inactive=11 common=2:10,6:12, candidates=253 nodes=660 leaves=0 found=0
+inactive=11 common=2:11,6:2, candidates=220 nodes=15 leaves=0 found=0
+inactive=11 common=2:11,6:3, candidates=243 nodes=374 leaves=0 found=0
+inactive=11 common=2:11,6:4, candidates=243 nodes=374 leaves=0 found=0
+inactive=11 common=2:11,6:5, candidates=243 nodes=374 leaves=0 found=0
+inactive=11 common=2:11,6:10, candidates=253 nodes=372 leaves=0 found=0
+inactive=11 common=2:11,6:11, candidates=264 nodes=6088 leaves=0 found=0
+inactive=11 common=2:11,6:12, candidates=253 nodes=660 leaves=0 found=0
+inactive=11 common=2:12,6:2, candidates=220 nodes=15 leaves=0 found=0
+inactive=11 common=2:12,6:3, candidates=243 nodes=374 leaves=0 found=0
+inactive=11 common=2:12,6:4, candidates=243 nodes=374 leaves=0 found=0
+inactive=11 common=2:12,6:5, candidates=243 nodes=374 leaves=0 found=0
+inactive=11 common=2:12,6:10, candidates=253 nodes=648 leaves=0 found=0
+inactive=11 common=2:12,6:11, candidates=253 nodes=1056 leaves=0 found=0
+inactive=11 common=2:12,6:12, candidates=264 nodes=3094 leaves=0 found=0
+inactive=12 common=2:6,6:2, candidates=196 nodes=1205 leaves=0 found=0
+inactive=12 common=2:6,6:3, candidates=205 nodes=11 leaves=0 found=0
+inactive=12 common=2:6,6:4, candidates=205 nodes=11 leaves=0 found=0
+inactive=12 common=2:6,6:5, candidates=205 nodes=11 leaves=0 found=0
+inactive=12 common=2:6,6:10, candidates=220 nodes=15 leaves=0 found=0
+inactive=12 common=2:6,6:11, candidates=220 nodes=15 leaves=0 found=0
+inactive=12 common=2:6,6:12, candidates=220 nodes=15 leaves=0 found=0
+inactive=12 common=2:7,6:2, candidates=205 nodes=11 leaves=0 found=0
+inactive=12 common=2:7,6:3, candidates=232 nodes=286 leaves=0 found=0
+inactive=12 common=2:7,6:4, candidates=232 nodes=286 leaves=0 found=0
+inactive=12 common=2:7,6:5, candidates=232 nodes=286 leaves=0 found=0
+inactive=12 common=2:7,6:10, candidates=243 nodes=374 leaves=0 found=0
+inactive=12 common=2:7,6:11, candidates=243 nodes=374 leaves=0 found=0
+inactive=12 common=2:7,6:12, candidates=243 nodes=374 leaves=0 found=0
+inactive=12 common=2:8,6:2, candidates=205 nodes=11 leaves=0 found=0
+inactive=12 common=2:8,6:3, candidates=232 nodes=286 leaves=0 found=0
+inactive=12 common=2:8,6:4, candidates=232 nodes=286 leaves=0 found=0
+inactive=12 common=2:8,6:5, candidates=232 nodes=286 leaves=0 found=0
+inactive=12 common=2:8,6:10, candidates=243 nodes=374 leaves=0 found=0
+inactive=12 common=2:8,6:11, candidates=243 nodes=374 leaves=0 found=0
+inactive=12 common=2:8,6:12, candidates=243 nodes=374 leaves=0 found=0
+inactive=12 common=2:9,6:2, candidates=205 nodes=11 leaves=0 found=0
+inactive=12 common=2:9,6:3, candidates=232 nodes=286 leaves=0 found=0
+inactive=12 common=2:9,6:4, candidates=232 nodes=286 leaves=0 found=0
+inactive=12 common=2:9,6:5, candidates=232 nodes=286 leaves=0 found=0
+inactive=12 common=2:9,6:10, candidates=243 nodes=374 leaves=0 found=0
+inactive=12 common=2:9,6:11, candidates=243 nodes=374 leaves=0 found=0
+inactive=12 common=2:9,6:12, candidates=243 nodes=374 leaves=0 found=0
+inactive=12 common=2:10,6:2, candidates=220 nodes=15 leaves=0 found=0
+inactive=12 common=2:10,6:3, candidates=243 nodes=374 leaves=0 found=0
+inactive=12 common=2:10,6:4, candidates=243 nodes=374 leaves=0 found=0
+inactive=12 common=2:10,6:5, candidates=243 nodes=374 leaves=0 found=0
+inactive=12 common=2:10,6:10, candidates=264 nodes=2524 leaves=0 found=0
+inactive=12 common=2:10,6:11, candidates=253 nodes=660 leaves=0 found=0
+inactive=12 common=2:10,6:12, candidates=253 nodes=1056 leaves=0 found=0
+inactive=12 common=2:11,6:2, candidates=220 nodes=15 leaves=0 found=0
+inactive=12 common=2:11,6:3, candidates=243 nodes=374 leaves=0 found=0
+inactive=12 common=2:11,6:4, candidates=243 nodes=374 leaves=0 found=0
+inactive=12 common=2:11,6:5, candidates=243 nodes=374 leaves=0 found=0
+inactive=12 common=2:11,6:10, candidates=253 nodes=660 leaves=0 found=0
+inactive=12 common=2:11,6:11, candidates=264 nodes=2590 leaves=0 found=0
+inactive=12 common=2:11,6:12, candidates=253 nodes=1056 leaves=0 found=0
+inactive=12 common=2:12,6:2, candidates=220 nodes=15 leaves=0 found=0
+inactive=12 common=2:12,6:3, candidates=243 nodes=374 leaves=0 found=0
+inactive=12 common=2:12,6:4, candidates=243 nodes=374 leaves=0 found=0
+inactive=12 common=2:12,6:5, candidates=243 nodes=374 leaves=0 found=0
+inactive=12 common=2:12,6:10, candidates=253 nodes=372 leaves=0 found=0
+inactive=12 common=2:12,6:11, candidates=253 nodes=660 leaves=0 found=0
+inactive=12 common=2:12,6:12, candidates=264 nodes=6166 leaves=0 found=0
+cases=161 total_nodes=121195 total_leaves=0
+profile (46,20,12,2): Cuntz terminal PASSED
+
+RECORD {"command": ["python3", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/inherited_v57/verify_n13_B80_two6_grouped_farkas.py", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/inherited_v57/n13_B80_two6_grouped_farkas.json"], "kind": "log", "name": "rational-farkas", "original_path": "results/B80-inherited/rational-farkas.log", "returncode": 0, "sha256": "8b444f3e6eb59fb07d50ae96cc556f31ecac0f18fbd71f9b66c572cf6c35f0b5"}
+k=13 intersection=0 vectors=5216 certificates=2 exact_file=0 needed_after_certificates=0
+k=13 intersection=1 vectors=16151 certificates=11 exact_file=3 needed_after_certificates=3
+k=13 intersection=2 vectors=22156 certificates=88 exact_file=126 needed_after_certificates=118
+k=14 intersection=0 vectors=1360 certificates=1 exact_file=0 needed_after_certificates=0
+k=14 intersection=1 vectors=3715 certificates=3 exact_file=0 needed_after_certificates=0
+k=14 intersection=2 vectors=4676 certificates=44 exact_file=6 needed_after_certificates=4
+k=15 intersection=0 vectors=191 certificates=1 exact_file=0 needed_after_certificates=0
+k=15 intersection=1 vectors=463 certificates=3 exact_file=0 needed_after_certificates=0
+k=15 intersection=2 vectors=498 certificates=14 exact_file=0 needed_after_certificates=0
+k=16 intersection=0 vectors=7 certificates=1 exact_file=0 needed_after_certificates=0
+k=16 intersection=1 vectors=15 certificates=2 exact_file=0 needed_after_certificates=0
+k=16 intersection=2 vectors=18 certificates=3 exact_file=0 needed_after_certificates=0
+degree_orbits=54466 certificates=173 exact_residuals=135
+all exact rational grouped Farkas certificates verified
+
+RECORD {"command": ["g++", "-O3", "-std=c++17", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/inherited_v57/verify_n13_B80_two6_exact.cpp", "-o", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80-inherited/exact"], "kind": "log", "name": "compile-exact", "original_path": "results/B80-inherited/compile-exact.log", "returncode": 0, "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80-inherited/exact", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/inherited_v57/n13_B80_two6_exact_cases.tsv"], "kind": "log", "name": "exact-135", "original_path": "results/B80-inherited/exact-135.log", "returncode": 0, "sha256": "e72b8c1ad671c78bfd34d50d112dbd22c1d4030db68d681b400e862bf885967b"}
+case=1 k=13 intersection=1 nodes=76913 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=2 k=13 intersection=1 nodes=89117 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=3 k=13 intersection=1 nodes=73157 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=4 k=13 intersection=2 nodes=297233 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=5 k=13 intersection=2 nodes=304511 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=6 k=13 intersection=2 nodes=300419 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=7 k=13 intersection=2 nodes=5175825 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=8 k=13 intersection=2 nodes=3202061 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=9 k=13 intersection=2 nodes=5196325 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=10 k=13 intersection=2 nodes=3082077 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=11 k=13 intersection=2 nodes=3743459 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=12 k=13 intersection=2 nodes=1425527 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=13 k=13 intersection=2 nodes=1404695 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=14 k=13 intersection=2 nodes=1263131 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=15 k=13 intersection=2 nodes=1255427 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=16 k=13 intersection=2 nodes=1300001 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=17 k=13 intersection=2 nodes=5182706 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=18 k=13 intersection=2 nodes=4502853 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=19 k=13 intersection=2 nodes=3743459 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=20 k=13 intersection=2 nodes=3690107 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=21 k=13 intersection=2 nodes=3716891 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=22 k=13 intersection=2 nodes=3623891 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=23 k=13 intersection=2 nodes=3586427 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=24 k=13 intersection=2 nodes=3565283 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=25 k=13 intersection=2 nodes=3525419 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=26 k=13 intersection=2 nodes=3573131 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=27 k=13 intersection=2 nodes=3539561 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=28 k=13 intersection=2 nodes=3493535 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=29 k=13 intersection=2 nodes=3500837 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=30 k=13 intersection=2 nodes=5393759 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=31 k=13 intersection=2 nodes=5373203 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=32 k=13 intersection=2 nodes=5327255 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=33 k=13 intersection=2 nodes=5231039 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=34 k=13 intersection=2 nodes=5615507 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=35 k=13 intersection=2 nodes=5329715 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=36 k=13 intersection=2 nodes=5622419 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=37 k=13 intersection=2 nodes=5496523 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=38 k=13 intersection=2 nodes=5891783 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=39 k=13 intersection=2 nodes=5319903 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=40 k=13 intersection=2 nodes=5596579 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=41 k=13 intersection=2 nodes=5595271 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=42 k=13 intersection=2 nodes=5867775 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=43 k=13 intersection=2 nodes=5705711 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=44 k=13 intersection=2 nodes=5554989 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=45 k=13 intersection=2 nodes=5802987 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=46 k=13 intersection=2 nodes=5823819 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=47 k=13 intersection=2 nodes=5892551 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=48 k=13 intersection=2 nodes=5746303 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=49 k=13 intersection=2 nodes=6045563 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=50 k=13 intersection=2 nodes=6109807 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=51 k=13 intersection=2 nodes=6110351 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=52 k=13 intersection=2 nodes=5948599 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=53 k=13 intersection=2 nodes=6103325 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=54 k=13 intersection=2 nodes=6009547 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=55 k=13 intersection=2 nodes=5928011 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=56 k=13 intersection=2 nodes=6041855 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=57 k=13 intersection=2 nodes=6603223 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=58 k=13 intersection=2 nodes=5799735 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=59 k=13 intersection=2 nodes=5992847 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=60 k=13 intersection=2 nodes=5907943 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=61 k=13 intersection=2 nodes=6110351 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=62 k=13 intersection=2 nodes=5739399 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=63 k=13 intersection=2 nodes=6126547 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=64 k=13 intersection=2 nodes=5908771 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=65 k=13 intersection=2 nodes=5373203 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=66 k=13 intersection=2 nodes=6233651 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=67 k=13 intersection=2 nodes=5928011 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=68 k=13 intersection=2 nodes=5507375 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=69 k=13 intersection=2 nodes=5982659 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=70 k=13 intersection=2 nodes=5723099 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=71 k=13 intersection=2 nodes=6041855 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=72 k=13 intersection=2 nodes=5666003 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=73 k=13 intersection=2 nodes=6059555 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=74 k=13 intersection=2 nodes=5947199 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=75 k=13 intersection=2 nodes=6055811 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=76 k=13 intersection=2 nodes=5449403 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=77 k=13 intersection=2 nodes=5438459 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=78 k=13 intersection=2 nodes=5057195 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=79 k=13 intersection=2 nodes=5485163 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=80 k=13 intersection=2 nodes=5777219 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=81 k=13 intersection=2 nodes=5694395 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=82 k=13 intersection=2 nodes=5320283 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=83 k=13 intersection=2 nodes=5708747 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=84 k=13 intersection=2 nodes=5723651 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=85 k=13 intersection=2 nodes=6096275 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=86 k=13 intersection=2 nodes=6101795 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=87 k=13 intersection=2 nodes=5592827 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=88 k=13 intersection=2 nodes=5618891 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=89 k=13 intersection=2 nodes=6163859 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=90 k=13 intersection=2 nodes=5709899 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=91 k=13 intersection=2 nodes=6046019 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=92 k=13 intersection=2 nodes=5549675 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=93 k=13 intersection=2 nodes=6244523 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=94 k=13 intersection=2 nodes=6110051 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=95 k=13 intersection=2 nodes=5608331 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=96 k=13 intersection=2 nodes=6055223 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=97 k=13 intersection=2 nodes=5545079 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=98 k=13 intersection=2 nodes=5799731 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=99 k=13 intersection=2 nodes=5758151 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=100 k=13 intersection=2 nodes=5819315 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=101 k=13 intersection=2 nodes=5807915 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=102 k=13 intersection=2 nodes=1485533 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=103 k=13 intersection=2 nodes=1604087 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=104 k=13 intersection=2 nodes=1601483 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=105 k=13 intersection=2 nodes=1588943 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=106 k=13 intersection=2 nodes=1675277 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=107 k=13 intersection=2 nodes=1672961 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=108 k=13 intersection=2 nodes=1782023 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=109 k=13 intersection=2 nodes=1776151 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=110 k=13 intersection=2 nodes=1641723 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=111 k=13 intersection=2 nodes=1835189 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=112 k=13 intersection=2 nodes=1604087 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=113 k=13 intersection=2 nodes=1647767 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=114 k=13 intersection=2 nodes=1744727 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=115 k=13 intersection=2 nodes=1740437 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=116 k=13 intersection=2 nodes=1832735 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=117 k=13 intersection=2 nodes=1855427 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=118 k=13 intersection=2 nodes=1858283 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=119 k=13 intersection=2 nodes=1875179 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=120 k=13 intersection=2 nodes=1836947 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=121 k=13 intersection=2 nodes=1913435 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=122 k=13 intersection=2 nodes=1975343 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=123 k=13 intersection=2 nodes=1604087 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=124 k=13 intersection=2 nodes=1858283 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=125 k=13 intersection=2 nodes=549947 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=126 k=13 intersection=2 nodes=490331 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=127 k=13 intersection=2 nodes=548987 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=128 k=13 intersection=2 nodes=618059 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=129 k=13 intersection=2 nodes=780827 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=130 k=14 intersection=2 nodes=1067 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=131 k=14 intersection=2 nodes=2910881 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=132 k=14 intersection=2 nodes=4140107 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=133 k=14 intersection=2 nodes=4145963 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=134 k=14 intersection=2 nodes=1296443 five_solutions=0 four_tests=0 four_nodes=0 impossible
+case=135 k=14 intersection=2 nodes=199595 five_solutions=0 four_tests=0 four_nodes=0 impossible
+exact_cases=135 total_nodes=549599752 full_survivors=0
+B=80 two-6 exact residual search: PASSED
+

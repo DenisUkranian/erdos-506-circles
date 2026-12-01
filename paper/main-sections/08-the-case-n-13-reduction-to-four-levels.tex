@@ -1,13 +1,85 @@
-\section{The case $n=13$: reduction to four levels}
+\section{The case $n=13$: an independent restored-centre proof}
 
-Assume for contradiction that $q\le60$.  The inherited finite proof gives a maximum generalized-circle block size at most six and excludes every profile with $B\le79$.  Hence
-\begin{equation}\label{eq:Bge80}
- B\ge80.
+Assume $q\le60$. The carrier-pair bound for carrier sizes
+$7,8,9,10,11,12$ gives respectively $64,81,105,106,96,61$, so every
+generalized-circle block has size at most six. Hence
+\begin{equation}\label{eq:n13triples}
+ b_3+4b_4+10b_5+20b_6=\binom{13}{3}=286.
 \end{equation}
+Moreover $b_6\le4$. Five six-blocks would give thirty incidences on
+thirteen points. The sum of pairwise degree moments is at least $21$
+by integer convexity, but at most $2\binom52=20$ because distinct
+blocks intersect in at most two points.
 
-The $B=83$ package independently proves that no admissible 13-point line structure has $L\ge24$.  Thus $L\le23$, and the contradiction assumption gives
-\begin{equation}\label{eq:B83bound}
- B=q+L\le83.
+\paragraph{Local inputs.}
+Invert at $p$. The twelve inverted points are noncollinear and have at
+most five collinear. Let $d_s=d_s(p)$ and set
+\[
+ \sigma=d_3-d_5-2d_6-3,\qquad
+ \lambda=2d_3+3d_4+4d_5+5d_6-60.
+\]
+Melchior and Langer give $\sigma,\lambda\ge0$. When $\sigma=0$,
+the dual twelve-line arrangement is simplicial. Cuntz's complete
+classification \cite{cuntz2012} leaves, under the maximum multiplicity
+five, exactly
+\[
+ (d_3,d_4,d_5,d_6)=(8,10,3,1)\quad\hbox{or}\quad(9,7,6,0).
+\]
+The other non-near-pencil row has multiplicity six, and a near-pencil
+has multiplicity eleven. Both displayed rows have $\lambda=3$.
+Since $\sigma+\lambda=3(d_3+d_4+d_5+d_6-21)$, every point satisfies
+\begin{equation}\label{eq:n13local-slacks}
+ \sigma+\lambda\ge3,\qquad d_6\ge2\ \Longrightarrow\ \sigma\ge1.
 \end{equation}
-It remains to eliminate the four levels $B=80,81,82,83$.
+These are the only classification consequences used here.
+
+\paragraph{Global reduction.}
+Put $K=\sum_p\sigma_p$, $A=\sum_p\lambda_p$. Then
+\begin{align*}
+ K&=3b_3-5b_5-12b_6-39\ge0,\\
+ A&=6b_3+12b_4+20b_5+30b_6-780\ge0,\\
+ K+A&\ge39,\qquad U=156+K-9(B-60)\ge0,
+\end{align*}
+where the last inequality is \cref{eq:restored-U}.
+Write $k=b_5$ and $h=b_6$, with $0\le h\le4$. Eliminating $b_3,b_4$
+using \cref{eq:n13triples} gives
+\begin{align*}
+ K&=4B-325+k+4h\ge0,\\
+ K+A&=8B-533-3k-10h\ge39,\\
+ U&=371-5B+k+4h\ge0.
+\end{align*}
+Three times the first inequality plus the second gives
+$20B+2h\ge1547$, hence $B\ge77$. The last two give
+$7B\le541+2h\le549$, hence $B\le78$.
+If $B=77$, the lower bound forces $h=4$, contradicting
+$B+h\equiv1\pmod3$ from \cref{eq:n13triples}. Thus $B=78$.
+The upper bound and the same congruence give $h=4$, and then $3\le k\le4$.
+The only profiles are
+\[
+ (b_3,b_4,b_5,b_6)=(36,35,3,4),\ (38,32,4,4),
+\]
+with $K=6,7$, respectively.
+
+\paragraph{The final contradiction.}
+Let $a_j$ count points on exactly $j$ of the four six-blocks. Then
+\[
+ \sum_{j=0}^4a_j=13,\qquad \sum_{j=0}^4ja_j=24,\qquad
+ I=\sum_{j=0}^4\binom j2a_j\le12.
+\]
+Eliminating $a_1,a_2$ gives $I=11+a_0+a_3+3a_4$. Thus $a_4=0$,
+$a_0+a_3\le1$, and the possible degree histograms are
+\[
+ (0,2,11,0,0),\quad(1,0,12,0,0),\quad(0,3,9,1,0).
+\]
+At least ten points therefore have $d_6\ge2$, so
+\cref{eq:n13local-slacks} gives $K\ge10$, contradicting $K=6$ or $7$.
+Hence $q\ge61$. Six antipodal pairs on a circle and its centre attain
+$1+\binom{12}{2}-6=61$, proving $f(13)=61$.
+
+\paragraph{Relationship to the retained computations.}
+This argument uses no old $B\le79$ computation, 214-row local table,
+twelve-point theorem, or external all-$n$ formalization. The following
+four level sections preserve the historical $B=80,81,82,83$ computational
+analyses as separate checks. Their exact fresh execution coverage is
+recorded in the audit; they are not prerequisites of the proof above.
 

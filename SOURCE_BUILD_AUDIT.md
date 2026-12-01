@@ -1,5 +1,32 @@
 # Clean source-build audit
 
+## Current source revision — 1 December 2026
+
+The current manuscript and supplement were rebuilt after the independent
+finite-case repairs. Their reviewed files are in
+[publication/2026-12-01/](publication/2026-12-01/README.md), with the existing
+manuscript titles and standard filenames preserved.
+
+| Asset | Pages | Bytes | SHA-256 |
+|---|---:|---:|---|
+| `erdos506_preprint.pdf` | 13 | 402,276 | `8ef94d90c387f2317afa5cd8f958a0371081e6ca828a0282cff3f9fe60375c7d` |
+| `erdos506_computational_supplement.pdf` | 11 | 289,794 | `3846d68d821993f150e02931ece4f0f28c68e48d6fa5e4fbf9362574fe69a31a` |
+
+Both documents completed three passes with exit code zero using pdfTeX 1.40.26
+(TeX Live 2025/dev/Debian). All 24 pages were rendered and visually checked;
+the final changed pages were checked again. No clipping, overlapping text,
+overfull boxes, undefined references or LaTeX errors were observed. The main
+document retains 17 mathematical-bookmark notices and two underfull bibliography
+warnings; the supplement has no warnings.
+
+The source, format, engine, PDF and rendered-page hashes, final build commands
+and logs are preserved in the [dated audit](verification/audit/2026-12-01/README.md).
+The deterministic current source ZIPs have new checksums, listed beside these
+files. The public `v1.0.3` source ZIPs were separately reconstructed from commit
+`ca4b7c301ff0c5daa46d18bb07afc858c3fad533` and matched their historical checksums.
+
+## Frozen release build — 30 November 2026
+
 The corrected manuscript and computational supplement were rebuilt on 30 November 2026, after the archive checksum was frozen. Existing titles and filenames are unchanged.
 
 | Asset | Pages | Bytes | SHA-256 |

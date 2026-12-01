@@ -1,0 +1,13 @@
+{
+  "status": "PASSED",
+  "fresh": true,
+  "k12_cases": 161,
+  "rational_degree_orbits": 54466,
+  "exact_residual_cases": 135,
+  "exact_nodes": 549599752,
+  "full_survivors": 0,
+  "original_summary_sha256": "dc56b37acacdcbd230b1a0d797e0f97aff27a5f23d3ba9c65a621ec36e24ab99",
+  "full_summary_in_evidence_archive": "results/B80-inherited/summary.json",
+  "commands": "../../SOURCE_COMMAND_MANIFEST.json",
+  "combined_log": "../../logs/B80-inherited.log"
+}

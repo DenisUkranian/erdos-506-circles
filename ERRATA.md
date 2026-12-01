@@ -2,6 +2,17 @@
 
 Date: 30 November 2026. Corrected version: `v1.0.3`.
 
+**Follow-up, 1 December 2026:** the full formalization recently imported into
+`formalization/` has been removed, restoring the preceding repository structure.
+The historical error record, corrected `n=12` proof, earlier individual checks
+and optional external replay wrappers remain. A new
+[audit addendum](verification/audit/2026-12-01/README.md) records additional
+eleven-point proof-coverage gaps, defective lower-level input handling, and
+their reviewed replacements. Independent
+[restored-centre arguments](verification/independent/README.md) now establish
+`n=13,14,15` without relying on Wrona's all-`n` theorem. The account below
+describes the frozen `v1.0.3` correction; its release bytes are unchanged.
+
 The audit of the `v1.0.2` verification archive found two substantive errors in
 its proof path for `n=12`, and further substantive errors in its `n=14`
 computational certificate. The old programs' successful completion did not
@@ -164,8 +175,9 @@ The fresh critical replay used Python ZIP extraction, which dropped the
 executable modes needed by nested `n=10` shell runners. It now uses the same
 mode-preserving extraction as the canonical full replay.
 
-The archive’s assertion-based proof and packaging entry points reject optimized `-O`
-execution so that required integrity assertions cannot be silently disabled.
+The corrected outer proof and packaging entry points reject optimized `-O`
+execution. Required assertions must remain enabled throughout a replay; some
+archived inner helpers rely on assertions without checking `__debug__` themselves.
 
 ## 6. Formal verification and its scope
 

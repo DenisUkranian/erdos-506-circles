@@ -1,5 +1,22 @@
 # Publication status
 
+## Fresh checks and later source revision — 1 December 2026
+
+All nine public `v1.0.3` assets were independently downloaded into the fresh
+audit workspace and matched their published lengths and SHA-256 values. ZIP
+integrity checks also passed. This successful consumer-download check is later
+than the blocked workspace attempt recorded below; the earlier record remains
+as a dated event.
+
+The [current manuscript files](publication/2026-12-01/README.md) include the
+independent finite-case repairs from the [new audit](verification/audit/2026-12-01/README.md).
+They have their own checksums and do not overwrite any release asset. The
+historical publication receipt below continues to describe the frozen release,
+not the later source changes. No new release, arXiv submission or journal
+acceptance is asserted by this source update.
+
+## Release publication — 30 November 2026
+
 **Release [v1.0.3](https://github.com/DenisUkranian/erdos-506-circles/releases/tag/v1.0.3) was published successfully on 30 November 2026.** It is public, not a draft or prerelease, and is the Latest release.
 
 - Release ID: `463827634`.

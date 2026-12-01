@@ -1,0 +1,22 @@
+--- before/k12_64.cpp
++++ after/k12_64.cpp
+@@ -23,7 +23,7 @@
+   return false;
+  }
+  bool run(vector<M>const&T,vector<M>const&must,int need){
+-  target=need; if(need<=0)return true; vector<M>V;for(M t:T){bool g=1;for(M m:must)if(pc(t&m)>1){g=0;break;}if(g)V.push_back(t);} if((int)V.size()<need)return false;
++  target=need; nodes=0; if(need<=0)return true; vector<M>V;for(M t:T){bool g=1;for(M m:must)if(pc(t&m)>1){g=0;break;}if(g)V.push_back(t);} if((int)V.size()<need)return false;
+   int n=V.size(); if(n>63){cerr<<"too many triples\n";exit(70);}A.assign(n,0);for(int i=0;i<n;i++)for(int j=0;j<i;j++)if(pc(V[i]&V[j])<=1){A[i]|=1ULL<<j;A[j]|=1ULL<<i;}return dfs(n==64?~0ULL:((1ULL<<n)-1),0);
+  }
+ };
+--- before/k13.cpp
++++ after/k13.cpp
+@@ -23,7 +23,7 @@
+   return false;
+  }
+  bool run(vector<M>const&T,vector<M>const&must,int need){
+-  target=need; if(need<=0)return true; vector<M>V;for(M t:T){bool g=1;for(M m:must)if(pc(t&m)>1){g=0;break;}if(g)V.push_back(t);} if((int)V.size()<need)return false;
++  target=need; nodes=0; if(need<=0)return true; vector<M>V;for(M t:T){bool g=1;for(M m:must)if(pc(t&m)>1){g=0;break;}if(g)V.push_back(t);} if((int)V.size()<need)return false;
+   int n=V.size(); if(n>63){cerr<<"too many triples\n";exit(70);}A.assign(n,0);for(int i=0;i<n;i++)for(int j=0;j<i;j++)if(pc(V[i]&V[j])<=1){A[i]|=1ULL<<j;A[j]|=1ULL<<i;}return dfs(n==64?~0ULL:((1ULL<<n)-1),0);
+  }
+ };

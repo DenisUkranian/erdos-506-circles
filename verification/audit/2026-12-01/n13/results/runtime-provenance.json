@@ -1,0 +1,11 @@
+{
+  "timestamp_utc": "2026-12-01T13:54:49Z",
+  "python": "3.12.14",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "audit_policy": {
+    "archive_results_are_comparison_only": true,
+    "mathematical_engine_sources_modified": false,
+    "max_concurrent_heavy_processes": 4
+  }
+}

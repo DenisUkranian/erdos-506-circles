@@ -1,0 +1,274 @@
+{
+  "status": "PASSED",
+  "date_utc": "2026-12-01",
+  "source_files_unchanged": 111,
+  "B80": {
+    "branches": 695,
+    "tasks": 63,
+    "nodes5": 5829152493,
+    "inherited_k12_cases": 161,
+    "rational_degree_orbits": 54466,
+    "exact_residual_cases": 135,
+    "exact_residual_nodes": 549599752,
+    "survivors": 0
+  },
+  "B81": {
+    "raw_degree_vectors": 1901,
+    "canonical_degree_vectors": 804,
+    "arithmetic_negative_slack_exclusions": 336,
+    "actual_generation_cases": 468,
+    "generation_nodes": 620824015,
+    "five_systems": 49595,
+    "terminal_totals": {
+      "9": {
+        "systems": 384,
+        "survivors": 0,
+        "nodes": 4923172,
+        "full": 0,
+        "line_tests": 0,
+        "line_nodes": 0
+      },
+      "10": {
+        "systems": 35326,
+        "survivors": 0,
+        "nodes": 88418919,
+        "full": 0,
+        "line_tests": 0,
+        "line_nodes": 0
+      },
+      "11": {
+        "systems": 13418,
+        "survivors": 0,
+        "nodes": 653619,
+        "full": 0,
+        "line_tests": 0,
+        "line_nodes": 0
+      },
+      "12": {
+        "systems": 295,
+        "survivors": 0,
+        "nodes": 579192,
+        "full": 0,
+        "line_tests": 0,
+        "line_nodes": 0
+      },
+      "13": {
+        "systems": 172,
+        "survivors": 0,
+        "nodes": 2961456,
+        "full": 42,
+        "line_tests": 42,
+        "line_nodes": 6665206
+      }
+    },
+    "line21_survivors": 0,
+    "legacy_line_nodes_inflated": true
+  },
+  "B82": {
+    "pure_cases": 419,
+    "pure_unique_families": 6,
+    "full_four_families": 7104,
+    "line22_survivors": 0,
+    "mixed_degree_cases": 4741,
+    "mixed_nodes5": 55347648
+  },
+  "B83": {
+    "enumeration_nodes": 15565063,
+    "labeled_systems": 96,
+    "rooted": "L24=19NO; L25=4NO; mixed=44NO; alltriple=3YES+21NO",
+    "final_algebraic_obstruction": "PASSED"
+  },
+  "local63": {
+    "instances": 1560,
+    "NO": 1560,
+    "YES": 0,
+    "timeouts": 0
+  },
+  "local_domain_ledger": {
+    "basic_pair_Melchior_Langer_rows": 264,
+    "Cuntz_removed": [
+      [
+        3,
+        21,
+        0,
+        0
+      ],
+      [
+        5,
+        17,
+        0,
+        1
+      ],
+      [
+        6,
+        14,
+        3,
+        0
+      ],
+      [
+        7,
+        13,
+        0,
+        2
+      ],
+      [
+        9,
+        9,
+        0,
+        3
+      ],
+      [
+        10,
+        6,
+        3,
+        2
+      ],
+      [
+        11,
+        3,
+        6,
+        1
+      ],
+      [
+        12,
+        0,
+        9,
+        0
+      ]
+    ],
+    "after_Cuntz": 256,
+    "Shnurnikov_removed": [
+      [
+        15,
+        1,
+        3,
+        3
+      ]
+    ],
+    "after_Shnurnikov": 255,
+    "rooted_exclusions": 41,
+    "allowed": 214,
+    "disjoint_exact_partition": true,
+    "excluded41_sha256": "271b95d4aca56080c2f40c1370dcf37363b93a542ac20cdaae8bddb18ab11b83",
+    "Shnurnikov_primary_statement": "arXiv:1203.1296v1, Theorem 3, printed page 11; DOI 10.1007/s00454-015-9744-4 abstract",
+    "Shnurnikov_applicability": "The dual 12-line arrangement has maximum concurrency at most 5; hence t12=t11=t10=0. The nontriviality and high-pencil exclusions hold.",
+    "Shnurnikov_substitution": "(t2,t3,t4,t5)=(d3,d4,d5,d6); 2d3+3d4>=16+d5+5d6; (15,1,3,3) violates 33>=34."
+  },
+  "aggregate_profiles": {
+    "raw_counts": {
+      "81": 36,
+      "82": 40
+    },
+    "survivor_counts": {
+      "81": 7,
+      "82": 11
+    }
+  },
+  "operational_patch_tests": {
+    "status": "PASSED",
+    "positive_engine_comparisons": 4,
+    "negative_terminal_cases": 52,
+    "legacy_zero_input_success_reproduced": true,
+    "synthetic_positive_output_contract": "one accepted exit-2 case and four malformed-output rejections",
+    "stdout_write_failure_checked": true,
+    "modified_original_source_rejected": true,
+    "fresh_lower_k9_cases": 61,
+    "fresh_lower_k9_arithmetic_exclusions": 49,
+    "fresh_lower_k9_engine_runs": 12,
+    "fresh_lower_k9_systems": 384,
+    "stale_json_reused": false
+  },
+  "counter_only_correction": {
+    "status": "PASSED",
+    "search_logic_changed": false,
+    "correction": "Reset Clique21.nodes at the start of each independent run query",
+    "retained_positive_system_index": 163,
+    "fixture_sha256": "2ccfd45b283c6a6283541a5f1f1c91f4c0b317b809eb84b82ccf140223030bc7",
+    "sources": [
+      {
+        "name": "k12_64",
+        "before_sha256": "98e5b0a46ad8d2d5669edfaba912d9073ff0a0d593df4d98fd0cf5bca712055b",
+        "after_sha256": "022402196c3cdcbc5d65c64aad351538a61ec9bc08219b3f78125861827ead56",
+        "compile_command": [
+          "g++",
+          "-O3",
+          "-std=c++20",
+          "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/counter-correction/k12_64.cpp",
+          "-o",
+          "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/counter-correction/k12_64"
+        ],
+        "compile_returncode": 0
+      },
+      {
+        "name": "k13",
+        "before_sha256": "006b98a97b2047417934205998348eb93bf6fd698b4ee6c647ee48db9daf42a4",
+        "after_sha256": "58793da1396d779f581319823785a8286aefde37cc2d39973b148c5350f65ef3",
+        "compile_command": [
+          "g++",
+          "-O3",
+          "-std=c++20",
+          "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/counter-correction/k13.cpp",
+          "-o",
+          "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/counter-correction/k13"
+        ],
+        "compile_returncode": 0
+      }
+    ],
+    "runs": [
+      {
+        "label": "before",
+        "command": [
+          "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/generated/k13",
+          "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B81/lower/allowed214.tsv",
+          "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/counter-correction/k13-positive-full-family.txt",
+          "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/counter-correction/before.witness"
+        ],
+        "returncode": 0,
+        "final_counts": [
+          1,
+          0,
+          497355,
+          7,
+          7,
+          1108807
+        ],
+        "stdout_sha256": "41686b1891d40030869c7986f28d1ed54b3253375481bd3fe492031357f2ea4d"
+      },
+      {
+        "label": "after",
+        "command": [
+          "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/counter-correction/k13",
+          "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B81/lower/allowed214.tsv",
+          "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/counter-correction/k13-positive-full-family.txt",
+          "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/counter-correction/after.witness"
+        ],
+        "returncode": 0,
+        "final_counts": [
+          1,
+          0,
+          497355,
+          7,
+          7,
+          3682
+        ],
+        "stdout_sha256": "7f4638ebff9655250c7343676c16728976ccf3931aa7d2384f78b5e93710df61"
+      }
+    ]
+  },
+  "B_le_79_historical_terminal_engines": "NOT RERUN; the new restored-centre mathematical route is separate. B79 candidate census only was rerun.",
+  "portable_scripts": 12,
+  "commands_in_manifest": 735,
+  "proof_status": "Computational replay plus independently reviewed mathematics; not a full Lean formalization and not a numeric confidence estimate.",
+  "prepared_input_authentication": {
+    "status": "PASSED",
+    "immutable_files": 3086,
+    "source_table_nested_local_tampering_rejected": 4,
+    "added_source_rejected": true,
+    "genuine_before_and_after_accepted": true,
+    "orchestrator_rejected_before_search": true,
+    "optimized_helpers_rejected": 17,
+    "heavy_searches_repeated": false,
+    "commands": "../../SOURCE_COMMAND_MANIFEST.json",
+    "combined_log": "../../logs/prepared-authentication.log"
+  }
+}

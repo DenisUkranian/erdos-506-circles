@@ -1,0 +1,18 @@
+{
+  "status": "PASSED",
+  "fresh": true,
+  "cached_results_used": false,
+  "pure_cases": 419,
+  "pure_unique_families": 6,
+  "full_four_families": 7104,
+  "line22_survivors": 0,
+  "mixed_degree_cases": 4741,
+  "mixed_nodes5": 55347648,
+  "continuation_seconds": 97.818,
+  "sum_command_seconds": 193.745,
+  "harness_note": "Initial runner misinterpreted completed (before D-histogram filtering) as emitted families. This audit-harness assertion was corrected. All generated families are checked by exact content; mathematical search sources were unchanged. Continuation reused only this same fresh run, not retained archive results.",
+  "original_summary_sha256": "a089fdb3eb98cdceda49c66fb35216079790bc611352e62e80efa5ecf349636e",
+  "full_summary_in_evidence_archive": "results/B82/summary.json",
+  "commands": "../../SOURCE_COMMAND_MANIFEST.json",
+  "combined_log": "../../logs/B82.log"
+}

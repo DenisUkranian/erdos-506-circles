@@ -1,7 +1,19 @@
 \section{Verification architecture}
 
-The release preserves the nested computational archive and adds a pinned
-formal replay.  The principal commands are
+The current repository preserves the nested computational archive, adds
+independent finite-case arguments, and keeps the earlier external formal
+replay as an optional comparison. The new individual checks run with
+\begin{verbatim}
+python3 verification/independent/run_checks.py \
+  --lean /path/to/lean-4.30.0-linux/bin/lean --n11-seven \
+  --output /tmp/erdos506-independent
+\end{verbatim}
+The Python arithmetic checks use the standard library. The optional
+eleven-point rooted check also uses C++17. The small Lean file imports
+only the standard Lean distribution and proves the explicitly stated
+integer consequences; it does not formalize the geometric hypotheses.
+
+The frozen version 1.0.3 archive has the separate principal commands
 \begin{verbatim}
 python3 verify.py
 python3 verify_v102.py
@@ -13,7 +25,7 @@ certificate.  It is not a fresh verification of every mathematical input.
 The historical filename \texttt{verify\_v102.py} remains a compatibility
 entry point for the packaging checks.
 
-The full command first requires the independently developed Lean source at
+That historical full command first requires the independently developed Lean source at
 the exact revision recorded in \texttt{formal/README.md}.  It checks the
 source and dependency pins, applies only the disclosed import changes in an
 isolated worktree, builds the canonical theorem and explicit Euclidean
@@ -33,7 +45,9 @@ Mathlib project.  Computational dependencies are vendored.  The Lean source,
 toolchain and dependencies must be prepared separately; after preparation the
 replay does not need network access.  The source pins, archive and nested
 manifests, exact finite inputs, and axiom audit identify the trust boundary.
-A timeout, crash, missing input or unresolved result is a failure, never an
-impossibility certificate.  Historical source paths and logs remain available
+A timeout, crash, missing input or unresolved result must be treated as a
+failure, never an impossibility certificate. Strict overrides and negative
+controls address the lower-level exceptions found by the fresh audit.
+Historical source paths and logs remain available
 with explicit status notices; their existence is not evidence for the
 corrected theorem.

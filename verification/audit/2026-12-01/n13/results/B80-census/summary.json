@@ -1,0 +1,11 @@
+{
+  "status": "PASSED",
+  "fresh": true,
+  "B80_local_profiles": 14,
+  "B79_scope": "profile census only, not historical terminal closure",
+  "five_six_blocks_impossible": true,
+  "original_summary_sha256": "ae50edb7187bbc39ee63bc86fe2d2759bbbdde6af11389ff3998f3e7f6d91074",
+  "full_summary_in_evidence_archive": "results/B80-census/summary.json",
+  "commands": "../../SOURCE_COMMAND_MANIFEST.json",
+  "combined_log": "../../logs/B80-census.log"
+}

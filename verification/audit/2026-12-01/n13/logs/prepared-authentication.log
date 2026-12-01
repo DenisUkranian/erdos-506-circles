@@ -1,0 +1,354 @@
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/scripts/prepare_fresh_n13.py", "--archive", "/workspace/scratch/29bd2341b9b2/reaudit506/Erdos506.zip", "--workdir", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard"], "expected_success": true, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/prepare.log", "log_sha256": "8761ea30c965daac5d097d2296c92d1743074e479bb2275a965a085e88298469", "name": "prepare", "returncode": 0}
+N13_FRESH_WORKDIR=PREPARED /workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard
+Run: python3 /workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/run_all_fresh.py
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/verify_prepared_inputs.py", "--workdir", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard"], "expected_success": true, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/genuine-before.log", "log_sha256": "8149835d94d5f9b4b217ee9d36b14cc9d7276ede55b56f1574b12e9e347a0714", "name": "genuine-before", "returncode": 0}
+{"authenticated_packages": ["B80", "B81", "B82", "B83"], "immutable_files": 3086, "manifest_sha256": "589808ce1c0c345df740fe1a271c4ce0c076d38da70f1b458647da68f916f872", "status": "PASSED"}
+PREPARED_INPUT_AUTHENTICATION=PASSED
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/verify_prepared_inputs.py", "--workdir", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/tamper-0.log", "log_sha256": "4739a32f9eb79a2ab39dfaeb0973e58431e8be4dd8d3e470240dc6b2b22aa0db", "name": "tamper-0", "returncode": 1}
+PREPARED_INPUT_AUTHENTICATION=FAILED immutable input/source mismatch: {"missing": [], "added": [], "changed": ["fresh/B81/lower/verify_B81_fixed_five_line21_dynamic.cpp"]}
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/verify_prepared_inputs.py", "--workdir", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/tamper-1.log", "log_sha256": "42e47fe9a37dd498990a9b36dfca38d05bc4b140de19b84042cb9adced4b1dd7", "name": "tamper-1", "returncode": 1}
+PREPARED_INPUT_AUTHENTICATION=FAILED immutable input/source mismatch: {"missing": [], "added": [], "changed": ["fresh/B81/lower/allowed214.tsv"]}
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/verify_prepared_inputs.py", "--workdir", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/tamper-2.log", "log_sha256": "24938f66c951f94ed0999ba7555b97a75f256737e06adb8d3832f7857ca9b0f1", "name": "tamper-2", "returncode": 1}
+PREPARED_INPUT_AUTHENTICATION=FAILED immutable input/source mismatch: {"missing": [], "added": [], "changed": ["fresh/B81/nested/Erdos506_N13_B81_K13_CORRECTED_2026-08-21_v69/erdos506_n13_v69/verify_k13_corrected.cpp"]}
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/verify_prepared_inputs.py", "--workdir", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/tamper-3.log", "log_sha256": "9ad8a0aa0d7a7236d8a9e9a1e14f11304c33e16b8668b56bb1adb62119c9bf83", "name": "tamper-3", "returncode": 1}
+PREPARED_INPUT_AUTHENTICATION=FAILED immutable input/source mismatch: {"missing": [], "added": [], "changed": ["fresh/local63/n13_local_allowed_214.tsv"]}
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/verify_prepared_inputs.py", "--workdir", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/added-source.log", "log_sha256": "99eb8b8b8001887cccf9ea6d9468426424f0c018ab8439863ad25eae3a59d3b1", "name": "added-source", "returncode": 1}
+PREPARED_INPUT_AUTHENTICATION=FAILED immutable input/source mismatch: {"missing": [], "added": ["fresh/B81/lower/extra.cpp"], "changed": []}
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/check_b81_b82_aggregate.py", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/fresh/B81/lower/allowed214.tsv", "--excluded41", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/local63/Erdos506_N13_LOCAL_41_COMPLETE_2026-08-20_v63/n13_local_impossible_41.tsv", "--output", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/census.json"], "expected_success": true, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/lightweight-census.log", "log_sha256": "87a027f83fa3cef5500d6825463b0feeb5cb98c4add3a8a2ec6e47460619d997", "name": "lightweight-census", "returncode": 0}
+{
+  "status": "PASSED",
+  "expected_profile_sets_matched": true,
+  "local_domain_ledger": {
+    "basic_pair_Melchior_Langer_rows": 264,
+    "Cuntz_removed": [
+      [
+        3,
+        21,
+        0,
+        0
+      ],
+      [
+        5,
+        17,
+        0,
+        1
+      ],
+      [
+        6,
+        14,
+        3,
+        0
+      ],
+      [
+        7,
+        13,
+        0,
+        2
+      ],
+      [
+        9,
+        9,
+        0,
+        3
+      ],
+      [
+        10,
+        6,
+        3,
+        2
+      ],
+      [
+        11,
+        3,
+        6,
+        1
+      ],
+      [
+        12,
+        0,
+        9,
+        0
+      ]
+    ],
+    "after_Cuntz": 256,
+    "Shnurnikov_removed": [
+      [
+        15,
+        1,
+        3,
+        3
+      ]
+    ],
+    "after_Shnurnikov": 255,
+    "rooted_exclusions": 41,
+    "allowed": 214,
+    "disjoint_exact_partition": true,
+    "excluded41_sha256": "271b95d4aca56080c2f40c1370dcf37363b93a542ac20cdaae8bddb18ab11b83",
+    "Shnurnikov_primary_statement": "arXiv:1203.1296v1, Theorem 3, printed page 11; DOI 10.1007/s00454-015-9744-4 abstract",
+    "Shnurnikov_applicability": "The dual 12-line arrangement has maximum concurrency at most 5; hence t12=t11=t10=0. The nontriviality and high-pencil exclusions hold.",
+    "Shnurnikov_substitution": "(t2,t3,t4,t5)=(d3,d4,d5,d6); 2d3+3d4>=16+d5+5d6; (15,1,3,3) violates 33>=34."
+  },
+  "scope": "Aggregate integer compositions of 13 rows from allowed214; conditional on that local domain",
+  "source_sha256": "77e324db8c6fa407805b83e3e25ce02acc97a32f1de63654afa3ac6e81b648fa",
+  "table": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/fresh/B81/lower/allowed214.tsv",
+  "table_sha256": "d57dea2fbae28776abeb2c492890d57b9c97b110d27b0ca22511884e84cb92cb",
+  "table_rows": 214,
+  "candidate_domain": "All nonnegative (b3,b4,b5,b6) with T=286, B in {81,82}, b6<=4; no other global filters",
+  "profile_order": [
+    "b3",
+    "b4",
+    "b5",
+    "b6"
+  ],
+  "candidate_counts": {
+    "81": 36,
+    "82": 40
+  },
+  "survivors": {
+    "81": [
+      [
+        32,
+        41,
+        7,
+        1
+      ],
+      [
+        34,
+        38,
+        8,
+        1
+      ],
+      [
+        36,
+        35,
+        9,
+        1
+      ],
+      [
+        38,
+        32,
+        10,
+        1
+      ],
+      [
+        40,
+        29,
+        11,
+        1
+      ],
+      [
+        42,
+        26,
+        12,
+        1
+      ],
+      [
+        44,
+        23,
+        13,
+        1
+      ]
+    ],
+    "82": [
+      [
+        34,
+        38,
+        10,
+        0
+      ],
+      [
+        36,
+        35,
+        11,
+        0
+      ],
+      [
+        38,
+        32,
+        12,
+        0
+      ],
+      [
+        40,
+        29,
+        13,
+        0
+      ],
+      [
+        40,
+        34,
+        5,
+        3
+      ],
+      [
+        42,
+        26,
+        14,
+        0
+      ],
+      [
+        42,
+        31,
+        6,
+        3
+      ],
+      [
+        44,
+        23,
+        15,
+        0
+      ],
+      [
+        44,
+        28,
+        7,
+        3
+      ],
+      [
+        46,
+        20,
+        16,
+        0
+      ],
+      [
+        48,
+        17,
+        17,
+        0
+      ]
+    ]
+  },
+  "layers": [
+    {
+      "points": 1,
+      "degree56_states": 19
+    },
+    {
+      "points": 2,
+      "degree56_states": 60
+    },
+    {
+      "points": 3,
+      "degree56_states": 124
+    },
+    {
+      "points": 4,
+      "degree56_states": 211
+    },
+    {
+      "points": 5,
+      "degree56_states": 321
+    },
+    {
+      "points": 6,
+      "degree56_states": 454
+    },
+    {
+      "points": 7,
+      "degree56_states": 610
+    },
+    {
+      "points": 8,
+      "degree56_states": 789
+    },
+    {
+      "points": 9,
+      "degree56_states": 979
+    },
+    {
+      "points": 10,
+      "degree56_states": 1165
+    },
+    {
+      "points": 11,
+      "degree56_states": 1347
+    },
+    {
+      "points": 12,
+      "degree56_states": 1525
+    },
+    {
+      "points": 13,
+      "degree56_states": 1700
+    }
+  ],
+  "seconds": 0.6639424380000492
+}
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/verify_prepared_inputs.py", "--workdir", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard"], "expected_success": true, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/genuine-after-lightweight-stage.log", "log_sha256": "8149835d94d5f9b4b217ee9d36b14cc9d7276ede55b56f1574b12e9e347a0714", "name": "genuine-after-lightweight-stage", "returncode": 0}
+{"authenticated_packages": ["B80", "B81", "B82", "B83"], "immutable_files": 3086, "manifest_sha256": "589808ce1c0c345df740fe1a271c4ce0c076d38da70f1b458647da68f916f872", "status": "PASSED"}
+PREPARED_INPUT_AUTHENTICATION=PASSED
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/run_all_fresh.py"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/orchestrator-rejects-before-search.log", "log_sha256": "f8c662f4318b813de9e6bf412afa7268c425d800b74b4d6c0c1e3790796d3999", "name": "orchestrator-rejects-before-search", "returncode": 1}
+START verify_prepared_inputs
+END verify_prepared_inputs returncode=1
+Traceback (most recent call last):
+  File "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/run_all_fresh.py", line 53, in <module>
+    records = [run("verify_prepared_inputs", label="verify_prepared_inputs-before"),
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/run_all_fresh.py", line 44, in run
+    raise RuntimeError("Replay failed; inspect " + str(path))
+RuntimeError: Replay failed; inspect /workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/verify_prepared_inputs-before.driver.log
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/verify_prepared_inputs.py", "--workdir", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard"], "expected_success": true, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/genuine-final-restored.log", "log_sha256": "8149835d94d5f9b4b217ee9d36b14cc9d7276ede55b56f1574b12e9e347a0714", "name": "genuine-final-restored", "returncode": 0}
+{"authenticated_packages": ["B80", "B81", "B82", "B83"], "immutable_files": 3086, "manifest_sha256": "589808ce1c0c345df740fe1a271c4ce0c076d38da70f1b458647da68f916f872", "status": "PASSED"}
+PREPARED_INPUT_AUTHENTICATION=PASSED
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "-O", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/check_b81_b82_aggregate.py"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/optimized-mode-0.log", "log_sha256": "ab928e3db1629fa63d76e917b7bd9d9537c8f5b2b728e56f6a30a1996257cd48", "name": "optimized-mode-0", "returncode": 1}
+Optimized Python execution is unsupported
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "-O", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/check_inherited_linkage.py"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/optimized-mode-1.log", "log_sha256": "ab928e3db1629fa63d76e917b7bd9d9537c8f5b2b728e56f6a30a1996257cd48", "name": "optimized-mode-1", "returncode": 1}
+Optimized Python execution is unsupported
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "-O", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/prepare_fresh_n13.py"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/optimized-mode-2.log", "log_sha256": "ab928e3db1629fa63d76e917b7bd9d9537c8f5b2b728e56f6a30a1996257cd48", "name": "optimized-mode-2", "returncode": 1}
+Optimized Python execution is unsupported
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "-O", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/regenerate_B81_degrees.py"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/optimized-mode-3.log", "log_sha256": "ab928e3db1629fa63d76e917b7bd9d9537c8f5b2b728e56f6a30a1996257cd48", "name": "optimized-mode-3", "returncode": 1}
+Optimized Python execution is unsupported
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "-O", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/replay_B80.py"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/optimized-mode-4.log", "log_sha256": "ab928e3db1629fa63d76e917b7bd9d9537c8f5b2b728e56f6a30a1996257cd48", "name": "optimized-mode-4", "returncode": 1}
+Optimized Python execution is unsupported
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "-O", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/replay_B80_census.py"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/optimized-mode-5.log", "log_sha256": "ab928e3db1629fa63d76e917b7bd9d9537c8f5b2b728e56f6a30a1996257cd48", "name": "optimized-mode-5", "returncode": 1}
+Optimized Python execution is unsupported
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "-O", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/replay_B80_inherited.py"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/optimized-mode-6.log", "log_sha256": "ab928e3db1629fa63d76e917b7bd9d9537c8f5b2b728e56f6a30a1996257cd48", "name": "optimized-mode-6", "returncode": 1}
+Optimized Python execution is unsupported
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "-O", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/replay_B81_and_B80_inherited.py"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/optimized-mode-7.log", "log_sha256": "ab928e3db1629fa63d76e917b7bd9d9537c8f5b2b728e56f6a30a1996257cd48", "name": "optimized-mode-7", "returncode": 1}
+Optimized Python execution is unsupported
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "-O", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/replay_B82.py"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/optimized-mode-8.log", "log_sha256": "ab928e3db1629fa63d76e917b7bd9d9537c8f5b2b728e56f6a30a1996257cd48", "name": "optimized-mode-8", "returncode": 1}
+Optimized Python execution is unsupported
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "-O", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/replay_local_and_B83.py"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/optimized-mode-9.log", "log_sha256": "ab928e3db1629fa63d76e917b7bd9d9537c8f5b2b728e56f6a30a1996257cd48", "name": "optimized-mode-9", "returncode": 1}
+Optimized Python execution is unsupported
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "-O", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/run_all_fresh.py"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/optimized-mode-10.log", "log_sha256": "ab928e3db1629fa63d76e917b7bd9d9537c8f5b2b728e56f6a30a1996257cd48", "name": "optimized-mode-10", "returncode": 1}
+Optimized Python execution is unsupported
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "-O", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard/scripts/verify_prepared_inputs.py"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/optimized-mode-11.log", "log_sha256": "ab928e3db1629fa63d76e917b7bd9d9537c8f5b2b728e56f6a30a1996257cd48", "name": "optimized-mode-11", "returncode": 1}
+Optimized Python execution is unsupported
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "-O", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/build_fail_closed_b81.py"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/optimized-mode-12.log", "log_sha256": "ab928e3db1629fa63d76e917b7bd9d9537c8f5b2b728e56f6a30a1996257cd48", "name": "optimized-mode-12", "returncode": 1}
+Optimized Python execution is unsupported
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "-O", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/correct_node_counters.py"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/optimized-mode-13.log", "log_sha256": "ab928e3db1629fa63d76e917b7bd9d9537c8f5b2b728e56f6a30a1996257cd48", "name": "optimized-mode-13", "returncode": 1}
+Optimized Python execution is unsupported
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "-O", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/run_lower_enumeration.py"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/optimized-mode-14.log", "log_sha256": "ab928e3db1629fa63d76e917b7bd9d9537c8f5b2b728e56f6a30a1996257cd48", "name": "optimized-mode-14", "returncode": 1}
+Optimized Python execution is unsupported
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "-O", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/test_fail_closed_b81.py"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/optimized-mode-15.log", "log_sha256": "ab928e3db1629fa63d76e917b7bd9d9537c8f5b2b728e56f6a30a1996257cd48", "name": "optimized-mode-15", "returncode": 1}
+Optimized Python execution is unsupported
+
+RECORD {"command": ["/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3", "-O", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/test_prepared_authentication.py"], "expected_success": false, "log": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/prepared-authentication/optimized-mode-16.log", "log_sha256": "ab928e3db1629fa63d76e917b7bd9d9537c8f5b2b728e56f6a30a1996257cd48", "name": "optimized-mode-16", "returncode": 1}
+Optimized Python execution is unsupported
+

@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "scope": "repository wrapper argument forwarding",
+  "fixture": "synthetic ZIP; no solvers or Lean development",
+  "mathematical_verification": false,
+  "cases": [
+    {
+      "case": "relative_cli_spaces",
+      "status": "PASS"
+    },
+    {
+      "case": "absolute_cli_spaces",
+      "status": "PASS"
+    },
+    {
+      "case": "relative_environment_fallback",
+      "status": "PASS"
+    },
+    {
+      "case": "absolute_source_environment_fallback",
+      "status": "PASS"
+    },
+    {
+      "case": "cli_overrides_unused_empty_environment",
+      "status": "PASS"
+    },
+    {
+      "case": "cli_source_with_environment_work_dir",
+      "status": "PASS"
+    },
+    {
+      "case": "lean_source_missing",
+      "status": "PASS"
+    },
+    {
+      "case": "lean_source_empty",
+      "status": "PASS"
+    },
+    {
+      "case": "lean_source_followed_by_option",
+      "status": "PASS"
+    },
+    {
+      "case": "lean_work_dir_missing",
+      "status": "PASS"
+    },
+    {
+      "case": "lean_work_dir_empty",
+      "status": "PASS"
+    },
+    {
+      "case": "lean_work_dir_followed_by_option",
+      "status": "PASS"
+    },
+    {
+      "case": "missing_source_fallback",
+      "status": "PASS"
+    },
+    {
+      "case": "empty_source_fallback",
+      "status": "PASS"
+    },
+    {
+      "case": "empty_work_dir_fallback",
+      "status": "PASS"
+    }
+  ]
+}

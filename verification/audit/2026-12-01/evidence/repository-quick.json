@@ -1,0 +1,15 @@
+{
+  "status": "PASSED",
+  "command": [
+    "bash",
+    "verify_repository.sh"
+  ],
+  "scope": "Corrected v1.0.3 integrity, structural and complete n12 checks; not every finite case or external Lean",
+  "log_sha256": "507a1a0ed6b15245c3d095abbf003af164b0cb84adc6def9590451d7ce45acec",
+  "required_markers": [
+    "ERDOS506_QUICK_AUDIT=PASSED",
+    "ERDOS506_V102_AUDIT=PASSED",
+    "ERDOS506_V103_AUDIT=PASSED",
+    "ERDOS506_REPOSITORY_QUICK=PASSED"
+  ]
+}

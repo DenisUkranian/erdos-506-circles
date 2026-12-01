@@ -1,0 +1,123 @@
+{
+  "status": "PASSED",
+  "scope": "Test-only injected checker exit after an actual small canonical solve; no mathematical certificate is counted.",
+  "mathematical_verification": false,
+  "checks": {
+    "runner_returns_nonzero": true,
+    "all_ten_real_tool_controls_passed": true,
+    "actual_native_solve_completed": true,
+    "injected_checker_exit_seven_recorded": true,
+    "case_and_run_failed": true,
+    "no_lrat_step_fabricated": true,
+    "actual_drat_preserved": true,
+    "no_complete_success_marker": true
+  },
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "-B",
+    "/workspace/scratch/29bd2341b9b2/reaudit506/repo/verification/independent/replay/run_n10_certified.py",
+    "--package",
+    "/workspace/scratch/29bd2341b9b2/reaudit506/finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=10/01_COMPLETE_WORKING_PACKAGE",
+    "--cadical",
+    "/workspace/scratch/29bd2341b9b2/reaudit506/finite-work/cadical-native-src/build/cadical",
+    "--drat-trim",
+    "/workspace/scratch/29bd2341b9b2/reaudit506/root-evidence/n10-failure-retention/faulting-drat-trim.py",
+    "--lrat-check",
+    "/workspace/scratch/29bd2341b9b2/reaudit506/finite-work/drat-trim-src/lrat-check",
+    "--output",
+    "/workspace/scratch/29bd2341b9b2/reaudit506/root-evidence/n10-failure-retention/output",
+    "--jobs",
+    "1",
+    "--seed",
+    "1",
+    "--trim-first",
+    "--case",
+    "AA_n5_1_b4_24"
+  ],
+  "runner_sha256": "0f788fb4e2f866bbf5f4348f1c3f633495f6d37c69bca84aa7b4ba97c3db2def",
+  "wrapper_sha256": "51de15610d902c841a8fdd072adbf2ea8bbff0e5204ab0e996f83417ec982154",
+  "returncode": 1,
+  "preserved_proof_sha256": "b29fffc21edc7f7f86153dbef1fabb1e3867c1149184b75b2c23ddace49200f9",
+  "preserved_proof_bytes": 13103025,
+  "run_log_sha256": "c77a5de7447454fc2a94d5801c989216d260512e510a1996dd528fea3ea903d8",
+  "case_result": {
+    "id": "AA_n5_1_b4_24",
+    "branch": "AA",
+    "name": "n5_1_b4_24",
+    "status": "FAILED",
+    "started_utc": "2026-12-01T15:41:25.436885+00:00",
+    "steps": [
+      {
+        "name": "generate",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "-I",
+          "-B",
+          "/workspace/scratch/29bd2341b9b2/reaudit506/finite-work/base/Erdos506_MASTER_BY_N_2026-08-20_v57_RECOVERY_CHECKPOINT/n=10/01_COMPLETE_WORKING_PACKAGE/generate_erdos506_n10_max5_circle_cnf.py",
+          "/workspace/scratch/29bd2341b9b2/reaudit506/root-evidence/n10-failure-retention/output/AA_n5_1_b4_24/instance.cnf",
+          "--ordinary-pair",
+          "AA",
+          "--num-five-circles",
+          "1",
+          "--num-four-blocks",
+          "24"
+        ],
+        "returncode": 0,
+        "expected_returncode": 0,
+        "required_marker": null,
+        "status": "PASSED",
+        "elapsed_seconds": 2.4319,
+        "log": "AA_n5_1_b4_24/generate.log",
+        "log_sha256": "ab65cc061ca2a2214e53eb5890ea7c3773d77c23be14c6c8d147177ab2bb3d17"
+      },
+      {
+        "name": "solve",
+        "command": [
+          "/workspace/scratch/29bd2341b9b2/reaudit506/finite-work/cadical-native-src/build/cadical",
+          "/workspace/scratch/29bd2341b9b2/reaudit506/root-evidence/n10-failure-retention/output/AA_n5_1_b4_24/instance.cnf",
+          "/workspace/scratch/29bd2341b9b2/reaudit506/root-evidence/n10-failure-retention/output/AA_n5_1_b4_24/proof-work-x3o5j86_/proof.drat",
+          "--seed=1"
+        ],
+        "returncode": 20,
+        "expected_returncode": 20,
+        "required_marker": "s UNSATISFIABLE",
+        "status": "PASSED",
+        "elapsed_seconds": 15.2019,
+        "log": "AA_n5_1_b4_24/solve.log",
+        "log_sha256": "9371ccf9c0964105867f3b921c8ac39bd8fb062e979ebc499e9fd399ee820a2b"
+      },
+      {
+        "name": "drat_trim_core",
+        "command": [
+          "/workspace/scratch/29bd2341b9b2/reaudit506/root-evidence/n10-failure-retention/faulting-drat-trim.py",
+          "/workspace/scratch/29bd2341b9b2/reaudit506/root-evidence/n10-failure-retention/output/AA_n5_1_b4_24/instance.cnf",
+          "/workspace/scratch/29bd2341b9b2/reaudit506/root-evidence/n10-failure-retention/output/AA_n5_1_b4_24/proof-work-x3o5j86_/proof.drat",
+          "-l",
+          "/workspace/scratch/29bd2341b9b2/reaudit506/root-evidence/n10-failure-retention/output/AA_n5_1_b4_24/proof-work-x3o5j86_/core.drat",
+          "-C"
+        ],
+        "returncode": 7,
+        "expected_returncode": 0,
+        "required_marker": "s VERIFIED",
+        "status": "FAILED",
+        "elapsed_seconds": 0.0482,
+        "log": "AA_n5_1_b4_24/drat_trim_core.log",
+        "log_sha256": "659f567d3785039b8e1f6074352e185a0b1b8899758fa239e7474a95bd757554"
+      }
+    ],
+    "cnf_sha256": "8b17f9d34c08c1b700cf4941225e107a4046ab58b2ad4570ee502fd23d19f961",
+    "cnf_bytes": 4641004,
+    "proof_workspace": "AA_n5_1_b4_24/proof-work-x3o5j86_",
+    "drat": {
+      "sha256": "b29fffc21edc7f7f86153dbef1fabb1e3867c1149184b75b2c23ddace49200f9",
+      "bytes": 13103025,
+      "retention": "preserved pending successful certificate checks"
+    },
+    "proof_lock_wait_seconds": 0.0002,
+    "error": "RuntimeError('drat_trim_core failed; no UNSAT conclusion is accepted')",
+    "failed_proof_workspace_preserved": true,
+    "finished_utc": "2026-12-01T15:41:43.235830+00:00",
+    "elapsed_seconds": 17.7983
+  }
+}

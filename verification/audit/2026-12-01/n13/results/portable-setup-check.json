@@ -1,0 +1,61 @@
+{
+  "status": "PASSED",
+  "prepared_workdir": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-portability-auth-guard",
+  "new_workdir_preparation_exercised": true,
+  "all_current_scripts_copied_exactly": true,
+  "script_count": 12,
+  "source_syntax_parsed": true,
+  "immutable_manifest_guard_tested": true,
+  "immutable_files": 3086,
+  "full_orchestrator_scope": "Components executed in main audit; combined fresh orchestrator not rerun. Rejection on a changed source was executed before any search stage.",
+  "scripts": [
+    {
+      "name": "prepare_fresh_n13.py",
+      "sha256": "d49bb7f38548874891d7f7e34440bbcc82dfab1c449677ff6b7537f39e94436b"
+    },
+    {
+      "name": "run_all_fresh.py",
+      "sha256": "876d95af707bdb2ac0b2d377474e1cbddbc0fae7d779b013e9a673f77dbd10db"
+    },
+    {
+      "name": "replay_B80.py",
+      "sha256": "7f884db1fd31bbdc12859bce62ca0f653b22cb6d62537d623fd8c2bc35ae898c"
+    },
+    {
+      "name": "replay_B82.py",
+      "sha256": "489450f1baee63409a4150f616fdc3bdcc0a31183f3f455547f105fe5f3d0c08"
+    },
+    {
+      "name": "regenerate_B81_degrees.py",
+      "sha256": "7717f49b053ed8a29c267ccf516358d7e8af36589b831d3459c1fa84af30b513"
+    },
+    {
+      "name": "replay_B81_and_B80_inherited.py",
+      "sha256": "79a3b431866c460b29c92f0e53bc8b0ea60f51e31967a19242b59cce55cf0646"
+    },
+    {
+      "name": "replay_local_and_B83.py",
+      "sha256": "acaaae9be393248107111826d8a6adf4538fadcf599d2cdac797533151b43d0b"
+    },
+    {
+      "name": "check_inherited_linkage.py",
+      "sha256": "d64e830698200ad850b05a5162008e1a98ac4b119208953119cf7e4d00ab4524"
+    },
+    {
+      "name": "replay_B80_inherited.py",
+      "sha256": "859df4f6dca9a52d7a3b1452362f12e89ea8affe45b357d1175a92a1cd90f582"
+    },
+    {
+      "name": "replay_B80_census.py",
+      "sha256": "b630d50a6536f3e40b687fbf9a6271985968cae0e16984f7942eee41c09d627a"
+    },
+    {
+      "name": "check_b81_b82_aggregate.py",
+      "sha256": "77e324db8c6fa407805b83e3e25ce02acc97a32f1de63654afa3ac6e81b648fa"
+    },
+    {
+      "name": "verify_prepared_inputs.py",
+      "sha256": "b63ff00772d5816f04c326e72366093afa1649207754ac4ffcd7795d975bb78a"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "PASSED",
+  "positive_engine_comparisons": 4,
+  "negative_terminal_cases": 52,
+  "legacy_zero_input_success_reproduced": true,
+  "synthetic_positive_output_contract": "one accepted exit-2 case and four malformed-output rejections",
+  "stdout_write_failure_checked": true,
+  "modified_original_source_rejected": true,
+  "fresh_lower_k9_cases": 61,
+  "fresh_lower_k9_arithmetic_exclusions": 49,
+  "fresh_lower_k9_engine_runs": 12,
+  "fresh_lower_k9_systems": 384,
+  "stale_json_reused": false,
+  "original_summary_sha256": "a4c111f7363c00be9f9f8af2e3a5c70775d48b20e6cee600d33cf60e5baedb9f",
+  "full_summary_in_evidence_archive": "results/patch-validation/summary.json",
+  "commands": "../../SOURCE_COMMAND_MANIFEST.json",
+  "combined_log": "../../logs/patch-validation.log"
+}

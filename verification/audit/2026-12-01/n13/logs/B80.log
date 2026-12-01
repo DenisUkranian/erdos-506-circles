@@ -1,0 +1,886 @@
+RECORD {"command": ["g++", "-O3", "-std=c++17", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/verify_profile_large_exact.cpp", "-o", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver"], "kind": "log", "name": "compile", "original_path": "results/B80/compile.log", "returncode": 0, "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "36", "35", "7", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k7_r0_sym.tsv", "41", "58", "--classify"], "kind": "log", "name": "k7_r0_41_58", "original_path": "results/B80/k7_r0_41_58.log", "returncode": 0, "sha256": "08b6668acbd651a95b8457918810ded22dbb18f681237efd3aa3fb31cf178325"}
+case=41 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=42 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=43 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=44 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=45 nodes5=77 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=46 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=47 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=48 nodes5=5657 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=49 nodes5=1337 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=50 nodes5=677 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=51 nodes5=10877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=52 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=53 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=54 nodes5=77 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=55 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=56 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=57 nodes5=77 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=58 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=18 total_cases=58 nodes5=31326 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "36", "35", "7", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k7_r0_sym.tsv", "1", "20", "--classify"], "kind": "log", "name": "k7_r0_1_20", "original_path": "results/B80/k7_r0_1_20.log", "returncode": 0, "sha256": "96478f77c85047d29341e62a964ea20d0de3d1c6e0c2fb2b05778aa1701de215"}
+case=1 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=2 nodes5=23117 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=3 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=4 nodes5=30677 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=5 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=6 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=7 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=8 nodes5=5657 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=9 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=10 nodes5=18797 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=11 nodes5=27437 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=12 nodes5=27437 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=13 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=14 nodes5=20897 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=15 nodes5=16997 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=16 nodes5=10877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=17 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=18 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=19 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=20 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=20 total_cases=58 nodes5=199930 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "36", "35", "7", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k7_r0_sym.tsv", "21", "40", "--classify"], "kind": "log", "name": "k7_r0_21_40", "original_path": "results/B80/k7_r0_21_40.log", "returncode": 0, "sha256": "47cae715a127bc67a44d5113a30dea6005d22edbde42a066e70d61f652adc8a1"}
+case=21 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=22 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=23 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=24 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=25 nodes5=5657 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=26 nodes5=5657 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=27 nodes5=14477 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=28 nodes5=18857 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=29 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=30 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=31 nodes5=19277 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=32 nodes5=14477 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=33 nodes5=10877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=34 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=35 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=36 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=37 nodes5=14477 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=38 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=39 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=40 nodes5=10877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=20 total_cases=58 nodes5=128440 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "36", "35", "7", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k7_r1_sym.tsv", "21", "40", "--classify"], "kind": "log", "name": "k7_r1_21_40", "original_path": "results/B80/k7_r1_21_40.log", "returncode": 0, "sha256": "4f0871649656ee535f529b706a3803b1d56ca5ba069fbd5125f4f5d4e0c666cf"}
+case=21 nodes5=37457 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=22 nodes5=5318597 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=23 nodes5=2555597 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=24 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=25 nodes5=30371 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=26 nodes5=38177 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=27 nodes5=34577 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=28 nodes5=215477 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=29 nodes5=44177 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=30 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=31 nodes5=2147 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=32 nodes5=1277 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=33 nodes5=1277 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=34 nodes5=1277 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=35 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=36 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=37 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=38 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=39 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=40 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=20 total_cases=40 nodes5=8280624 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "38", "32", "8", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k8_r0_sym.tsv", "1", "20", "--classify"], "kind": "log", "name": "k8_r0_1_20", "original_path": "results/B80/k8_r0_1_20.log", "returncode": 0, "sha256": "e461ee40cd293b145fc3996dde4fbc3bc303789363f9d98cc1dd82729a298124"}
+case=1 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=2 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=3 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=4 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=5 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=6 nodes5=39677 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=7 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=8 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=9 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=10 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=11 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=12 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=13 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=14 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=15 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=16 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=17 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=18 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=19 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=20 nodes5=44537 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=20 total_cases=124 nodes5=116830 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "38", "32", "8", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k8_r0_sym.tsv", "21", "40", "--classify"], "kind": "log", "name": "k8_r0_21_40", "original_path": "results/B80/k8_r0_21_40.log", "returncode": 0, "sha256": "e34f3caa845325028b018873392e0135ea2f83b1a556a90e40d18bb8d208756b"}
+case=21 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=22 nodes5=39677 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=23 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=24 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=25 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=26 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=27 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=28 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=29 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=30 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=31 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=32 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=33 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=34 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=35 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=36 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=37 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=38 nodes5=1337 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=39 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=40 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=20 total_cases=124 nodes5=73630 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "38", "32", "8", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k8_r0_sym.tsv", "41", "60", "--classify"], "kind": "log", "name": "k8_r0_41_60", "original_path": "results/B80/k8_r0_41_60.log", "returncode": 0, "sha256": "ff4579739e35f64ddd38720279953e6b254e550c802e84348541e5c9d3eeabfb"}
+case=41 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=42 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=43 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=44 nodes5=44537 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=45 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=46 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=47 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=48 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=49 nodes5=43457 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=50 nodes5=39677 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=51 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=52 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=53 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=54 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=55 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=56 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=57 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=58 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=59 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=60 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=20 total_cases=124 nodes5=155260 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "38", "32", "8", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k8_r0_sym.tsv", "61", "80", "--classify"], "kind": "log", "name": "k8_r0_61_80", "original_path": "results/B80/k8_r0_61_80.log", "returncode": 0, "sha256": "3277e252e44f019e5b3ea63b3990eef6b542504e986c062fbf401b7d6ffb3a1a"}
+case=61 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=62 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=63 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=64 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=65 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=66 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=67 nodes5=44537 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=68 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=69 nodes5=50477 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=70 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=71 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=72 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=73 nodes5=5657 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=74 nodes5=887 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=75 nodes5=887 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=76 nodes5=43457 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=77 nodes5=39677 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=78 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=79 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=80 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=20 total_cases=124 nodes5=208540 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "38", "32", "8", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k8_r0_sym.tsv", "81", "100", "--classify"], "kind": "log", "name": "k8_r0_81_100", "original_path": "results/B80/k8_r0_81_100.log", "returncode": 0, "sha256": "f744e88b62d28bd74a9193ed2bb5bc64b6d6f036291c59ea95fd9a9d4cdc883e"}
+case=81 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=82 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=83 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=84 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=85 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=86 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=87 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=88 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=89 nodes5=50477 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=90 nodes5=28877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=91 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=92 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=93 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=94 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=95 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=96 nodes5=14477 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=97 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=98 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=99 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=100 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=20 total_cases=124 nodes5=120070 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "38", "32", "8", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k8_r0_sym.tsv", "101", "120", "--classify"], "kind": "log", "name": "k8_r0_101_120", "original_path": "results/B80/k8_r0_101_120.log", "returncode": 0, "sha256": "7ffeeebb9ad931040442cafce99b8d6596993b19e568e80dd95f9a18bc771ebf"}
+case=101 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=102 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=103 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=104 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=105 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=106 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=107 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=108 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=109 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=110 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=111 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=112 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=113 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=114 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=115 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=116 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=117 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=118 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=119 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=120 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=20 total_cases=124 nodes5=29440 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "38", "32", "8", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k8_r0_sym.tsv", "121", "124", "--classify"], "kind": "log", "name": "k8_r0_121_124", "original_path": "results/B80/k8_r0_121_124.log", "returncode": 0, "sha256": "f74b35ef037e3e1320d8a5d9d2a575e2aa2e75eee66c4d29b10ee4b0fa0c5ac3"}
+case=121 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=122 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=123 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=124 nodes5=977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=4 total_cases=124 nodes5=3908 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "36", "35", "7", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k7_r1_sym.tsv", "1", "20", "--classify"], "kind": "log", "name": "k7_r1_1_20", "original_path": "results/B80/k7_r1_1_20.log", "returncode": 0, "sha256": "b1be4c1e5c27b4bba55ba98fa4495753edb7ecd0776c3c139a76ed0c4aa2d8a6"}
+case=1 nodes5=334347 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=2 nodes5=556497 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=3 nodes5=294797 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=4 nodes5=386405 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=5 nodes5=1224293 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=6 nodes5=32777 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=7 nodes5=373433 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=8 nodes5=1520033 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=9 nodes5=126377 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=10 nodes5=5820683 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=11 nodes5=1555655 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=12 nodes5=34691 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=13 nodes5=51713 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=14 nodes5=27320 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=15 nodes5=28637 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=16 nodes5=15247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=17 nodes5=132260 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=18 nodes5=6491405 five_solutions=14976 four_tests=14976 nodes4=17002 result=NO
+case=19 nodes5=1449149 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=20 nodes5=37229 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=20 total_cases=40 nodes5=20492948 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "38", "32", "8", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k8_r1_sym.tsv", "1", "20", "--classify"], "kind": "log", "name": "k8_r1_1_20", "original_path": "results/B80/k8_r1_1_20.log", "returncode": 0, "sha256": "1a169331a75e506f8d2fa486429d0d04c9bbebb07fee0f5dc3ca40512936ef00"}
+case=1 nodes5=2981967 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=2 nodes5=2981967 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=3 nodes5=1856817 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=4 nodes5=17537517 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=5 nodes5=17657037 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=6 nodes5=1639917 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=7 nodes5=2944969 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=8 nodes5=1420925 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=9 nodes5=2909471 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=10 nodes5=2944969 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=11 nodes5=11493662 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=12 nodes5=2944969 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=13 nodes5=3459941 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=14 nodes5=10254404 five_solutions=2160 four_tests=2160 nodes4=2300 result=NO
+case=15 nodes5=4517243 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=16 nodes5=1420925 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=17 nodes5=1752395 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=18 nodes5=2909471 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=19 nodes5=2909759 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=20 nodes5=11493662 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=20 total_cases=102 nodes5=108031987 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "38", "32", "8", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k8_r1_sym.tsv", "21", "40", "--classify"], "kind": "log", "name": "k8_r1_21_40", "original_path": "results/B80/k8_r1_21_40.log", "returncode": 0, "sha256": "268b2f665538721ca98e5a45ef26f8c8c0eea990605a3a3f7db05497856c8401"}
+case=21 nodes5=3006821 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=22 nodes5=1351733 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=23 nodes5=13033613 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=24 nodes5=3559277 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=25 nodes5=20490077 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=26 nodes5=8803895 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=27 nodes5=3459941 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=28 nodes5=2260949 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=29 nodes5=9944984 five_solutions=2160 four_tests=2160 nodes4=2160 result=NO
+case=30 nodes5=10254404 five_solutions=2160 four_tests=2160 nodes4=2160 result=NO
+case=31 nodes5=4448501 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=32 nodes5=3545843 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=33 nodes5=11493662 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=34 nodes5=2118907 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=35 nodes5=1351733 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=36 nodes5=1694165 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=37 nodes5=13033613 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=38 nodes5=3559277 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=39 nodes5=20490077 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=40 nodes5=4214477 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=20 total_cases=102 nodes5=142115949 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "38", "32", "8", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k8_r1_sym.tsv", "61", "80", "--classify"], "kind": "log", "name": "k8_r1_61_80", "original_path": "results/B80/k8_r1_61_80.log", "returncode": 0, "sha256": "ba31f8cb40ad5f81900d356c76f88bc273ec417fa04f7f77df688f246b9c4d20"}
+case=61 nodes5=24537167 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=62 nodes5=3275207 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=63 nodes5=30887 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=64 nodes5=5196707 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=65 nodes5=90977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=66 nodes5=7381547 five_solutions=2160 four_tests=2160 nodes4=2160 result=NO
+case=67 nodes5=12449087 five_solutions=8640 four_tests=8640 nodes4=8640 result=NO
+case=68 nodes5=259907 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=69 nodes5=24539327 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=70 nodes5=3275207 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=71 nodes5=23717 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=72 nodes5=7480277 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=73 nodes5=72977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=74 nodes5=23717 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=75 nodes5=24041 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=76 nodes5=8414381 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=77 nodes5=76577 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=78 nodes5=24041 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=79 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=80 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=20 total_cases=102 nodes5=97175802 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "38", "32", "8", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k8_r1_sym.tsv", "81", "100", "--classify"], "kind": "log", "name": "k8_r1_81_100", "original_path": "results/B80/k8_r1_81_100.log", "returncode": 0, "sha256": "a97adb4ec5957c53347a533cab2d327702b5c0385d15e93acf9e8af1a311e014"}
+case=81 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=82 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=83 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=84 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=85 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=86 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=87 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=88 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=89 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=90 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=91 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=92 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=93 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=94 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=95 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=96 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=97 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=98 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=99 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=100 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=20 total_cases=102 nodes5=540 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "38", "32", "8", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k8_r1_sym.tsv", "101", "102", "--classify"], "kind": "log", "name": "k8_r1_101_102", "original_path": "results/B80/k8_r1_101_102.log", "returncode": 0, "sha256": "e2a70acb0a6b6b81c73a2f2d2bc911b811fa913046ce56216bc25d744d23e30d"}
+case=101 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=102 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=2 total_cases=102 nodes5=54 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "36", "35", "7", "2", "0,1,2,3,4,5;0,1,6,7,8,9", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k7_r2_sym.tsv", "1", "8", "--classify"], "kind": "log", "name": "k7_r2_1_8", "original_path": "results/B80/k7_r2_1_8.log", "returncode": 0, "sha256": "b5cc2cdff6cd275373aa7d404f3fe79186f61588f5d99d89d8e17cd5028f1534"}
+case=1 nodes5=807529 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=2 nodes5=830405 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=3 nodes5=2531417 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=4 nodes5=109023 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=5 nodes5=12473825 five_solutions=21312 four_tests=21312 nodes4=142543398 result=NO
+case=6 nodes5=1878161 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=7 nodes5=95375 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=8 nodes5=5675 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=8 nodes5=18731410 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "38", "32", "8", "2", "0,1,2,3,4,5;0,1,6,7,8,9", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k8_r2_sym.tsv", "21", "30", "--classify"], "kind": "log", "name": "k8_r2_21_30", "original_path": "results/B80/k8_r2_21_30.log", "returncode": 0, "sha256": "3443ed6fa6b61ad33114ea5ee43ac76ac79440a144a24f1e91e5a759441bcca3"}
+case=21 nodes5=38823065 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=22 nodes5=4877009 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=23 nodes5=71465261 five_solutions=10944 four_tests=10944 nodes4=10998 result=NO
+case=24 nodes5=5857301 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=25 nodes5=4877297 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=26 nodes5=11899019 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=27 nodes5=1200875 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=28 nodes5=65231879 five_solutions=145152 four_tests=145152 nodes4=145333 result=NO
+case=29 nodes5=1332203 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=30 nodes5=1200875 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=10 total_cases=30 nodes5=206764784 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r0_sym.tsv", "1", "8", "--classify"], "kind": "log", "name": "k9_r0_1_8", "original_path": "results/B80/k9_r0_1_8.log", "returncode": 0, "sha256": "b04b322e1ce75bc4fee76e217a3f21d26ff19b9d7a45064ae50cad214d271454"}
+case=1 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=2 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=3 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=4 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=5 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=6 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=7 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=8 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=104 nodes5=14386 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r0_sym.tsv", "9", "16", "--classify"], "kind": "log", "name": "k9_r0_9_16", "original_path": "results/B80/k9_r0_9_16.log", "returncode": 0, "sha256": "05e988209318b7e60946e6b2efea7ab48681b92eac06975e576e7c911caa8705"}
+case=9 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=10 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=11 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=12 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=13 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=14 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=15 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=16 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=104 nodes5=13756 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r0_sym.tsv", "17", "24", "--classify"], "kind": "log", "name": "k9_r0_17_24", "original_path": "results/B80/k9_r0_17_24.log", "returncode": 0, "sha256": "a0723c2c2ffdc9c36385f656b76f29e00eed2913e533d68cad1e614adf03803a"}
+case=17 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=18 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=19 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=20 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=21 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=22 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=23 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=24 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=104 nodes5=13126 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r0_sym.tsv", "25", "32", "--classify"], "kind": "log", "name": "k9_r0_25_32", "original_path": "results/B80/k9_r0_25_32.log", "returncode": 0, "sha256": "5789f4f56970b689dc07ecb36c42612564c73262eaf88a7a6a635424c3fd6a3b"}
+case=25 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=26 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=27 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=28 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=29 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=30 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=31 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=32 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=104 nodes5=15016 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r0_sym.tsv", "33", "40", "--classify"], "kind": "log", "name": "k9_r0_33_40", "original_path": "results/B80/k9_r0_33_40.log", "returncode": 0, "sha256": "cc059417c1582c3ae86d843b32d0137d012102065532d454b5e7a91eacfd8b4d"}
+case=33 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=34 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=35 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=36 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=37 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=38 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=39 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=40 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=104 nodes5=10696 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r0_sym.tsv", "41", "48", "--classify"], "kind": "log", "name": "k9_r0_41_48", "original_path": "results/B80/k9_r0_41_48.log", "returncode": 0, "sha256": "55c96114b6d85bb2084f7a6a084d9f797f5a191ea62287e16e270d8662801c13"}
+case=41 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=42 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=43 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=44 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=45 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=46 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=47 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=48 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=104 nodes5=11056 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r0_sym.tsv", "49", "56", "--classify"], "kind": "log", "name": "k9_r0_49_56", "original_path": "results/B80/k9_r0_49_56.log", "returncode": 0, "sha256": "7ab02eeacb44a54fc8629d5953d6513e47949d5227f273b72ff1065b722a9585"}
+case=49 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=50 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=51 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=52 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=53 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=54 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=55 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=56 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=104 nodes5=11056 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r0_sym.tsv", "57", "64", "--classify"], "kind": "log", "name": "k9_r0_57_64", "original_path": "results/B80/k9_r0_57_64.log", "returncode": 0, "sha256": "dcb951b238a8aaec727cc7e001d9f33ad4b802dd9cb01f26df366bc530f8d2e3"}
+case=57 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=58 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=59 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=60 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=61 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=62 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=63 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=64 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=104 nodes5=11776 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r0_sym.tsv", "65", "72", "--classify"], "kind": "log", "name": "k9_r0_65_72", "original_path": "results/B80/k9_r0_65_72.log", "returncode": 0, "sha256": "8ef0657d3082d472367bda6656370459ba6c52bfd8af9cd089c70fb26650ff81"}
+case=65 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=66 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=67 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=68 nodes5=1607 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=69 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=70 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=71 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=72 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=104 nodes5=12946 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r0_sym.tsv", "73", "80", "--classify"], "kind": "log", "name": "k9_r0_73_80", "original_path": "results/B80/k9_r0_73_80.log", "returncode": 0, "sha256": "7a271dd40b585551219ff4b9622ae9639cfb8cb63e75c9e124a518d22e0d8400"}
+case=73 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=74 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=75 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=76 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=77 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=78 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=79 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=80 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=104 nodes5=12496 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r0_sym.tsv", "81", "88", "--classify"], "kind": "log", "name": "k9_r0_81_88", "original_path": "results/B80/k9_r0_81_88.log", "returncode": 0, "sha256": "e6ed12b18c763140c37a5bcb061b76919c348d5f3c7469c0932f9c28b6793d74"}
+case=81 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=82 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=83 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=84 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=85 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=86 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=87 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=88 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=104 nodes5=14386 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r0_sym.tsv", "89", "96", "--classify"], "kind": "log", "name": "k9_r0_89_96", "original_path": "results/B80/k9_r0_89_96.log", "returncode": 0, "sha256": "a1fafc7b51f28b265aa1ef24b9765fd811bdfa815937902e2e98f3b0508a5eb2"}
+case=89 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=90 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=91 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=92 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=93 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=94 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=95 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=96 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=104 nodes5=14386 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;6,7,8,9,10,11", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r0_sym.tsv", "97", "104", "--classify"], "kind": "log", "name": "k9_r0_97_104", "original_path": "results/B80/k9_r0_97_104.log", "returncode": 0, "sha256": "0790361cf76c0b5d151cabfc732e1977d71cee5e8be66f3f156d0a46e53205c5"}
+case=97 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=98 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=99 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=100 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=101 nodes5=1247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=102 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=103 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=104 nodes5=1877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=104 nodes5=14386 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "38", "32", "8", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k8_r1_sym.tsv", "41", "60", "--classify"], "kind": "log", "name": "k8_r1_41_60", "original_path": "results/B80/k8_r1_41_60.log", "returncode": 0, "sha256": "fb07c55017da2e8d2fcb8091ad4b458747cd91e2c0b500345e83720354b8a555"}
+case=41 nodes5=2109671 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=42 nodes5=8621015 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=43 nodes5=8803895 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=44 nodes5=3263723 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=45 nodes5=3044261 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=46 nodes5=8807207 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=47 nodes5=3996665 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=48 nodes5=5637413 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=49 nodes5=41872145 five_solutions=100800 four_tests=100800 nodes4=100800 result=NO
+case=50 nodes5=42251585 five_solutions=100800 four_tests=100800 nodes4=100800 result=NO
+case=51 nodes5=13053287 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=52 nodes5=4190477 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=53 nodes5=31485977 five_solutions=36000 four_tests=36000 nodes4=166182 result=NO
+case=54 nodes5=79180577 five_solutions=864000 four_tests=864000 nodes4=864000 result=NO
+case=55 nodes5=79227377 five_solutions=864000 four_tests=864000 nodes4=864000 result=NO
+case=56 nodes5=32461577 five_solutions=36000 four_tests=36000 nodes4=90062 result=NO
+case=57 nodes5=4363277 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=58 nodes5=259907 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=59 nodes5=2977487 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=60 nodes5=15228047 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=20 total_cases=102 nodes5=390835570 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r1_sym.tsv", "1", "8", "--classify"], "kind": "log", "name": "k9_r1_1_8", "original_path": "results/B80/k9_r1_1_8.log", "returncode": 0, "sha256": "8657a1f750061f00d318b94f8f494c15e80d8723ce6b74ddc6ce5bd96abd8311"}
+case=1 nodes5=307917 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=2 nodes5=30717 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=3 nodes5=946977 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=4 nodes5=30717 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=5 nodes5=1628397 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=6 nodes5=720021 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=7 nodes5=30717 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=8 nodes5=1204389 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=142 nodes5=4899852 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r1_sym.tsv", "9", "16", "--classify"], "kind": "log", "name": "k9_r1_9_16", "original_path": "results/B80/k9_r1_9_16.log", "returncode": 0, "sha256": "05f2cc4282c44f17c73ca1f6088bd987f4dcb7cebc482b74bec5687de7808546"}
+case=9 nodes5=2703587 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=10 nodes5=3423749 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=11 nodes5=3358001 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=12 nodes5=2947465 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=13 nodes5=4352723 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=14 nodes5=3787083 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=15 nodes5=3380515 five_solutions=48 four_tests=48 nodes4=48 result=NO
+case=16 nodes5=3266717 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=142 nodes5=27219840 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r1_sym.tsv", "17", "24", "--classify"], "kind": "log", "name": "k9_r1_17_24", "original_path": "results/B80/k9_r1_17_24.log", "returncode": 0, "sha256": "29f701e116473406528859944f620a81a5c10dc8a5e0af87bb25f85ec4539250"}
+case=17 nodes5=4186265 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=18 nodes5=3362475 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=19 nodes5=4072243 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=20 nodes5=4294961 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=21 nodes5=4189667 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=22 nodes5=3495923 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=23 nodes5=3323981 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=24 nodes5=2824835 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=142 nodes5=29750350 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r1_sym.tsv", "25", "32", "--classify"], "kind": "log", "name": "k9_r1_25_32", "original_path": "results/B80/k9_r1_25_32.log", "returncode": 0, "sha256": "46d2ec56fe4531f6621fc0bc5773b728b61a9c78d2e0495bd9146c4eef387656"}
+case=25 nodes5=5859071 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=26 nodes5=4232183 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=27 nodes5=4300337 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=28 nodes5=3289811 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=29 nodes5=12649913 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=30 nodes5=10255901 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=31 nodes5=4768955 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=32 nodes5=3715145 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=142 nodes5=49071316 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r1_sym.tsv", "33", "40", "--classify"], "kind": "log", "name": "k9_r1_33_40", "original_path": "results/B80/k9_r1_33_40.log", "returncode": 0, "sha256": "b98758623aca8240ca361fd73264c7d887888df0213c40da495d65215007351a"}
+case=33 nodes5=3750047 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=34 nodes5=4048037 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=35 nodes5=3028715 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=36 nodes5=2976487 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=37 nodes5=2596133 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=38 nodes5=11849159 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=39 nodes5=10864139 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=40 nodes5=10724993 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=142 nodes5=49837710 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r1_sym.tsv", "49", "56", "--classify"], "kind": "log", "name": "k9_r1_49_56", "original_path": "results/B80/k9_r1_49_56.log", "returncode": 0, "sha256": "1036ef1ca5776be5198a321c65a93eebe91358d983dbead29917b167daac2aed"}
+case=49 nodes5=21097247 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=50 nodes5=21400847 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=51 nodes5=21208757 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=52 nodes5=13204877 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=53 nodes5=7331057 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=54 nodes5=11720597 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=55 nodes5=19139747 five_solutions=5760 four_tests=5760 nodes4=5760 result=NO
+case=56 nodes5=7277477 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=142 nodes5=122380606 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "38", "32", "8", "2", "0,1,2,3,4,5;0,1,6,7,8,9", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k8_r2_sym.tsv", "1", "20", "--classify"], "kind": "log", "name": "k8_r2_1_20", "original_path": "results/B80/k8_r2_1_20.log", "returncode": 0, "sha256": "9c769ae00674d55c5ca17746fc5d799263739ab3b6319436c00a7eb44aec8a01"}
+case=1 nodes5=12661563 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=2 nodes5=6987337 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=3 nodes5=6987337 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=4 nodes5=7756003 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=5 nodes5=26730061 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=6 nodes5=16652569 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=7 nodes5=7756003 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=8 nodes5=5944349 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=9 nodes5=26155533 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=10 nodes5=26730061 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=11 nodes5=16745417 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=12 nodes5=50285413 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=13 nodes5=3570785 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=14 nodes5=3668705 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=15 nodes5=19122857 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=16 nodes5=139919813 five_solutions=42048 four_tests=42048 nodes4=42066 result=NO
+case=17 nodes5=3968333 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=18 nodes5=37181969 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=19 nodes5=105629309 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=20 nodes5=140765189 five_solutions=42048 four_tests=42048 nodes4=42048 result=NO
+FINAL=NO processed=20 total_cases=30 nodes5=665218606 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r1_sym.tsv", "41", "48", "--classify"], "kind": "log", "name": "k9_r1_41_48", "original_path": "results/B80/k9_r1_41_48.log", "returncode": 0, "sha256": "8363f96076af35db3abc7a6e17ef3b128c47c7822438b572493de3e310947d31"}
+case=41 nodes5=9561257 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=42 nodes5=10349795 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=43 nodes5=27226037 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=44 nodes5=21073127 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=45 nodes5=21404807 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=46 nodes5=19053347 five_solutions=5760 four_tests=5760 nodes4=5760 result=NO
+case=47 nodes5=12895427 five_solutions=1440 four_tests=1440 nodes4=1440 result=NO
+case=48 nodes5=10010327 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=142 nodes5=131574124 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r1_sym.tsv", "57", "64", "--classify"], "kind": "log", "name": "k9_r1_57_64", "original_path": "results/B80/k9_r1_57_64.log", "returncode": 0, "sha256": "4e208c8506926c4041c0d2af668c58b1d109dbf1f78e8ce5ac43133486e06a78"}
+case=57 nodes5=8271877 five_solutions=480 four_tests=480 nodes4=480 result=NO
+case=58 nodes5=21107447 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=59 nodes5=21205157 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=60 nodes5=9302057 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=61 nodes5=21221777 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=62 nodes5=7762127 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=63 nodes5=14351447 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=64 nodes5=6621927 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=142 nodes5=109843816 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r1_sym.tsv", "65", "72", "--classify"], "kind": "log", "name": "k9_r1_65_72", "original_path": "results/B80/k9_r1_65_72.log", "returncode": 0, "sha256": "179e34d9b202f13be5eab5eb4b551e9f2f0e2d16ec19c40afd2287c8cd2e82d9"}
+case=65 nodes5=21215237 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=66 nodes5=10079027 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=67 nodes5=8579237 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=68 nodes5=23280413 five_solutions=11520 four_tests=11520 nodes4=11520 result=NO
+case=69 nodes5=15050549 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=70 nodes5=8509115 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=71 nodes5=13004507 five_solutions=1728 four_tests=1728 nodes4=1728 result=NO
+case=72 nodes5=10487981 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=142 nodes5=110206066 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r1_sym.tsv", "89", "96", "--classify"], "kind": "log", "name": "k9_r1_89_96", "original_path": "results/B80/k9_r1_89_96.log", "returncode": 0, "sha256": "03683d15f6c0a5e589d2304ee3623a3cbc5205b778ecd9faa647ac62f4bee89d"}
+case=89 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=90 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=91 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=92 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=93 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=94 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=95 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=96 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=142 nodes5=216 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r1_sym.tsv", "97", "104", "--classify"], "kind": "log", "name": "k9_r1_97_104", "original_path": "results/B80/k9_r1_97_104.log", "returncode": 0, "sha256": "b3e234245db961c2800a8357b942b2b9d40d2ff42b1fb06c3bfba89e4162bcdd"}
+case=97 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=98 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=99 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=100 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=101 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=102 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=103 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=104 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=142 nodes5=216 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r1_sym.tsv", "105", "112", "--classify"], "kind": "log", "name": "k9_r1_105_112", "original_path": "results/B80/k9_r1_105_112.log", "returncode": 0, "sha256": "342c83cb8d57d6890897047ffecc29f18fdd299a2b40eb038750ff660830147e"}
+case=105 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=106 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=107 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=108 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=109 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=110 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=111 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=112 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=142 nodes5=216 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r1_sym.tsv", "113", "120", "--classify"], "kind": "log", "name": "k9_r1_113_120", "original_path": "results/B80/k9_r1_113_120.log", "returncode": 0, "sha256": "752e7420f092d743bd036375a10a9a80253548ba63893de477621a19a07ae594"}
+case=113 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=114 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=115 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=116 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=117 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=118 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=119 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=120 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=142 nodes5=216 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r1_sym.tsv", "121", "128", "--classify"], "kind": "log", "name": "k9_r1_121_128", "original_path": "results/B80/k9_r1_121_128.log", "returncode": 0, "sha256": "f967855f8779008b0e1431ea15dc66086b1ab5f4d774afbded80001a6ca2ab66"}
+case=121 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=122 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=123 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=124 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=125 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=126 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=127 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=128 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=142 nodes5=216 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r1_sym.tsv", "129", "136", "--classify"], "kind": "log", "name": "k9_r1_129_136", "original_path": "results/B80/k9_r1_129_136.log", "returncode": 0, "sha256": "ba5da16df530a3ec7266c222a3b99d539f6c4723aac077d2732c95e46b48ebf2"}
+case=129 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=130 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=131 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=132 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=133 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=134 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=135 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=136 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=142 nodes5=216 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r1_sym.tsv", "137", "142", "--classify"], "kind": "log", "name": "k9_r1_137_142", "original_path": "results/B80/k9_r1_137_142.log", "returncode": 0, "sha256": "395cf7068241c7a8fe1f31950dda1c9cf61181e9135eeb99a6879bf96b203a28"}
+case=137 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=138 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=139 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=140 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=141 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=142 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=6 total_cases=142 nodes5=162 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r1_sym.tsv", "73", "80", "--classify"], "kind": "log", "name": "k9_r1_73_80", "original_path": "results/B80/k9_r1_73_80.log", "returncode": 0, "sha256": "c441872b70081ef17b7016e2808298fb11dec2904ab25c5c2102b351cde96679"}
+case=73 nodes5=23273861 five_solutions=11520 four_tests=11520 nodes4=11520 result=NO
+case=74 nodes5=8523077 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=75 nodes5=15589109 five_solutions=21024 four_tests=21024 nodes4=21024 result=NO
+case=76 nodes5=7359653 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=77 nodes5=23268701 five_solutions=11520 four_tests=11520 nodes4=11520 result=NO
+case=78 nodes5=10046309 five_solutions=1728 four_tests=1728 nodes4=1728 result=NO
+case=79 nodes5=8500541 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=80 nodes5=8340749 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=142 nodes5=104902000 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,6,7,8,9,10", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r1_sym.tsv", "81", "88", "--classify"], "kind": "log", "name": "k9_r1_81_88", "original_path": "results/B80/k9_r1_81_88.log", "returncode": 0, "sha256": "7b3b7ed41e4eb9090d947307e28c8d6c55f1e25ece041805e43ff5aa01607560"}
+case=81 nodes5=8982701 five_solutions=432 four_tests=432 nodes4=432 result=NO
+case=82 nodes5=7275821 five_solutions=1152 four_tests=1152 nodes4=1152 result=NO
+case=83 nodes5=11152814 five_solutions=432 four_tests=432 nodes4=432 result=NO
+case=84 nodes5=23273573 five_solutions=11520 four_tests=11520 nodes4=11520 result=NO
+case=85 nodes5=9548327 five_solutions=7200 four_tests=7200 nodes4=7200 result=NO
+case=86 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=87 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=88 nodes5=27 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=142 nodes5=60233317 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,1,6,7,8,9", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r2_sym.tsv", "1", "8", "--classify"], "kind": "log", "name": "k9_r2_1_8", "original_path": "results/B80/k9_r2_1_8.log", "returncode": 0, "sha256": "49cf4a049b07d40a580ac0bf1520122d00a239705b87afd9f0cc42835a1cd261"}
+case=1 nodes5=6330347 five_solutions=1152 four_tests=1152 nodes4=1152 result=NO
+case=2 nodes5=10261755 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=3 nodes5=13530537 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=4 nodes5=24162489 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=5 nodes5=17337271 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=6 nodes5=20974791 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=7 nodes5=19555037 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=8 nodes5=15462597 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=87 nodes5=127614824 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,1,6,7,8,9", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r2_sym.tsv", "9", "16", "--classify"], "kind": "log", "name": "k9_r2_9_16", "original_path": "results/B80/k9_r2_9_16.log", "returncode": 0, "sha256": "b18927c70bcda2c8842a5e26353fb9989864a5751d1c3d1eb3f9d0cbc407b387"}
+case=9 nodes5=21442421 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=10 nodes5=17505653 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=11 nodes5=14442165 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=12 nodes5=17355457 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=13 nodes5=22281851 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=14 nodes5=21350221 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=15 nodes5=18931517 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=16 nodes5=20898635 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=87 nodes5=154207920 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,1,6,7,8,9", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r2_sym.tsv", "17", "24", "--classify"], "kind": "log", "name": "k9_r2_17_24", "original_path": "results/B80/k9_r2_17_24.log", "returncode": 0, "sha256": "02b8c77d85f17583a87448ee7320a97b7cce777e8433f4e110fe9991c6a0eabe"}
+case=17 nodes5=63082789 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=18 nodes5=12518693 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=19 nodes5=15063989 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=20 nodes5=20522609 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=21 nodes5=16375245 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=22 nodes5=20072753 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=23 nodes5=18523601 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=24 nodes5=39727029 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=87 nodes5=205886708 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,1,6,7,8,9", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r2_sym.tsv", "25", "32", "--classify"], "kind": "log", "name": "k9_r2_25_32", "original_path": "results/B80/k9_r2_25_32.log", "returncode": 0, "sha256": "8d4b6349b923aa75c0a9141e3a32723c519e7b746174fe4e03b18a3220769dda"}
+case=25 nodes5=48490781 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=26 nodes5=62783795 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=27 nodes5=63004553 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=28 nodes5=84044297 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=29 nodes5=84843497 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=30 nodes5=85408745 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=31 nodes5=50686697 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=32 nodes5=32557601 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=87 nodes5=511819966 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,1,6,7,8,9", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r2_sym.tsv", "33", "40", "--classify"], "kind": "log", "name": "k9_r2_33_40", "original_path": "results/B80/k9_r2_33_40.log", "returncode": 0, "sha256": "fdac8b56ab81d8082c5f3ad014d5dac7adcfbb2b5ab69270ff79c3d8933d81cd"}
+case=33 nodes5=121900025 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=34 nodes5=66214697 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=35 nodes5=47323673 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=36 nodes5=87897641 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=37 nodes5=48683061 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=38 nodes5=121899305 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=39 nodes5=44294545 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=40 nodes5=97852089 five_solutions=48 four_tests=48 nodes4=48 result=NO
+FINAL=NO processed=8 total_cases=87 nodes5=636065036 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,1,6,7,8,9", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r2_sym.tsv", "49", "56", "--classify"], "kind": "log", "name": "k9_r2_49_56", "original_path": "results/B80/k9_r2_49_56.log", "returncode": 0, "sha256": "a9da5d12256ceaeacfc2b8a46195d63723883c2edb99438304e9c65e8b7a9b26"}
+case=49 nodes5=77905549 five_solutions=192 four_tests=192 nodes4=192 result=NO
+case=50 nodes5=15233399 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=51 nodes5=11212131 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=52 nodes5=16272133 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=53 nodes5=14578115 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=54 nodes5=9961103 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=55 nodes5=11919557 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=56 nodes5=15263111 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=87 nodes5=172345098 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,1,6,7,8,9", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r2_sym.tsv", "41", "48", "--classify"], "kind": "log", "name": "k9_r2_41_48", "original_path": "results/B80/k9_r2_41_48.log", "returncode": 0, "sha256": "4ec080fc419df8df626ee45d78042cd5bbe3583624a917b1432fff2decceb7ca"}
+case=41 nodes5=58754017 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=42 nodes5=121895177 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=43 nodes5=63175997 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=44 nodes5=71854817 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=45 nodes5=47501015 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=46 nodes5=104753471 five_solutions=72 four_tests=72 nodes4=72 result=NO
+case=47 nodes5=66704585 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=48 nodes5=67089605 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=87 nodes5=601728684 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,1,6,7,8,9", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r2_sym.tsv", "73", "80", "--classify"], "kind": "log", "name": "k9_r2_73_80", "original_path": "results/B80/k9_r2_73_80.log", "returncode": 0, "sha256": "deb6cf74b07ccdfa98a0ab885d52864d4d9dbd6309de81c8f807d17559b5cf3c"}
+case=73 nodes5=5717915 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=74 nodes5=13575419 five_solutions=6912 four_tests=6912 nodes4=6912 result=NO
+case=75 nodes5=11167691 five_solutions=5472 four_tests=5472 nodes4=5472 result=NO
+case=76 nodes5=15785267 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=77 nodes5=21816623 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=78 nodes5=85986419 five_solutions=3456 four_tests=3456 nodes4=3456 result=NO
+case=79 nodes5=10969115 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=80 nodes5=7802603 five_solutions=0 four_tests=0 nodes4=0 result=NO
+FINAL=NO processed=8 total_cases=87 nodes5=172821052 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,1,6,7,8,9", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r2_sym.tsv", "65", "72", "--classify"], "kind": "log", "name": "k9_r2_65_72", "original_path": "results/B80/k9_r2_65_72.log", "returncode": 0, "sha256": "f185431f0a964dd93076de21bf9eb4829f4020a47f447bebfac919a9e1e1805e"}
+case=65 nodes5=54442667 five_solutions=576 four_tests=576 nodes4=576 result=NO
+case=66 nodes5=44566919 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=67 nodes5=69506195 five_solutions=1536 four_tests=1536 nodes4=1536 result=NO
+case=68 nodes5=73284275 five_solutions=1584 four_tests=1584 nodes4=1584 result=NO
+case=69 nodes5=3168119 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=70 nodes5=2251079 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=71 nodes5=3177323 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=72 nodes5=8107403 five_solutions=1728 four_tests=1728 nodes4=1728 result=NO
+FINAL=NO processed=8 total_cases=87 nodes5=258503980 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,1,6,7,8,9", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r2_sym.tsv", "57", "64", "--classify"], "kind": "log", "name": "k9_r2_57_64", "original_path": "results/B80/k9_r2_57_64.log", "returncode": 0, "sha256": "b4930ed2b52b113e95731b25117af8b6b55d3d2a8f6a15d331713f4c30a414e5"}
+case=57 nodes5=15436235 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=58 nodes5=30264377 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=59 nodes5=45601790 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=60 nodes5=22260251 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=61 nodes5=85986419 five_solutions=3456 four_tests=3456 nodes4=3456 result=NO
+case=62 nodes5=44298419 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=63 nodes5=36307931 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=64 nodes5=80233523 five_solutions=1008 four_tests=1008 nodes4=1008 result=NO
+FINAL=NO processed=8 total_cases=87 nodes5=360388945 survivors=0
+
+RECORD {"command": ["/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/solver", "13", "40", "29", "9", "2", "0,1,2,3,4,5;0,1,6,7,8,9", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B80/fresh/allowed214.tsv", "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/results/B80/B80_k9_r2_sym.tsv", "81", "87", "--classify"], "kind": "log", "name": "k9_r2_81_87", "original_path": "results/B80/k9_r2_81_87.log", "returncode": 0, "sha256": "ea48d2e9e3ce0969445cd5f4a0315cc32d9287c0c92209ea2dfe00331e4860ae"}
+case=81 nodes5=11098535 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=82 nodes5=27006743 five_solutions=4320 four_tests=4320 nodes4=4320 result=NO
+case=83 nodes5=20568827 five_solutions=0 four_tests=0 nodes4=0 result=NO
+case=84 nodes5=55208315 five_solutions=41472 four_tests=41472 nodes4=41472 result=NO
+case=85 nodes5=46082867 five_solutions=18432 four_tests=18432 nodes4=18432 result=NO
+case=86 nodes5=1805459 five_solutions=864 four_tests=864 nodes4=864 result=NO
+case=87 nodes5=7193963 five_solutions=59904 four_tests=59904 nodes4=59904 result=NO
+FINAL=NO processed=7 total_cases=87 nodes5=168964709 survivors=0
+

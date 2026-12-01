@@ -1,0 +1,438 @@
+{
+  "status": "PASSED",
+  "date": "2026-12-01",
+  "engine": "pdfTeX 1.40.26, TeX Live 2025/dev/Debian",
+  "engine_binary_sha256": "d0668e4e5c4f2eb213bb189e735e54d84542275bca29433ceaa687c1bf4e9ab2",
+  "format_sha256": "039c87b49bf15cc36e264ae7acaada3edf7528ec49949bd17582b8f2e9645333",
+  "source_build": {
+    "sources": {
+      "paper/main-sections/01-frontmatter.tex": "481dc9827ead228d7b321ca99cbe51f36fd6b2069b28bb0bde89150e589bf967",
+      "paper/main-sections/02-introduction.tex": "bae37320fe98f3d621c8483485bef56934a231219602607058fe9890e70f738e",
+      "paper/main-sections/03-generalized-circle-blocks.tex": "93644a6edcf2feff5975c979a566a8639eef43780e945ea102ef37836ab734bd",
+      "paper/main-sections/04-inversion-and-line-arrangement-input.tex": "6db2e97c5bc64ac98b6360f8a072729a47d4d3837eb333c20008e3ca2e47d12b",
+      "paper/main-sections/05-the-uniform-range-n-ge17.tex": "3fb24450153afb991c42bea7d3efba5c8ea5517123a817acb5e450fc4196c181",
+      "paper/main-sections/06-finite-values-outside-n-12-13.tex": "5fee18ba491b2c89dbe6674190fdd2439786e715bd707bd7a755a64656756276",
+      "paper/main-sections/07-the-case-n-12.tex": "a9bb4ce0b2e5e3cf08621eccdced540109cf5768272af225da2da32422551d71",
+      "paper/main-sections/08-the-case-n-13-reduction-to-four-levels.tex": "0d412e83bf71756be6ad8c0acbc22470911e3df22f22056ee0a6c23716f5d9b1",
+      "paper/main-sections/09-the-b-80-level.tex": "e41ffd8cba7e7791276acf7f3e1e0cad93410a9aa4dde0a88b754fd13ccdb6fe",
+      "paper/main-sections/10-the-b-81-level.tex": "deeee202afcbbbc6516ac917d919f5681f393bf674072de6a52bb334001109cf",
+      "paper/main-sections/11-the-b-82-level.tex": "7664dd36fc7d4c2cf80e21ad67d798512c2c3b4ff23add59d5101b4a335b6c50",
+      "paper/main-sections/12-the-b-83-level.tex": "2503134efabe14760cb20b35090497ca03a4fe00a00b28d02d0a4bca94937355",
+      "paper/main-sections/13-verification-architecture.tex": "504c550045b160703f87fb0e217cfb53ecc996820fcc24c58d7f8ecc44984dbc",
+      "paper/main-sections/14-scope-limitations-and-independent-review.tex": "bc80c91cb1d64109cb50d5fdc7f6791db40a0c2e935a3ce1329bfaa519519d67",
+      "paper/main-sections/15-data-code-and-ai-use-statements.tex": "3cfdf8ec81260e15badbc98cc5f568808eb0eaba5e86e1e7245838b87eb83741",
+      "paper/main-sections/16-appendix-marker.tex": "cd4128afa16797693804616f5512a5b480c88bdf6052ba8554461ce27d459de0",
+      "paper/main-sections/17-canonical-release-summary.tex": "e2b925fa823d92bad2f516695a88f2c826ecbdb56dea1ce1cd70d7690d7bd38d",
+      "paper/main-sections/18-checklist-for-a-referee-or-independent-verifier.tex": "7dd6156430a609772336c3e39c56d3a37c08b5f726609c572231bbb7cb23d504",
+      "paper/main.tex": "7fe08aebb429ce0790c59499839ade6d44d620f7517850fbd401379380838181",
+      "paper/references.bib": "15ba9c8bb8977f27acc46d2a6deee3b0c8b44391a44f2b988ff702a1ca71cbdb",
+      "paper/supplement.tex": "eefee3a3564cf03325ae70d31dd679ecbb7902df42f9db024760cfc89ab3a319"
+    },
+    "commands": [
+      {
+        "document": "main",
+        "pass": 1,
+        "command": [
+          "pdflatex",
+          "-fmt=/workspace/scratch/29bd2341b9b2/reaudit506/root-evidence/pdf-build/pdflatex.fmt",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "-output-directory=/workspace/scratch/29bd2341b9b2/reaudit506/root-evidence/pdf-current",
+          "main.tex"
+        ],
+        "exit": 0,
+        "seconds": 3.703,
+        "log": "main-pass1.log",
+        "log_sha256": "98ca6ba3049cfb411ab5737f745d4476d101c1ce433fde07717ce542c33cf643"
+      },
+      {
+        "document": "main",
+        "pass": 2,
+        "command": [
+          "pdflatex",
+          "-fmt=/workspace/scratch/29bd2341b9b2/reaudit506/root-evidence/pdf-build/pdflatex.fmt",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "-output-directory=/workspace/scratch/29bd2341b9b2/reaudit506/root-evidence/pdf-current",
+          "main.tex"
+        ],
+        "exit": 0,
+        "seconds": 3.178,
+        "log": "main-pass2.log",
+        "log_sha256": "168bdd374919005bc3ffd261fe3c95843952f3bc1f42c423cd236d26b881e750"
+      },
+      {
+        "document": "main",
+        "pass": 3,
+        "command": [
+          "pdflatex",
+          "-fmt=/workspace/scratch/29bd2341b9b2/reaudit506/root-evidence/pdf-build/pdflatex.fmt",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "-output-directory=/workspace/scratch/29bd2341b9b2/reaudit506/root-evidence/pdf-current",
+          "main.tex"
+        ],
+        "exit": 0,
+        "seconds": 3.243,
+        "log": "main-pass3.log",
+        "log_sha256": "168bdd374919005bc3ffd261fe3c95843952f3bc1f42c423cd236d26b881e750"
+      },
+      {
+        "document": "supplement",
+        "pass": 1,
+        "command": [
+          "pdflatex",
+          "-fmt=/workspace/scratch/29bd2341b9b2/reaudit506/root-evidence/pdf-build/pdflatex.fmt",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "-output-directory=/workspace/scratch/29bd2341b9b2/reaudit506/root-evidence/pdf-current",
+          "supplement.tex"
+        ],
+        "exit": 0,
+        "seconds": 2.531,
+        "log": "supplement-pass1.log",
+        "log_sha256": "255a6da17cb84df4584792e9dd6303b47ff9ff64ea1b0318d1c8ea3899f5377f"
+      },
+      {
+        "document": "supplement",
+        "pass": 2,
+        "command": [
+          "pdflatex",
+          "-fmt=/workspace/scratch/29bd2341b9b2/reaudit506/root-evidence/pdf-build/pdflatex.fmt",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "-output-directory=/workspace/scratch/29bd2341b9b2/reaudit506/root-evidence/pdf-current",
+          "supplement.tex"
+        ],
+        "exit": 0,
+        "seconds": 2.559,
+        "log": "supplement-pass2.log",
+        "log_sha256": "255a6da17cb84df4584792e9dd6303b47ff9ff64ea1b0318d1c8ea3899f5377f"
+      },
+      {
+        "document": "supplement",
+        "pass": 3,
+        "command": [
+          "pdflatex",
+          "-fmt=/workspace/scratch/29bd2341b9b2/reaudit506/root-evidence/pdf-build/pdflatex.fmt",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "-output-directory=/workspace/scratch/29bd2341b9b2/reaudit506/root-evidence/pdf-current",
+          "supplement.tex"
+        ],
+        "exit": 0,
+        "seconds": 2.509,
+        "log": "supplement-pass3.log",
+        "log_sha256": "255a6da17cb84df4584792e9dd6303b47ff9ff64ea1b0318d1c8ea3899f5377f"
+      }
+    ],
+    "status": "PASSED",
+    "pdfs": {
+      "main": {
+        "sha256": "8ef94d90c387f2317afa5cd8f958a0371081e6ca828a0282cff3f9fe60375c7d",
+        "bytes": 402276
+      },
+      "supplement": {
+        "sha256": "3846d68d821993f150e02931ece4f0f28c68e48d6fa5e4fbf9362574fe69a31a",
+        "bytes": 289794
+      }
+    }
+  },
+  "rendering": {
+    "main": {
+      "pages": 13,
+      "page_sizes": [
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ]
+      ],
+      "overflow_spans": [],
+      "page_images": [
+        {
+          "page": 1,
+          "path": "main-1.png",
+          "sha256": "f98247406e756429cc1681c0ede52936830e27657558bbc5cbc5f81ff87f43cf"
+        },
+        {
+          "page": 2,
+          "path": "main-2.png",
+          "sha256": "b1c1beae262c4e3525eef5629aec41615784e0de29470b879b6da13213ad37b4"
+        },
+        {
+          "page": 3,
+          "path": "main-3.png",
+          "sha256": "1af62f27ef37e816c86a1f0c563dac64488af501073eb155aa3944406f2918e4"
+        },
+        {
+          "page": 4,
+          "path": "main-4.png",
+          "sha256": "b4e8134e185aa0fa98183cfbcc103240f9c1985e84546e867cce9321b500f766"
+        },
+        {
+          "page": 5,
+          "path": "main-5.png",
+          "sha256": "2ae55ec8a1475111e58137d9bc95b6bf4ba89f449a36a60318e4ad6defabaf82"
+        },
+        {
+          "page": 6,
+          "path": "main-6.png",
+          "sha256": "f9756bff3092dd89adb6ce65c8aa0a4670a85e2275d5994076617e4dfea3448b"
+        },
+        {
+          "page": 7,
+          "path": "main-7.png",
+          "sha256": "d4885276d0173031c2a11cc5cd696561bb2029419374df1b3967d7bf06773287"
+        },
+        {
+          "page": 8,
+          "path": "main-8.png",
+          "sha256": "90de7782a2e17c8ebc240e59b694f2bcb1d9938dbe594afcf74d35db1ac0afa6"
+        },
+        {
+          "page": 9,
+          "path": "main-9.png",
+          "sha256": "caf9f1b45c59f86a8b02e3230f423a102409adbb7de40882768300ddbe2f707c"
+        },
+        {
+          "page": 10,
+          "path": "main-10.png",
+          "sha256": "e92814e508bb84607d9487204b73235279456ce198ceee657040ee49d467020b"
+        },
+        {
+          "page": 11,
+          "path": "main-11.png",
+          "sha256": "a24a39a74c18238015a8fdb194f57827198149e4124148cced6491774270f293"
+        },
+        {
+          "page": 12,
+          "path": "main-12.png",
+          "sha256": "54dcd6baa30f042c354e29cdc39b8f71b617fafde91dbe713a3cb4c4876ebb41"
+        },
+        {
+          "page": 13,
+          "path": "main-13.png",
+          "sha256": "830e3a04e82cb3e65ed12db6a414fe71074157ee2755a5af7225bf311472f121"
+        }
+      ],
+      "changed_rendered_pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    "supplement": {
+      "pages": 11,
+      "page_sizes": [
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ],
+        [
+          595.2760009765625,
+          841.8900146484375
+        ]
+      ],
+      "overflow_spans": [],
+      "page_images": [
+        {
+          "page": 1,
+          "path": "supplement-1.png",
+          "sha256": "cab4b959c488405ab4544e253dc244df06c11f911b24e237267737e8aadbc0ca"
+        },
+        {
+          "page": 2,
+          "path": "supplement-2.png",
+          "sha256": "9b5eccdfebc57d4a45cd3a7f93e9c0b8b4508db2556c8f9e4a1a57559cf63bee"
+        },
+        {
+          "page": 3,
+          "path": "supplement-3.png",
+          "sha256": "4b7231a66cb49cd86a5b868d06cb1fd8d305409080ebc1660233853431f28068"
+        },
+        {
+          "page": 4,
+          "path": "supplement-4.png",
+          "sha256": "2c7f3310f24507513d69a1b11d6ba617309569c6a951246424451c45480c8842"
+        },
+        {
+          "page": 5,
+          "path": "supplement-5.png",
+          "sha256": "98da130978b19d4f3d6e1b2ab4332a17205b4e427288ffb79963815b64aa4d65"
+        },
+        {
+          "page": 6,
+          "path": "supplement-6.png",
+          "sha256": "916522a25b29ecdb97687fe6d9905a7f3617b161bfa0a1b67fb027ac61ba9a6f"
+        },
+        {
+          "page": 7,
+          "path": "supplement-7.png",
+          "sha256": "790e9aea56418184dd22390528fdc29a662b3859ec3de567cffa92c22440bea0"
+        },
+        {
+          "page": 8,
+          "path": "supplement-8.png",
+          "sha256": "1e0bead1d9086378afe6ba6f9ef3fdedd7446d1045f6ae550c056acc6f85e3fa"
+        },
+        {
+          "page": 9,
+          "path": "supplement-9.png",
+          "sha256": "ec3fd62a82ed13e14e6c07595a2926a4a7c631b3e4b6032897f6c116b5858707"
+        },
+        {
+          "page": 10,
+          "path": "supplement-10.png",
+          "sha256": "f0a71d878b70202490db108e169c02f5689a9bf8385fdf0c052ec07b21f87aeb"
+        },
+        {
+          "page": 11,
+          "path": "supplement-11.png",
+          "sha256": "8f27d87bef573b1e647a64b574992b879320b2d811dac411b50f5af406b42d7e"
+        }
+      ],
+      "changed_rendered_pages": [
+        9,
+        10,
+        11
+      ]
+    }
+  },
+  "visual_review": {
+    "all_pages_reviewed": true,
+    "contact_sheets": [
+      "main-contact.png",
+      "supplement-contact.png"
+    ],
+    "full_scale_final_pages": [
+      "main-4.png",
+      "main-8.png",
+      "supplement-10.png"
+    ],
+    "previous_full_scale_reviews": [
+      "main-4.png",
+      "main-5.png",
+      "main-8.png",
+      "supplement-3.png"
+    ],
+    "overlaps_or_clipping_observed": false,
+    "undefined_references": false,
+    "overfull_boxes": false,
+    "main_bookmark_warnings": 17,
+    "main_underfull_bibliography_warnings": 2,
+    "supplement_warnings": 0
+  },
+  "publication_assets": [
+    {
+      "name": "arxiv-source.zip",
+      "bytes": 26997,
+      "sha256": "4449851887a9a24a2de9d4a1d782184a599f6c952c5d322725dcb6ccd1b89141"
+    },
+    {
+      "name": "erdos506_computational_supplement.pdf",
+      "bytes": 289794,
+      "sha256": "3846d68d821993f150e02931ece4f0f28c68e48d6fa5e4fbf9362574fe69a31a"
+    },
+    {
+      "name": "erdos506_preprint.pdf",
+      "bytes": 402276,
+      "sha256": "8ef94d90c387f2317afa5cd8f958a0371081e6ca828a0282cff3f9fe60375c7d"
+    },
+    {
+      "name": "supplement-source.zip",
+      "bytes": 12070,
+      "sha256": "766ac50b0dea8e882bcd4cfe56957fb2b739671bbb8be1307024b3de706478b4"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "status": "PASSED",
+  "repository": "DenisUkranian/erdos-506-circles",
+  "removal_commit": "ca4b7c301ff0c5daa46d18bb07afc858c3fad533",
+  "removal_parent": "151ced1186d1241da1d14e7f04c984bac275d792",
+  "preintegration_commit": "47c99a5b049dd8e448f5840a2f8d1d9396e73106",
+  "restored_tree": "4d31563401d948288e8c8a9784c3c6526aef8234",
+  "removed_paths": [
+    "formalization/",
+    ".github/workflows/lean-complete.yml"
+  ],
+  "history_rewritten": false,
+  "repository_or_manuscripts_renamed": false,
+  "release_assets_replaced": false,
+  "preexisting_optional_external_replay_preserved": true
+}

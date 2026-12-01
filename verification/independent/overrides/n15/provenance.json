@@ -1,0 +1,15 @@
+{
+  "purpose": "Fail-closed input and terminal validation; finite search predicates unchanged.",
+  "sources": [
+    {
+      "name": "check_h6_D123_five_residue.cpp",
+      "original_sha256": "9107be111ba43d16a638d1c35d9cdf5d932436e447178c8e3afaf883e3f60715",
+      "hardened_sha256": "6d3b70e7448a6b8cec608c0f8cc98fdac0d7ad1381bcbd30d8fb90fcb559849c"
+    },
+    {
+      "name": "check_h7_D03_five_residue.cpp",
+      "original_sha256": "6ec014f0485e7e900b001cf1cfa194941247ff237eeea49310f9fce57492a38d",
+      "hardened_sha256": "69b427751954c0ca8f1180e07b2b2c5143c828ec3934de5a7639732b736c07ec"
+    }
+  ]
+}

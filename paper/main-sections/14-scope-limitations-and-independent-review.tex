@@ -1,7 +1,13 @@
 \section{Scope, limitations, and independent review}
 
 The corrected twelve-point argument is a computer-assisted proof with stated
-incidence and classification inputs.  The independent Lean development
+incidence and classification inputs. The new thirteen-point argument uses
+only the explicitly quoted twelve-line classification rows in addition to
+Melchior and Langer. The new fourteen- and fifteen-point arguments need no
+finite classification. Their small Lean checks certify conditional integer
+consequences, not the full Euclidean reductions or the external theorems.
+
+As a separate comparison, the independently authored Lean development
 \cite{wronaformal2026} additionally proves the exact minimum for every
 $n\ge4$ in a formulation over actual finite subsets of the real Euclidean
 plane.  The audit checked the count-preserving bridge, lower bound,
@@ -17,8 +23,11 @@ and reviewing the source-to-claim correspondence remain substantive tasks.
 The exact Lean revision and import-only build patch are disclosed; no proof
 body was changed to obtain the successful compilation.
 
-The repository preserves the error record and positive regression controls.
-Further independent review is especially useful for the new full
-twelve-point domain reduction, the $B=80$ residual search, the $B=82$
-line test, and the $23T+9D$ projective obstruction.  Discovered errors should
+The recently imported full source of that development was removed from the
+repository on 1 December; its earlier optional replay wrappers and proper
+attribution remain. The repository preserves the error record and positive
+regression controls. Further independent review is especially useful for
+the full twelve-point domain reduction, the new restored-centre arguments,
+the eleven-point terminal replacements, and the retained finite searches.
+Discovered errors should
 be identified by immutable release checksum and exact case or theorem name.

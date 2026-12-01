@@ -11,7 +11,7 @@
 \newcommand{\bin}[2]{\binom{#1}{#2}}
 \title{Computational Supplement and Verification Manual\\for Erd\H{o}s Problem 506}
 \author{Denis Paliy}
-\date{21 August 2026; corrected 30 November 2026}
+\date{21 August 2026; corrected 30 November; re-audited 1 December 2026}
 \begin{document}
 \maketitle
 
@@ -21,15 +21,27 @@ failure policy and reproduction commands for the corrected verification
 archive.  The twelve-point proof now uses a complete restored-centre Melchior
 reduction and freshly checked geometric terminals.  The former fourteen-point
 computational certificate is withdrawn after a double-counting error and
-uncovered initial-order assumptions were found.  Its replacement is an
-independently developed Lean proof, checked at a pinned revision with an
-explicit Euclidean statement and axiom audit.  Historical filenames are
+uncovered initial-order assumptions were found. The current manuscript
+supplies independent restored-centre proofs for thirteen, fourteen and
+fifteen points. Specific eleven-point coverage gaps are repaired by
+separate residue arguments and general line-arrangement checks. The earlier
+external Lean replay remains an optional comparison. Historical filenames are
 preserved, but historical outputs are not interchangeable with current proof
 certificates.  This manual supplements the mathematical manuscript rather
 than replacing its geometric arguments.
 \end{abstract}
 
 \section{Canonical release}
+
+\paragraph{Later audit additions.}
+This editable manual includes the 1 December audit. Its new source bytes
+are not the frozen version 1.0.3 source ZIP. The recently vendored full
+Wrona development has been removed; the preceding repository structure,
+corrected twelve-point proof and optional external replay wrappers are
+preserved. The new independent arguments and their explicit dependencies
+are in \path{verification/independent/}, and execution evidence is in
+\path{verification/audit/2026-12-01/}. No historical release asset was
+silently replaced.
 
 The corrected verification object is version 1.0.3 of \path{Erdos506.zip}, SHA-256
 \begin{verbatim}
@@ -54,11 +66,14 @@ The canonical theorem verified by the package is
  \quad(n\ge9).
 \]
 In particular, $f(12)=51$, $f(13)=61$ and $f(14)=73$.
-Two distinct verification routes are now documented.  The corrected
-twelve-point computational proof is described below.  The independently
-authored Lean development proves the exact minimum for every $n\ge4$,
-including attaining configurations.  That is a separate proof, not a formal
-certification of all the historical Python, C++, SAT or packaging code.
+The corrected twelve-point computational proof is described below.
+The new thirteen-point proof uses two classified simplicial twelve-line
+rows; the fourteen- and fifteen-point proofs use no finite classification.
+Their independent Lean arithmetic file makes every geometric consequence
+used as a hypothesis explicit. The optional independently authored Lean
+development proves the exact minimum for every $n\ge4$, including
+attaining configurations. That is a separate proof, not a formal
+certification of the historical Python, C++, SAT or packaging code.
 
 \section{Trust and failure model}
 
@@ -75,7 +90,7 @@ Lean's kernel and runtime, the source and dependency pins, and the three
 standard axioms listed in Section~\ref{sec:formal}.  Manifests establish file
 identity; they do not establish mathematical correctness by themselves.
 
-The supported dispatcher uses fail-closed semantics.  A timeout, process
+The required verification policy is fail-closed. A timeout, process
 crash, missing input, malformed output, unresolved case or checksum mismatch
 is a verification failure, never a proof of impossibility.  Python
 assertions must remain enabled; supported entry points reject \texttt{-O}
@@ -85,6 +100,13 @@ retired twelve-point fixed-order C++ entry points return exit code 64 and
 \texttt{NONCERTIFYING\_LEGACY\_ENGINE}.  Their former success logs are not
 current proof premises.  The retired fourteen-point runner likewise cannot
 certify the corrected release.
+
+The fresh audit found lower-level exceptions to this policy: two old
+fifteen-point residue helpers accepted missing inputs or positive survivor
+counts, and a thirteen-point helper accepted a missing input as an empty
+search. Reviewed strict overrides and negative controls are supplied
+separately. The genuine freshly regenerated inputs passed; this does not
+make the defective input-handling behaviour acceptable.
 
 \section{Outer package map}
 
@@ -110,6 +132,21 @@ Path & Purpose \\
 \end{longtable}
 
 \section{Reproduction commands}
+
+\subsection{Current independent finite-case checks}
+From the repository root, run
+\begin{verbatim}
+python3 verification/independent/run_checks.py \
+  --lean /path/to/lean-4.30.0-linux/bin/lean --n11-seven \
+  --output /tmp/erdos506-independent
+\end{verbatim}
+Omit \texttt{--lean} to omit proof-term compilation, and omit
+\texttt{--n11-seven} to omit the additional fifty rooted eleven-line
+jobs. These scopes are reported separately. The small Lean file needs
+no Mathlib or Wrona source; its nine axiom reports permit only the three
+standard axioms. It proves arithmetic under explicit hypotheses, not a
+full geometry formalization. The commands below reproduce the distinct
+frozen-release protocol.
 
 \subsection{Quick audit}
 \begin{verbatim}
@@ -422,13 +459,14 @@ The all-286-placement check for the separate $(10,27,0)$ terminal does
 not cover these other scans.
 
 Accordingly the complete legacy n=14 computational route is withdrawn
-from the certifying dispatcher.  The independent real-plane Lean result
-below supplies the lower bound 73, with the stated construction giving
-attainment.  This replacement does not validate the old local lemma,
-repair every legacy search, or formally translate the old computational
-proof.
+from the certifying dispatcher. The current manuscript's direct
+restored-centre Melchior--Langer identity gives the lower bound 73;
+the usual construction gives attainment. It uses no retained root search
+or external all-$n$ theorem. The external formal result below remains a
+separate corroboration. Neither replacement validates the old local lemma,
+repairs every legacy search, or formally translates the old computation.
 
-\section{Independent formal verification and its scope}
+\section{Optional external formal verification and its scope}
 \label{sec:formal}
 
 The formal source is Rafa\l{} Wrona's independently authored
@@ -490,9 +528,10 @@ kernel implementation.
 
 \subsection{Interpretation and attribution}
 
-The formal theorem supplies an independent replacement for the withdrawn
-n=14 computation and corroborates the twelve-point result and
-restored-centre inequality.  It does not certify every informal claim,
+The formal theorem provides a separate corroborating proof for fourteen
+points and also confirms the twelve-point result and restored-centre
+inequality. The current independent fourteen-point argument is given in
+the main manuscript. This external formalization does not certify every informal claim,
 combinatorial input table or Python/C++ implementation in this repository.
 In particular, the positive pseudoline counterexample to the old search
 remains part of the error record.  The independent proof's authorship,
@@ -512,10 +551,21 @@ The base package contains separate source and proof ledgers for:
 \item $n\ge17$: carrier matching plus weighted Langer--Melchior inversion.
 \end{itemize}
 All external computational inputs are listed in the relevant ledgers with
-theorem statements and references.  The corrected full dispatcher includes
+theorem statements and references. The frozen version 1.0.3 full dispatcher includes
 the complete 122-branch ten-point SAT stage.  It uses the independent formal
 endpoint for $n=14$.  The formal theorem also covers all of these numerical
 values through its own proof route.
+
+For the fresh ten-point audit,
+\path{verification/independent/replay/run_n10_certified.py}
+regenerates the same 122 canonical inputs with pinned original sources,
+uses native CaDiCaL, and requires both DRAT-trim and a separate LRAT
+checker to accept each proof. Explicit partial runs cannot emit the
+full-sweep success marker. Positive and negative controls, source and
+certificate hashes, exact commands and per-case logs are recorded.
+The accompanying metric-packet note separately justifies the geometric
+cuts. Large checked proof traces need not be retained; their hashes and
+regeneration recipes are preserved with their stated retention status.
 
 \section{Recommended independent checks}
 

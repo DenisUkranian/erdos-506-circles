@@ -1,10 +1,10 @@
 \section{Finite values outside $n=12,13$}
 
-The bundle has computational packages for $n=8,9,10,11,15,16$.  Each has proof notes, exact inputs, manifests and replay commands.  The fourteen-point result now uses the checked independent Lean proof described below; its predecessor computational certificate is withdrawn.  Their roles are summarized in \cref{tab:finite}.
+The bundle has computational packages for $n=8,9,10,11,15,16$. Each has proof notes, exact inputs, manifests and replay commands. The independent restored-centre arguments below establish the fourteen- and fifteen-point results. The predecessor fourteen-point computational certificate remains withdrawn. Their roles are summarized in \cref{tab:finite}.
 
 \begin{table}[ht]
 \centering
-\caption{Finite values outside the two principal new terminal classifications.}
+\caption{Finite values outside the twelve- and thirteen-point cases.}
 \label{tab:finite}
 \begin{tabular}{ccl}
 \toprule
@@ -14,14 +14,60 @@ $n$ & $f(n)$ & Principal ingredients \\
 9  & 25 & exact block DFS; exceptional metric packet obstruction \\
 10 & 33 & carrier collapse; exact $5+5$ and $6+4$ classifications \\
 11 & 41 & complete profile chain; projective and radical-center terminals \\
-14 & 73 & independent Lean proof; predecessor computation withdrawn \\
-15 & 85 & exact orbit enumeration; rational duals; simplicial terminal \\
+14 & 73 & restored-centre Melchior--Langer identity \\
+15 & 85 & restored-centre Melchior--Langer identity \\
 16 & 99 & weighted inversion; rich-line cap; six seven-circle obstruction \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 The finite packages use published line-arrangement inputs only in their stated forms.  Notably, eleven projective lines cannot have seventeen triple points \cite{dumnicki2016}, and the small-line classification work of K\"uhne, Szemberg and Tutaj-Gasi\'nska supplies additional extremal exclusions \cite{kuhne2024}.  The archive records an external-input ledger and avoids silently strengthening any cited theorem.
+
+\paragraph{Ten-point metric cuts and certificates.}
+The canonical SAT generator uses four families of geometric packet
+exclusions. Their validity is a separate obligation from the resulting
+CNF's unsatisfiability. The note
+\path{verification/independent/replay/N10_METRIC_CUTS.md}
+gives explicit chord-product, chord-sum and collinearity derivations for
+the first three packets and identifies the retained antipodal
+radical-axis proof for the fourth. A separate native replay regenerates
+all 61 AA and 61 AB inputs and requires both DRAT and LRAT certificate
+checks. These are computational certificates, not Lean proof terms.
+
+\paragraph{Eleven-point terminal coverage.}
+The fresh audit found that the archived phase runner did not regenerate
+some $B=54$ support censuses, and that finding one incidence completion
+did not establish coverage of every completion by the accompanying
+coordinate obstructions. The current replacements are recorded in
+\path{verification/independent/}. For $k=b_5=4,5,6$, write
+$b_3=17+2k$, $b_4=37-3k$, and let $a_j$ count points on $j$ five-blocks.
+The local incidence bound gives $j\le5$. With
+$I=\sum_j\binom j2a_j\le k(k-1)$ and
+$R=\sum_j((1-j)\bmod3)a_j$, elementary coefficient inequalities give
+\[
+ R\ge25k-55-3I,\qquad R\ge10k-22-I.
+\]
+These yield $R\ge9,10,8$, respectively. The exact restored budget is
+\[
+ Q+9(40-q)+7\ell_4+16\ell_5=k+2,
+ \qquad Q=\sum_p\kappa_p.
+\]
+Comparing residues excludes every case except $k=6$, $\ell_4=\ell_5=0$,
+with degree histogram $(0,2,0,8,1,0)$. Every pair of its six five-blocks
+must intersect twice. A block through the unique degree-four point then
+has total intersection count ten, but that point contributes three and
+every other point contributes zero or two, a parity contradiction.
+
+For $k=7$, the same budget and residue analysis reduce to the general
+eleven-line rows $(t_2,t_3,t_4,t_5)=(4,15,1,0)$ and $(7,10,3,0)$.
+All sixteen and thirty-four rooted instances, respectively, are freshly
+excluded by the corrected general allowable-sequence search. This uses
+no twelve-point theorem or retained negative summary. The earlier
+$k=3$ support list is independently regenerated from all Venn-region
+counts: fifteen Venn types with the three blocks labelled give exactly
+seven orbits under block permutations.
+These replacements close the stated coverage gaps without treating the
+old first-completion searches as universal certificates.
 
 
 \paragraph{Correction for fourteen points.}
@@ -33,11 +79,48 @@ realizability of that witness is not asserted.  Separate quota searches also
 lacked a justified enumeration of their root orders.  The old local
 exclusion and its downstream finite terminals are not used as a proof here.
 
-The replacement is the independently developed formal proof
-\cite{wronaformal2026}.  The audited endpoint states directly that every
-fourteen-point finite subset of the real Euclidean plane that is neither
-collinear nor cospherical determines at least 73 proper circles.  Its
-geometric-principle parameters are discharged internally.  The usual
-construction gives equality.  The exact source pin, disclosed import-only
-patch, statement bridge and successful axiom audit accompany the release;
-this does not retroactively certify the withdrawn Python/C++ route.
+\paragraph{An independent proof for fourteen points.}
+Suppose $q\le72$. The carrier-pair bound of \cref{eq:carrier}, for carrier
+sizes $8,9,10,11,12,13$, gives respectively
+$85,121,131,136,115,73$ proper circles. A line carrier gives at least as
+strong a bound. Thus every block has size at most seven, and
+\[
+ T=b_3+4b_4+10b_5+20b_6+35b_7=\binom{14}{3}=364.
+\]
+Each inverted set has thirteen points and at most six collinear. Langer
+therefore applies; its integer incidence count is at least
+$\lceil13\cdot16/3\rceil=70$. The summed Melchior and Langer slacks and
+the restored-centre bound are
+\begin{align*}
+ K&=3b_3-5b_5-12b_6-21b_7-42\ge0,\\
+ A&=6b_3+12b_4+20b_5+30b_6+42b_7-980\ge0,\\
+ U&=182+K-9(B-72)\ge0.
+\end{align*}
+But direct expansion gives
+\[
+ 20K+15A+28U+12b_5+18b_6=6524-18T=-28,
+\]
+contradicting nonnegativity. Thirteen points on a circle consisting of
+six antipodal pairs and one additional point, together with the centre,
+attain $1+\binom{13}{2}-6=73$. This proves $f(14)=73$ without the
+withdrawn search or an external all-$n$ formal theorem.
+
+\paragraph{An independent proof for fifteen points.}
+Suppose $q\le84$. For carrier sizes $8,\ldots,14$, the carrier bounds
+are $85,133,151,171,163,139,85$, so again every block has size at most
+seven. Now $T=\binom{15}{3}=455$. Each inverted set has fourteen
+points and at most six collinear, giving a local integer incidence
+minimum $\lceil14\cdot17/3\rceil=80$. Thus
+\begin{align*}
+ K&=3b_3-5b_5-12b_6-21b_7-45\ge0,\\
+ A&=6b_3+12b_4+20b_5+30b_6+42b_7-1200\ge0,\\
+ U&=210+K-9(B-84)\ge0.
+\end{align*}
+The exact contradiction is
+\[
+ 10K+20A+30U+23b_3+2b_4+10b_6+25b_7=3180-7T=-5.
+\]
+Seven antipodal pairs on a circle and its centre attain
+$1+\binom{14}{2}-7=85$. The older orbit searches remain separate
+computational checks. Neither argument retroactively certifies an
+archived program or enumeration.

@@ -1,5 +1,16 @@
 # Changelog
 
+## Main-branch audit additions — 1 December 2026
+
+- removed the recently vendored full Wrona development and its integration workflow, restoring the preceding tree;
+- preserved the corrected twelve-point proof, earlier individual checks, optional external replay wrappers, original names and immutable release assets;
+- added separate restored-centre proofs for thirteen, fourteen and fifteen points, with explicit external inputs and small conditional Lean arithmetic checks;
+- replaced identified eleven-point terminal-coverage gaps and regenerated the missing three-five-block support census;
+- added authenticated fresh replay tools and strict input/output checks, keeping them separate from the frozen release builder;
+- corrected manuscript statements about fresh enumeration coverage and the scope of formal verification.
+
+These are source-revision additions, not a silent replacement or renumbering of `v1.0.3`. See the [dated audit](verification/audit/2026-12-01/README.md) for actual execution coverage.
+
 ## 1.0.3 — substantive proof correction (30 November 2026)
 
 - replaced the invalid twelve-point proof path with a full-domain argument and fresh terminal checks;

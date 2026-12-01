@@ -1,0 +1,79 @@
+{
+  "tag": "v1.0.3",
+  "status": "PASS",
+  "assets": [
+    {
+      "name": "arxiv-source.zip",
+      "bytes": 22737,
+      "sha256": "88b6d4310be91d91802e01df674a1d3055883c858da7391e3e190a28cc004b3b",
+      "manifest_digest": "88b6d4310be91d91802e01df674a1d3055883c858da7391e3e190a28cc004b3b",
+      "checked_manifest": true,
+      "seconds": 14.244
+    },
+    {
+      "name": "ASSET_SHA256SUMS.txt",
+      "bytes": 719,
+      "sha256": "5b5b4188751969a43c8c13a40526ad6bea0591df2f446d145acf0c56725e9f6c",
+      "manifest_digest": null,
+      "checked_manifest": false,
+      "seconds": 14.148
+    },
+    {
+      "name": "Erdos506.zip",
+      "bytes": 14134351,
+      "sha256": "851dbe38d070b2df1f877a4409eefb5a2933d586a7fa8511f58083c9851536fd",
+      "manifest_digest": "851dbe38d070b2df1f877a4409eefb5a2933d586a7fa8511f58083c9851536fd",
+      "checked_manifest": true,
+      "seconds": 0.329
+    },
+    {
+      "name": "Erdos506.zip.sha256",
+      "bytes": 79,
+      "sha256": "72ffdf430d4d1b900f83c9e99cfd7b0574f0128f836dc17a2debfd60177a508b",
+      "manifest_digest": "72ffdf430d4d1b900f83c9e99cfd7b0574f0128f836dc17a2debfd60177a508b",
+      "checked_manifest": true,
+      "seconds": 13.773
+    },
+    {
+      "name": "Erdos506_AUDIT_v1.0.3.zip",
+      "bytes": 249233,
+      "sha256": "0a6e410bb68fd5e07725bc4e13585de1956223449d31ecaeb64d428648b26833",
+      "manifest_digest": "0a6e410bb68fd5e07725bc4e13585de1956223449d31ecaeb64d428648b26833",
+      "checked_manifest": true,
+      "seconds": 14.806
+    },
+    {
+      "name": "Erdos506_AUDIT_v1.0.3.zip.sha256",
+      "bytes": 92,
+      "sha256": "e23b13862eb362cc7891b401e44024a3738327bbc412201954a0a2b954604a66",
+      "manifest_digest": "e23b13862eb362cc7891b401e44024a3738327bbc412201954a0a2b954604a66",
+      "checked_manifest": true,
+      "seconds": 14.623
+    },
+    {
+      "name": "erdos506_computational_supplement.pdf",
+      "bytes": 285004,
+      "sha256": "9513408a5004b9e089a6932b8472f3208962853c6c85ea63ddea4564378c8738",
+      "manifest_digest": "9513408a5004b9e089a6932b8472f3208962853c6c85ea63ddea4564378c8738",
+      "checked_manifest": true,
+      "seconds": 14.651
+    },
+    {
+      "name": "erdos506_preprint.pdf",
+      "bytes": 386052,
+      "sha256": "0f9cdcccb58c6e74e78b4a53baa172d02f93f1ab95b9b4d8586988fda194303e",
+      "manifest_digest": "0f9cdcccb58c6e74e78b4a53baa172d02f93f1ab95b9b4d8586988fda194303e",
+      "checked_manifest": true,
+      "seconds": 13.337
+    },
+    {
+      "name": "supplement-source.zip",
+      "bytes": 11015,
+      "sha256": "c4042550326c12554657943cdb0999f3703266f29a72b5a8c76fcfa2ab57da22",
+      "manifest_digest": "c4042550326c12554657943cdb0999f3703266f29a72b5a8c76fcfa2ab57da22",
+      "checked_manifest": true,
+      "seconds": 13.241
+    }
+  ],
+  "scope": "Artifact identity and archive integrity, not mathematical correctness."
+}

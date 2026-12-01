@@ -1,0 +1,485 @@
+{
+  "status": "PASSED",
+  "started_utc": "2026-12-01T14:06:39.782363+00:00",
+  "scope": "Independent arithmetic checks; geometric hypotheses remain explicit",
+  "source_sha256": {
+    "verify_n11_B54_residues.py": "6db5034b6d3783df4806505c9be865e1c0c8fddd4b5e16ed974ed60e12875655",
+    "verify_n13_restored_centre.py": "bf6dbf43cfb52684cd647c7e394bfe5599fa12236b71864800c40078e42e9426",
+    "verify_n14_restored_centre.py": "f8899d3a91129f8bc3838b2dbdf9c8125d362faf65fdbaffbf4f105534525a22",
+    "verify_n15_restored_centre.py": "48c0ab143c96901d4475f215b90d2e9f1704da3648be5c45a09525774e074705",
+    "verify_n11_B54_seven_five_blocks.py": "cf63242626d9c52386dbef52d7b67b25e73571d93720c6fa487864ca862b3b98",
+    "RestoredCentreArithmetic.lean": "48d6d0f21ddef0df502ee0b29d9e9cf4ca1770d85cb72b04c4e9b6cd121cfaee",
+    "run_checks.py": "b09f15b48d9ae356b121e227b3feb0faef8096e8fb0019374ab20d43658d1312"
+  },
+  "python_version": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "runs": [
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "/workspace/scratch/29bd2341b9b2/reaudit506/repo/verification/independent/verify_n11_B54_residues.py"
+      ],
+      "returncode": 0,
+      "seconds": 0.292,
+      "log": "verify_n11_B54_residues.py.log",
+      "log_sha256": "d06b356141c2b6b07669e52e4b32a51cb5aae24e3a8e389b72bd62b16a949f4d",
+      "result": {
+        "status": "PASS",
+        "profiles": {
+          "4": {
+            "profile": [
+              25,
+              25,
+              4,
+              0
+            ],
+            "line_budgets": [
+              [
+                0,
+                0,
+                0,
+                6
+              ]
+            ],
+            "degree_histogram_count": 8,
+            "minimum_R": 9,
+            "equality_histograms": []
+          },
+          "5": {
+            "profile": [
+              27,
+              22,
+              5,
+              0
+            ],
+            "line_budgets": [
+              [
+                0,
+                0,
+                0,
+                7
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ]
+            ],
+            "degree_histogram_count": 10,
+            "minimum_R": 10,
+            "equality_histograms": []
+          },
+          "6": {
+            "profile": [
+              29,
+              19,
+              6,
+              0
+            ],
+            "line_budgets": [
+              [
+                0,
+                0,
+                0,
+                8
+              ],
+              [
+                0,
+                1,
+                0,
+                1
+              ]
+            ],
+            "degree_histogram_count": 10,
+            "minimum_R": 8,
+            "equality_histograms": [
+              [
+                0,
+                2,
+                0,
+                8,
+                1,
+                0
+              ]
+            ]
+          }
+        },
+        "uses_archived_orbit_data": false,
+        "uses_Cuntz_classification": false
+      }
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "/workspace/scratch/29bd2341b9b2/reaudit506/repo/verification/independent/verify_n13_restored_centre.py"
+      ],
+      "returncode": 0,
+      "seconds": 0.107,
+      "log": "verify_n13_restored_centre.py.log",
+      "log_sha256": "0cbdcaba0fa0879b0414f4216bc979541facbb2e226ecfef2b7c5d944f844fce",
+      "result": {
+        "status": "PASS",
+        "circle_carrier_bounds": {
+          "7": 64,
+          "8": 81,
+          "9": 105,
+          "10": 106,
+          "11": 96,
+          "12": 61
+        },
+        "local_rows_from_basic_inequalities_and_Cuntz": 256,
+        "raw_global_profiles": 1411,
+        "aggregate_survivors": [
+          [
+            78,
+            36,
+            35,
+            3,
+            4,
+            6,
+            36,
+            0
+          ],
+          [
+            78,
+            38,
+            32,
+            4,
+            4,
+            7,
+            32,
+            1
+          ]
+        ],
+        "four_six_block_degree_patterns": [
+          [
+            0,
+            2,
+            11,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            9,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            12,
+            0,
+            0
+          ]
+        ],
+        "independent_of_archived_n13_tables": true
+      }
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "/workspace/scratch/29bd2341b9b2/reaudit506/repo/verification/independent/verify_n14_restored_centre.py"
+      ],
+      "returncode": 0,
+      "seconds": 0.075,
+      "log": "verify_n14_restored_centre.py.log",
+      "log_sha256": "17cb63950a3999d672b11e35c39d767671cc3a5fc462bb5607ed72a055f34830",
+      "result": {
+        "status": "PASS",
+        "carrier_bounds": {
+          "8": {
+            "circle": 85,
+            "line": 108
+          },
+          "9": {
+            "circle": 121,
+            "line": 140
+          },
+          "10": {
+            "circle": 131,
+            "line": 150
+          },
+          "11": {
+            "circle": 136,
+            "line": 150
+          },
+          "12": {
+            "circle": 115,
+            "line": 126
+          },
+          "13": {
+            "circle": 73,
+            "line": 78
+          }
+        },
+        "local_Langer_incidence_minimum": 70,
+        "dual_multipliers_K_A_U": [
+          20,
+          15,
+          28
+        ],
+        "strict_gap": -28,
+        "finite_classification_inputs": [],
+        "archived_search_inputs": []
+      }
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "/workspace/scratch/29bd2341b9b2/reaudit506/repo/verification/independent/verify_n15_restored_centre.py"
+      ],
+      "returncode": 0,
+      "seconds": 0.075,
+      "log": "verify_n15_restored_centre.py.log",
+      "log_sha256": "2932da34728444cf82dfbba44551b2a02228bc185d06a85555a009d5abb06d9a",
+      "result": {
+        "status": "PASS",
+        "carrier_bounds": {
+          "8": {
+            "circle": 85,
+            "line": 112
+          },
+          "9": {
+            "circle": 133,
+            "line": 156
+          },
+          "10": {
+            "circle": 151,
+            "line": 175
+          },
+          "11": {
+            "circle": 171,
+            "line": 190
+          },
+          "12": {
+            "circle": 163,
+            "line": 180
+          },
+          "13": {
+            "circle": 139,
+            "line": 150
+          },
+          "14": {
+            "circle": 85,
+            "line": 91
+          }
+        },
+        "local_Langer_incidence_minimum": 80,
+        "dual_multipliers_K_A_U": [
+          10,
+          20,
+          30
+        ],
+        "strict_gap": -5,
+        "finite_classification_inputs": [],
+        "archived_search_inputs": []
+      }
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "/workspace/scratch/29bd2341b9b2/reaudit506/repo/verification/independent/verify_n11_B54_seven_five_blocks.py",
+        "--source",
+        "/workspace/scratch/29bd2341b9b2/reaudit506/repo/verification/n12/local/root_allowable.cpp"
+      ],
+      "returncode": 0,
+      "seconds": 3.706,
+      "log": "verify_n11_B54_seven_five_blocks.py.log",
+      "log_sha256": "f2873e9a931352a81253751d5923cac6e7efee3278fce62ab6453d9b0b595ce0",
+      "result": {
+        "line_budgets": [
+          [
+            0,
+            0,
+            0,
+            9
+          ],
+          [
+            0,
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "degree_histogram_count": 8,
+        "no_four_line_histograms": [
+          [
+            [
+              0,
+              0,
+              0,
+              9,
+              2,
+              0
+            ],
+            39,
+            9
+          ],
+          [
+            [
+              0,
+              0,
+              1,
+              7,
+              3,
+              0
+            ],
+            40,
+            9
+          ],
+          [
+            [
+              0,
+              0,
+              2,
+              5,
+              4,
+              0
+            ],
+            41,
+            9
+          ],
+          [
+            [
+              0,
+              0,
+              3,
+              3,
+              5,
+              0
+            ],
+            42,
+            9
+          ],
+          [
+            [
+              0,
+              1,
+              0,
+              6,
+              4,
+              0
+            ],
+            42,
+            6
+          ]
+        ],
+        "one_four_line_histograms": [
+          [
+            [
+              0,
+              1,
+              0,
+              6,
+              4,
+              0
+            ],
+            42,
+            6
+          ]
+        ],
+        "status": "PASS",
+        "general_line_exclusions": [
+          {
+            "row": [
+              4,
+              15,
+              1,
+              0
+            ],
+            "root_jobs": 16,
+            "negative_jobs": 16,
+            "total_nodes": 15276
+          },
+          {
+            "row": [
+              7,
+              10,
+              3,
+              0
+            ],
+            "root_jobs": 34,
+            "negative_jobs": 34,
+            "total_nodes": 1033410
+          }
+        ],
+        "generic_source_sha256": "c72142af7ee744383a9e8c7e08bad92337b570c90e84c1799903ce089caa0429",
+        "uses_retained_NO_summaries": false,
+        "uses_n12_theorem": false,
+        "uses_archived_n11_orbit_census": false
+      }
+    },
+    {
+      "command": [
+        "/workspace/scratch/29bd2341b9b2/reaudit506/toolchain/lean-4.30.0-linux/bin/lean",
+        "--version"
+      ],
+      "returncode": 0,
+      "seconds": 0.052,
+      "log": "lean-version.log",
+      "log_sha256": "963ab67a3ef59d64c6bc2de05df3f9c3cc51880caae2f86e45233b6b6d01ee55"
+    },
+    {
+      "command": [
+        "/workspace/scratch/29bd2341b9b2/reaudit506/toolchain/lean-4.30.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "RestoredCentreArithmetic.lean"
+      ],
+      "returncode": 0,
+      "seconds": 6.118,
+      "log": "lean-arithmetic.log",
+      "log_sha256": "5b00e321dafb6e82666e164f0ab7ef486e1e0c94e7420a125e6ec74b37b656d6"
+    }
+  ],
+  "lean_requested": true,
+  "lean_axioms": {
+    "thirteen_profiles": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "four_six_block_degrees": [
+      "Quot.sound",
+      "propext"
+    ],
+    "thirteen_contradiction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fourteen_contradiction": [
+      "Quot.sound",
+      "propext"
+    ],
+    "fifteen_contradiction": [
+      "Quot.sound",
+      "propext"
+    ],
+    "eleven_four_five_blocks": [
+      "Quot.sound",
+      "propext"
+    ],
+    "eleven_five_five_blocks": [
+      "Quot.sound",
+      "propext"
+    ],
+    "eleven_six_five_blocks": [
+      "Quot.sound",
+      "propext"
+    ],
+    "eleven_six_equality": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "finished_utc": "2026-12-01T14:06:50.217761+00:00"
+}

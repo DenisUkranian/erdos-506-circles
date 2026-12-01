@@ -1,0 +1,86 @@
+[
+  {
+    "name": "dynamic",
+    "original": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B81/lower/verify_B81_fixed_five_line21_dynamic.cpp",
+    "original_sha256": "5a6bb9c0cc41a35a77e02f6f9c06c3d0e59fdeac70b9ccc8d6e50cad4b7fd8c9",
+    "expected_original_sha256": "5a6bb9c0cc41a35a77e02f6f9c06c3d0e59fdeac70b9ccc8d6e50cad4b7fd8c9",
+    "original_hash_authenticated": true,
+    "patched": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/generated/dynamic.cpp",
+    "patched_sha256": "8f1da746bd6a55a1baa4dcf310522c4ace1306f1757a40fa125ab2f62a3cf09b",
+    "standard": "c++17",
+    "search_logic_unchanged": true,
+    "header_sha256": "dfcf7d1e697b7f26823d5408ab31410799aa50c277c38b6201a7996e04ea8557",
+    "compile_command": [
+      "g++",
+      "-O3",
+      "-std=c++17",
+      "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/generated/dynamic.cpp",
+      "-o",
+      "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/generated/dynamic"
+    ],
+    "compile_returncode": 0
+  },
+  {
+    "name": "k11_128",
+    "original": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B81/nested/Erdos506_N13_B81_K11_COMPLETE_2026-08-21_v73/Erdos506_N13_B81_K11_COMPLETE_2026-08-21_v73/verify_B81_fixed_five_line21_128.cpp",
+    "original_sha256": "dc23b9c2a16d633f79ec03a625d4fe92129425fd98f9a9ded5a207048ff3e9c0",
+    "expected_original_sha256": "dc23b9c2a16d633f79ec03a625d4fe92129425fd98f9a9ded5a207048ff3e9c0",
+    "original_hash_authenticated": true,
+    "patched": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/generated/k11_128.cpp",
+    "patched_sha256": "9fbcde284c92e2accc068f2b43db8cb1ad1062cb7ac4a2625322302d584f4340",
+    "standard": "c++17",
+    "search_logic_unchanged": true,
+    "header_sha256": "dfcf7d1e697b7f26823d5408ab31410799aa50c277c38b6201a7996e04ea8557",
+    "compile_command": [
+      "g++",
+      "-O3",
+      "-std=c++17",
+      "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/generated/k11_128.cpp",
+      "-o",
+      "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/generated/k11_128"
+    ],
+    "compile_returncode": 0
+  },
+  {
+    "name": "k12_64",
+    "original": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B81/nested/Erdos506_N13_B81_K12_COMPLETE_2026-08-21_v71/erdos506_n13_v71/verify_B81_fixed_five_line21.cpp",
+    "original_sha256": "f05cca68284cffe7ff3ac16d477499e70db088a99cd548cbe585b5a734f1c66b",
+    "expected_original_sha256": "f05cca68284cffe7ff3ac16d477499e70db088a99cd548cbe585b5a734f1c66b",
+    "original_hash_authenticated": true,
+    "patched": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/generated/k12_64.cpp",
+    "patched_sha256": "98e5b0a46ad8d2d5669edfaba912d9073ff0a0d593df4d98fd0cf5bca712055b",
+    "standard": "c++20",
+    "search_logic_unchanged": true,
+    "header_sha256": "dfcf7d1e697b7f26823d5408ab31410799aa50c277c38b6201a7996e04ea8557",
+    "compile_command": [
+      "g++",
+      "-O3",
+      "-std=c++20",
+      "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/generated/k12_64.cpp",
+      "-o",
+      "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/generated/k12_64"
+    ],
+    "compile_returncode": 0
+  },
+  {
+    "name": "k13",
+    "original": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/fresh/B81/nested/Erdos506_N13_B81_K13_CORRECTED_2026-08-21_v69/erdos506_n13_v69/verify_k13_corrected.cpp",
+    "original_sha256": "7142dcc53891dc23dd310e6bd8dc657ade02331298bc1a354ceb7462aa504ee2",
+    "expected_original_sha256": "7142dcc53891dc23dd310e6bd8dc657ade02331298bc1a354ceb7462aa504ee2",
+    "original_hash_authenticated": true,
+    "patched": "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/generated/k13.cpp",
+    "patched_sha256": "006b98a97b2047417934205998348eb93bf6fd698b4ee6c647ee48db9daf42a4",
+    "standard": "c++20",
+    "search_logic_unchanged": true,
+    "header_sha256": "dfcf7d1e697b7f26823d5408ab31410799aa50c277c38b6201a7996e04ea8557",
+    "compile_command": [
+      "g++",
+      "-O3",
+      "-std=c++20",
+      "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/generated/k13.cpp",
+      "-o",
+      "/workspace/scratch/29bd2341b9b2/reaudit506/n13-work/patches/generated/k13"
+    ],
+    "compile_returncode": 0
+  }
+]

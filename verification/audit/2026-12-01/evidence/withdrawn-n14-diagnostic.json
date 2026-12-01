@@ -1,0 +1,181 @@
+{
+  "status": "PASS",
+  "positive": {
+    "status": "VERIFIED_ALLOWABLE_TRACE",
+    "wires": 12,
+    "projective_pseudolines": 13,
+    "pair_count": 78,
+    "root_groups": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      1,
+      4
+    ],
+    "finite_events": 19,
+    "initial_inversions": 8,
+    "finite_pair_budget": 58,
+    "multiplicities": [
+      11,
+      9,
+      5,
+      1,
+      0
+    ],
+    "melchior_defect": 1,
+    "vertices": [
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3,
+        12
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        5,
+        6,
+        12
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      [
+        5,
+        7,
+        11
+      ],
+      [
+        2,
+        4,
+        6,
+        11
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        5,
+        10
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        1,
+        3,
+        11
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        1,
+        4,
+        7,
+        10
+      ],
+      [
+        1,
+        5,
+        9
+      ],
+      [
+        0,
+        3,
+        6,
+        10
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        4,
+        9
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        3,
+        7,
+        9
+      ],
+      [
+        0,
+        1,
+        2,
+        8
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        3,
+        4,
+        5,
+        8
+      ],
+      [
+        6,
+        7,
+        8
+      ]
+    ],
+    "scope": "Positive allowable-sequence witness only; straight-line realizability is not established."
+  },
+  "negative_controls": [
+    {
+      "name": "deleted_move",
+      "rejected": true,
+      "reason": "Some finite events were not performed"
+    },
+    {
+      "name": "duplicate_move",
+      "rejected": true,
+      "reason": "Move 19 does not reverse an increasing block"
+    },
+    {
+      "name": "wrong_initial",
+      "rejected": true,
+      "reason": "Initial permutation mismatch"
+    },
+    {
+      "name": "wrong_residual",
+      "rejected": true,
+      "reason": "Residual events must be t-a"
+    }
+  ],
+  "scope": "Checks the published defect witness; does not repair or certify the withdrawn n14 computational proof."
+}

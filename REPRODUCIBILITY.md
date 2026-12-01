@@ -1,5 +1,46 @@
 # Reproducibility protocol
 
+## 1 December independent checks
+
+The recently vendored full formalization has been removed. The corrected earlier
+repository structure and frozen release bytes remain available. The new
+[individual-case checks](verification/independent/README.md) and
+[fresh audit record](verification/audit/2026-12-01/README.md) supplement that release.
+The new `n=13,14,15` geometric arguments do not depend on an external all-`n`
+formalization. Their Lean file proves explicitly conditional integer consequences.
+
+```bash
+python3 verification/independent/run_checks.py \
+  --lean /path/to/lean-4.30.0-linux/bin/lean --n11-seven \
+  --output /tmp/erdos506-independent
+```
+
+Omit `--lean` for the Python arithmetic checks, and omit `--n11-seven` if the
+additional C++ rooted replay is not requested. The reported scope distinguishes
+these modes. The older full dispatcher below deliberately retains the protocol
+of its immutable release, including its external formal comparison.
+
+### Fresh native n10 certificates and n13 searches
+
+The [n10/n11 replay guide](verification/independent/replay/CERTIFIED_REPLAY.md)
+provides pinned native solver/checker builds, geometric and case-coverage notes,
+the complete 122-case certificate replay, and the M3 support regeneration.
+
+For all B80--B83 and local-v63 n13 searches, run from the repository root:
+
+```bash
+python3 verification/audit/2026-12-01/n13/scripts/prepare_fresh_n13.py \
+  --archive verification/Erdos506.zip --workdir /tmp/erdos506-n13-fresh
+python3 /tmp/erdos506-n13-fresh/scripts/run_all_fresh.py
+```
+
+The work directory must be new or empty. Source and input authentication runs
+before and after the searches. The [n13 guide](verification/audit/2026-12-01/n13/patches/README.md)
+also documents strict terminal wrappers and their regression controls. This
+fresh replay is distinct from the frozen aggregate verifier below. It does not
+claim to rerun the historical `B<=79` engines, whose mathematical role is
+superseded by the independent restored-centre proof.
+
 ## Corrected object
 
 Use `Erdos506.zip` from [release v1.0.3](https://github.com/DenisUkranian/erdos-506-circles/releases/tag/v1.0.3), SHA-256:
@@ -30,7 +71,7 @@ python3 verification/lean/verify.py --checkout /path/to/lean506-review --jobs 2
 
 This prepares the pinned project and builds the real Euclidean endpoints and their axiom audits. Network access may be needed to prepare the toolchain, source, and dependency cache. The full upstream development and toolchain are not vendored in `Erdos506.zip`. An already prepared pinned source can be used with `--source`; see the script’s help for reuse of an isolated worktree. `--fresh` requests an additional environment replay through Lean’s kernel.
 
-## Full active replay
+## Frozen v1.0.3 full replay
 
 ```bash
 bash verify_repository.sh --full --lean-source /path/to/lean506-review
@@ -43,9 +84,9 @@ cd Erdos506
 python3 verify.py --full --lean-source /path/to/lean506-review
 ```
 
-The formal stage must actually execute before `ERDOS506_FULL_REPLAY=PASSED` can be issued. No retained log substitutes for it. The legacy fourteen-point scripts explicitly stop as noncertifying; their old successful outputs are historical execution records. The separate Lean proof supplies the fourteen-point result.
+In this frozen-release protocol, the formal stage must actually execute before `ERDOS506_FULL_REPLAY=PASSED` can be issued. No retained log substitutes for it. The legacy fourteen-point scripts explicitly stop as noncertifying; their old successful outputs are historical execution records. That protocol uses the separate Lean proof for fourteen points. The current independent manuscript instead establishes the result through the restored-centre argument in `verification/independent/n14-restored-centre-proof.md`.
 
-The computational stages require Python 3, a C++ compiler, Node.js, Bash, and `unzip`. The archive retains the checksummed `cadical-wasm@0.1.2`, SymPy 1.14.0, and mpmath 1.3.0 dependencies. After Lean preparation, these replays can run offline. Do not use Python `-O`: required assertions must remain enabled, and the archive’s assertion-based entry points reject that mode.
+The computational stages require Python 3, a C++ compiler, Node.js, Bash, and `unzip`. The archive retains the checksummed `cadical-wasm@0.1.2`, SymPy 1.14.0, and mpmath 1.3.0 dependencies. After Lean preparation, these replays can run offline. Do not use Python `-O`: required assertions must remain enabled. The current outer dispatchers and supplied audit helpers reject optimized execution; some archived inner helpers rely on assertions without such a guard.
 
 The full path runs all 61 AA and 61 AB ten-point branches and the complete new twelve-point domain and terminal checks. Thirteen-point packages audit exact retained certificates at their documented scope; this is not a new billion-node search. Retain stdout, commands, source hashes, tool versions, and exit codes. A timeout, missing input, nonzero solver exit, or unrecognized solver response is not an impossibility certificate.
 
@@ -76,4 +117,4 @@ The builder authenticates the predecessor, uses the frozen n12 manifest as an al
 
 ## What the audit establishes
 
-The exact completed runs and their boundaries are recorded in [FINAL_RELEASE_AUDIT.md](FINAL_RELEASE_AUDIT.md). In particular, compilation and formal axiom checks, fresh enumeration, retained-certificate validation, historical invalid runs, and packaging checks are reported separately. A numerical probability such as 99.9% is not inferred from a count of successful tests.
+The current completed runs and their boundaries are recorded in the [1 December audit](verification/audit/2026-12-01/README.md). [FINAL_RELEASE_AUDIT.md](FINAL_RELEASE_AUDIT.md) remains the earlier frozen-release record. Compilation and formal axiom checks, fresh enumeration, retained-certificate validation, historical invalid runs, and packaging checks are reported separately. A numerical probability such as 99.9% is not inferred from a count of successful tests.

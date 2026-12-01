@@ -1,0 +1,60 @@
+{
+  "status": "PASSED",
+  "fresh": true,
+  "cached_archive_results_used": false,
+  "negative_pair_slack_cases": 336,
+  "elapsed_seconds": 1706.42,
+  "original_summary_sha256": "7b4fb7ff60ebd853f51375bc682f2166049500171eb972a56b154b34378e3f04",
+  "full_summary_in_evidence_archive": "results/B81/summary.json",
+  "commands": "../../SOURCE_COMMAND_MANIFEST.json",
+  "combined_log": "../../logs/B81.log",
+  "five_system_counts": {
+    "9": 384,
+    "10": 35326,
+    "11": 13418,
+    "12": 295,
+    "13": 172
+  },
+  "terminal_totals": {
+    "9": {
+      "systems": 384,
+      "survivors": 0,
+      "nodes": 4923172,
+      "full": 0,
+      "line_tests": 0,
+      "line_nodes": 0
+    },
+    "10": {
+      "systems": 35326,
+      "survivors": 0,
+      "nodes": 88418919,
+      "full": 0,
+      "line_tests": 0,
+      "line_nodes": 0
+    },
+    "11": {
+      "systems": 13418,
+      "survivors": 0,
+      "nodes": 653619,
+      "full": 0,
+      "line_tests": 0,
+      "line_nodes": 0
+    },
+    "12": {
+      "systems": 295,
+      "survivors": 0,
+      "nodes": 579192,
+      "full": 0,
+      "line_tests": 0,
+      "line_nodes": 0
+    },
+    "13": {
+      "systems": 172,
+      "survivors": 0,
+      "nodes": 2961456,
+      "full": 42,
+      "line_tests": 42,
+      "line_nodes": 6665206
+    }
+  }
+}

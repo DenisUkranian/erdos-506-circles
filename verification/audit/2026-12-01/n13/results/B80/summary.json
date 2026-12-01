@@ -1,0 +1,14 @@
+{
+  "status": "PASSED",
+  "fresh": true,
+  "cached_results_used": false,
+  "source_sha256": "efbc9c50a98b15a720ed9cf8257ba11b5d71f03a5801c9af3c2eaed909d82cdd",
+  "allowed_sha256": "d57dea2fbae28776abeb2c492890d57b9c97b110d27b0ca22511884e84cb92cb",
+  "branches": 695,
+  "nodes5": 5829152493,
+  "elapsed_seconds": 1364.902,
+  "original_summary_sha256": "88510b75b9dab2829422690e7bc4981fc9b2ec9acf380b55a4f3ffdf8afe91c8",
+  "full_summary_in_evidence_archive": "results/B80/summary.json",
+  "commands": "../../SOURCE_COMMAND_MANIFEST.json",
+  "combined_log": "../../logs/B80.log"
+}
