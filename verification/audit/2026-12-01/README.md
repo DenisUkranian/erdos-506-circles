@@ -3,6 +3,8 @@
 **Working status: final computational stages are still running. This record is
 being prepared and must not yet be cited as a completed all-case replay.**
 
+**Checker correction and interruption:** the original C LRAT checker falsely accepted invalid proofs. Its success outputs are no longer counted as a reliable independent gate. Every canonical n=10 case must pass the replacement CakeML checker. The local environment became unavailable before that full replacement sweep completed; no completed 122-case result is claimed. [Reproducer, consequences and current protocol](LRAT_CHECKER_CORRECTION.md).
+
 ## Scope and repository restoration
 
 The project was checked from a fresh checkout and an independently downloaded
@@ -88,6 +90,8 @@ fresh work from preserved historical material.
 | `n=16` and `n>=17` | Fresh exact arithmetic and symbolic checks passed; mathematical reductions reviewed separately. |
 
 ### SAT certificate scope
+
+**The following describes the initial native protocol and its retained observations. Its C LRAT gate is superseded by the mandatory CakeML replacement described above; previous success markers alone are insufficient for final acceptance.**
 
 The native ten-point replay uses the same pinned canonical generator and case
 inventories as the archived WASM path. Completed overlapping inputs were

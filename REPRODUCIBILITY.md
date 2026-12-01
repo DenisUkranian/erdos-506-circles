@@ -22,6 +22,8 @@ of its immutable release, including its external formal comparison.
 
 ### Fresh native n10 certificates and n13 searches
 
+The [checker correction](verification/audit/2026-12-01/LRAT_CHECKER_CORRECTION.md) supersedes the previous C LRAT gate. Its old success messages are insufficient independent validation. Every canonical case now requires a successful CakeML check in addition to authenticated native/DRAT evidence. Full replacement verification remains incomplete.
+
 The [n10/n11 replay guide](verification/independent/replay/CERTIFIED_REPLAY.md)
 provides pinned native solver/checker builds, geometric and case-coverage notes,
 the complete 122-case certificate replay, and the M3 support regeneration.

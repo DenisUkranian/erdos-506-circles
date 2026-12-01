@@ -1,0 +1,88 @@
+{
+  "schema": "erdos506-checker-control-observations-v1",
+  "audit_date": "2026-12-01",
+  "scope": "Observed tiny controls only; not canonical project-case verification; this summary does not contain full raw execution logs.",
+  "original_checker": {
+    "repository": "https://github.com/marijnheule/drat-trim",
+    "commit": "2e3b2dc0ecf938addbd779d42877b6ed69d9a985",
+    "binary_sha256": "d7cd7749065f01c1acba7d29290a038eca6e4a194acf50e14c05fbbb24f74a67",
+    "satisfiable_cnf": "p cnf 1 2\n1 0\n1 0\n",
+    "satisfying_assignment": {
+      "1": true
+    },
+    "false_accepted_lrat": [
+      "3 0 1 0\n",
+      "3 0 0\n",
+      "3 1 0 1 -2 0\n4 0 1 0\n"
+    ],
+    "observed_false_acceptance": {
+      "returncode": 0,
+      "marker": "c VERIFIED"
+    },
+    "native_solver_sat": {
+      "returncode": 10,
+      "marker": "s SATISFIABLE"
+    },
+    "separate_drat_rejection": {
+      "proof": "0\n",
+      "returncode": 1,
+      "marker": "s NOT VERIFIED"
+    }
+  },
+  "replacement": {
+    "repository": "https://github.com/tanyongkiam/cake_lpr",
+    "commit": "033aad53d1733bd4b8ca41cf6f1b5fb5d84f8de2",
+    "binary_sha256": "688e465d65451c089fb6509785b4e929e8725d81e3cb1d689b3ec5c600f96ea9",
+    "released_source_checksums_passed": 4,
+    "build_command": [
+      "cc",
+      "-O2",
+      "basis_ffi.c",
+      "cake_lpr.S",
+      "-o",
+      "cake_lpr"
+    ],
+    "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+    "arguments": [
+      "--CML_HEAP_SIZE=512",
+      "--CML_STACK_SIZE=128"
+    ],
+    "acceptance": {
+      "returncode": 0,
+      "stdout": "s VERIFIED UNSAT\n",
+      "stderr": ""
+    },
+    "positive_controls_passed": [
+      "unit_ascii",
+      "unit_binary",
+      "xor_ascii",
+      "pigeonhole_ascii",
+      "unit_ascii_stdin",
+      "unit_binary_stdin",
+      "unit_gzip_stream"
+    ],
+    "negative_controls_passed": [
+      "false_empty_one_hint",
+      "false_empty_no_hint",
+      "prefix_conflict_epoch",
+      "wrong_cnf",
+      "no_final_empty",
+      "empty_file",
+      "truncated_file",
+      "malformed_file",
+      "missing_proof",
+      "missing_cnf"
+    ],
+    "negative_returncode": 0,
+    "negative_stdout": "",
+    "negative_stderr": "Expected rejection diagnostic, with no success marker.",
+    "additional_native_gzip_encodings_passed": [
+      "text",
+      "binary"
+    ],
+    "canonical_cases_certified_by_this_record": 0,
+    "proof_development_rebuilt_locally": false
+  },
+  "completion": "INCOMPLETE_REPLACEMENT_CANONICAL_SWEEP",
+  "interruption": "Local execution environment became unavailable; pending canonical checks have no inferred outcome."
+}

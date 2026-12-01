@@ -12,6 +12,8 @@ This repository accompanies the preprint **“The Minimum Number of Circles Dete
 running. The dated audit is not yet a completed all-case replay report; completed
 components and the remaining scope are identified explicitly.
 
+**Certificate-checker correction:** the previously used C LRAT checker accepted invalid proofs. Its old success messages are not sufficient independent verification. All canonical n=10 cases now require replacement CakeML checks; full completion is not yet established. See the [reproducer, consequences and execution status](verification/audit/2026-12-01/LRAT_CHECKER_CORRECTION.md).
+
 **Correction dated 30 November 2026:** the audit found substantive defects in the previous twelve-point proof and the previous fourteen-point computational certificate. Version `v1.0.3` supplies a replacement twelve-point proof and withdraws the defective fourteen-point certificate from the active verification path. The mathematical values are unchanged. A separately authored full Lean proof by Rafał Wrona was compiled and checked against literal Euclidean statements. Read [ERRATA.md](ERRATA.md) for the errors, witnesses, repair, and verification boundaries.
 
 [Erdős Problem 506](https://www.erdosproblems.com/506) asks for the minimum number of distinct proper circles determined by triples of points when the points are neither all collinear nor all concyclic. The later paper by Stijn Cambie, Denis Paliy and Rafał Wrona gives short proofs for eight points and every size at least fifteen: [Short Proofs for the Minimum Number of Determined Circles](https://arxiv.org/abs/2610.18918). Its reference to the older archive remains a reference to that historical version; this correction must be read alongside it.
