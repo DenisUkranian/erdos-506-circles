@@ -1,0 +1,12 @@
+{
+  "status": "VALIDATED_EVIDENCE_PREPARED",
+  "source_commit": "7348f3cc4932a47a8c84ea34c480a10b287a523c",
+  "run_id": "46710284268",
+  "run_attempt": "1",
+  "replay_run_attempt": "1",
+  "review_branch": "audit/finite-ci-46710284268-1",
+  "workflow_url": "https://github.com/DenisUkranian/erdos-506-circles/actions/runs/46710284268",
+  "archive_sha256": "b16485a5dbe0599fb0199144ccaca01abe19e95e41135fdd53c5b08bbd22d882",
+  "results_sha256": "8dc08178a65d9484607669f72d8e90554b226e87770f9c981e98269982efc8da",
+  "scope": "Fresh finite replay supplement; n10 SAT, n12, n13 and Lean have separate evidence."
+}
