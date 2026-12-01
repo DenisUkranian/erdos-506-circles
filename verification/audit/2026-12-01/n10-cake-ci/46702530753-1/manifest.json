@@ -1,0 +1,2576 @@
+{
+  "schema": "erdos506-n10-ci-plan-v1",
+  "created_utc": "2026-12-01T17:26:05.468713+00:00",
+  "source_commit": "ba31c66fdf6478f9bfffef8c363429e77dd90cbb",
+  "run_id": "46702530753",
+  "prepare_run_attempt": "1",
+  "archive_sha256": "851dbe38d070b2df1f877a4409eefb5a2933d586a7fa8511f58083c9851536fd",
+  "archive_url": "https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/Erdos506.zip",
+  "nested_base_sha256": "701659ae999fb6404d8624fb8a9d38a84d8faba6ccb583d24119357c28675d6a",
+  "canonical_source_sha256": {
+    "generate_erdos506_n10_max5_circle_cnf.py": "d79345f50626befa9d491e60ccb25c281891846151c12859669946dfa4992ec2",
+    "verify_erdos506_n10_max5_circle_AA_exact.py": "1fa2e528a88e65088118ff9a1e171ddd1543e55bf431c2ab797313bc4ee59604",
+    "verify_erdos506_n10_max5_circle_AB_exact.py": "7ef4a631a11a1bcab406c56919456ba2290cf6d4e18ad2b57bcd2436a9714c43"
+  },
+  "groups": 12,
+  "cases": [
+    {
+      "id": "AB_n5_2_types_7_5_1",
+      "branch": "AB",
+      "name": "n5_2_types_7_5_1",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "7",
+        "5",
+        "1"
+      ],
+      "group": 0,
+      "cnf_sha256": "b1d503c5e8d2c1f7de64991a313b363ddffb1221656fbb23ee11240ce9c0964b",
+      "cnf_bytes": 5201824
+    },
+    {
+      "id": "AB_n5_2_types_8_3_2",
+      "branch": "AB",
+      "name": "n5_2_types_8_3_2",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "8",
+        "3",
+        "2"
+      ],
+      "group": 1,
+      "cnf_sha256": "b9794a2432e48823929bfd79ca848850839fd579b15bbfc28489d55265cb9c19",
+      "cnf_bytes": 5198703
+    },
+    {
+      "id": "AB_n5_3_b4_16_l4_0_L_13",
+      "branch": "AB",
+      "name": "n5_3_b4_16_l4_0_L_13",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13"
+      ],
+      "group": 2,
+      "cnf_sha256": "9691b6c3987f608fc34ede3ed748322923b99ee34443ea3fda4795ab0f73831b",
+      "cnf_bytes": 5132561
+    },
+    {
+      "id": "AA_n5_1_b4_23",
+      "branch": "AA",
+      "name": "n5_1_b4_23",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "23"
+      ],
+      "group": 3,
+      "cnf_sha256": "709b1e84354b17a1823033767de4123b4a8b97be3827b0b89eda8d391cc55f0d",
+      "cnf_bytes": 4626247
+    },
+    {
+      "id": "AA_n5_1_b4_24",
+      "branch": "AA",
+      "name": "n5_1_b4_24",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "24"
+      ],
+      "group": 4,
+      "cnf_sha256": "8b17f9d34c08c1b700cf4941225e107a4046ab58b2ad4570ee502fd23d19f961",
+      "cnf_bytes": 4641004
+    },
+    {
+      "id": "AA_n5_1_b4_22_l4_0_L_13",
+      "branch": "AA",
+      "name": "n5_1_b4_22_l4_0_L_13",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "22",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13"
+      ],
+      "group": 5,
+      "cnf_sha256": "cb179ce9fc0ea21ba19c8f7679fbc91562090d872da91892207b6f45980eb40b",
+      "cnf_bytes": 5183991
+    },
+    {
+      "id": "AA_n5_1_b4_22_l4_0_L_14",
+      "branch": "AA",
+      "name": "n5_1_b4_22_l4_0_L_14",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "22",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "14"
+      ],
+      "group": 6,
+      "cnf_sha256": "9de05410aa5f4071f601083eca8ad7fb4a30389ca84b92ec64001f54c466a7d7",
+      "cnf_bytes": 5228197
+    },
+    {
+      "id": "AA_n5_1_b4_22_l4_0_L_15",
+      "branch": "AA",
+      "name": "n5_1_b4_22_l4_0_L_15",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "22",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "15"
+      ],
+      "group": 7,
+      "cnf_sha256": "b5515792ea7d9c92aa6df27d561bd4e7633d8402262020dd80bbfd7a6a41762f",
+      "cnf_bytes": 5272362
+    },
+    {
+      "id": "AA_n5_1_b4_22_l4_1_L_13",
+      "branch": "AA",
+      "name": "n5_1_b4_22_l4_1_L_13",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "22",
+        "--num-four-lines",
+        "1",
+        "--num-lines",
+        "13"
+      ],
+      "group": 8,
+      "cnf_sha256": "c62154d03258153446c034263ca3614671e6e4a73322e94d65ca04a9d2f7838c",
+      "cnf_bytes": 5195694
+    },
+    {
+      "id": "AA_n5_1_b4_22_l4_1_L_14",
+      "branch": "AA",
+      "name": "n5_1_b4_22_l4_1_L_14",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "22",
+        "--num-four-lines",
+        "1",
+        "--num-lines",
+        "14"
+      ],
+      "group": 9,
+      "cnf_sha256": "579c4586e42a2f6108d096fc22d25523d57051ed43cd756861a023a4b4df3147",
+      "cnf_bytes": 5239900
+    },
+    {
+      "id": "AA_n5_1_b4_22_l4_2_L_13",
+      "branch": "AA",
+      "name": "n5_1_b4_22_l4_2_L_13",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "22",
+        "--num-four-lines",
+        "2",
+        "--num-lines",
+        "13"
+      ],
+      "group": 10,
+      "cnf_sha256": "2ae2f2e24dc322cd913e45036d3459edb58ab2f873aae6b39df360aea4e3b166",
+      "cnf_bytes": 5211748
+    },
+    {
+      "id": "AA_n5_2_b4_20",
+      "branch": "AA",
+      "name": "n5_2_b4_20",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "20"
+      ],
+      "group": 11,
+      "cnf_sha256": "ec9a296574abcdb19d8428e5f2193c0c34b8a0e03067bcaf37cfc0182ad66e8c",
+      "cnf_bytes": 4600852
+    },
+    {
+      "id": "AA_n5_2_b4_21",
+      "branch": "AA",
+      "name": "n5_2_b4_21",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "21"
+      ],
+      "group": 0,
+      "cnf_sha256": "0411740b296aa68bea099b3394d91d8ec9872a67b85be324cf67f0d05fb46460",
+      "cnf_bytes": 4615729
+    },
+    {
+      "id": "AA_n5_2_b4_19_l4_0_L_14",
+      "branch": "AA",
+      "name": "n5_2_b4_19_l4_0_L_14",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "14"
+      ],
+      "group": 1,
+      "cnf_sha256": "512393a467e04a15ec023db64e8b6bfadc10eb5b8bc495798595823e97aab47a",
+      "cnf_bytes": 5202682
+    },
+    {
+      "id": "AA_n5_2_b4_19_l4_0_L_15",
+      "branch": "AA",
+      "name": "n5_2_b4_19_l4_0_L_15",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "15"
+      ],
+      "group": 2,
+      "cnf_sha256": "3b9cf58c35c7469b6754a7150ccd44e76b9440b5ad61c5e67736ad11117af760",
+      "cnf_bytes": 5246847
+    },
+    {
+      "id": "AA_n5_2_b4_19_l4_1_L_13",
+      "branch": "AA",
+      "name": "n5_2_b4_19_l4_1_L_13",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "1",
+        "--num-lines",
+        "13"
+      ],
+      "group": 3,
+      "cnf_sha256": "6e53b7fa6858042de298fa507d224390b5432db48be6d9cafd3e26b123ef2ac8",
+      "cnf_bytes": 5170179
+    },
+    {
+      "id": "AA_n5_2_b4_19_l4_1_L_14",
+      "branch": "AA",
+      "name": "n5_2_b4_19_l4_1_L_14",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "1",
+        "--num-lines",
+        "14"
+      ],
+      "group": 4,
+      "cnf_sha256": "d48ea40ae0bd7e78b86b9e22fda0e9503f1010319a56ac33e6709bfd41f3fcba",
+      "cnf_bytes": 5214385
+    },
+    {
+      "id": "AA_n5_2_b4_19_l4_2_L_13",
+      "branch": "AA",
+      "name": "n5_2_b4_19_l4_2_L_13",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "2",
+        "--num-lines",
+        "13"
+      ],
+      "group": 5,
+      "cnf_sha256": "75291d0bd778fbe05501fd41d39bee8a6a2795445adc81d8ab865900101c59a4",
+      "cnf_bytes": 5186233
+    },
+    {
+      "id": "AA_n5_2_types_5_7_1",
+      "branch": "AA",
+      "name": "n5_2_types_5_7_1",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "5",
+        "7",
+        "1"
+      ],
+      "group": 6,
+      "cnf_sha256": "689fdeb461312f9cd9c2f8db15ddeffa122455e0b91de8c41687f5f68eecd9be",
+      "cnf_bytes": 5201824
+    },
+    {
+      "id": "AA_n5_2_types_6_6_1",
+      "branch": "AA",
+      "name": "n5_2_types_6_6_1",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "6",
+        "6",
+        "1"
+      ],
+      "group": 7,
+      "cnf_sha256": "c98e7557fd1683ce2b2fc968db313596e061daf493aae37b61cce9680f1bf2b4",
+      "cnf_bytes": 5201865
+    },
+    {
+      "id": "AA_n5_2_types_7_4_2",
+      "branch": "AA",
+      "name": "n5_2_types_7_4_2",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "7",
+        "4",
+        "2"
+      ],
+      "group": 8,
+      "cnf_sha256": "e9ad73f3e5f3acd7147592ff2146d0910a2c81f38c2a9913fa9f5e1db0cda7d1",
+      "cnf_bytes": 5198867
+    },
+    {
+      "id": "AA_n5_2_types_7_5_1_orbit_0",
+      "branch": "AA",
+      "name": "n5_2_types_7_5_1_orbit_0",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "7",
+        "5",
+        "1",
+        "--unused-aa-edges",
+        "01",
+        "02",
+        "03"
+      ],
+      "group": 9,
+      "cnf_sha256": "907234c744d553f7f9a6fc2ea5a9a648f57575ca6665d9ed10cf77765c9a9045",
+      "cnf_bytes": 5204032
+    },
+    {
+      "id": "AA_n5_2_types_7_5_1_orbit_1",
+      "branch": "AA",
+      "name": "n5_2_types_7_5_1_orbit_1",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "7",
+        "5",
+        "1",
+        "--unused-aa-edges",
+        "01",
+        "02",
+        "12"
+      ],
+      "group": 10,
+      "cnf_sha256": "ebddc6cbb03fd57dc912ca9756c7bd2fbbce20a20a92b03b072f5a6a2a895139",
+      "cnf_bytes": 5204032
+    },
+    {
+      "id": "AA_n5_2_types_7_5_1_orbit_2",
+      "branch": "AA",
+      "name": "n5_2_types_7_5_1_orbit_2",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "7",
+        "5",
+        "1",
+        "--unused-aa-edges",
+        "01",
+        "02",
+        "13"
+      ],
+      "group": 11,
+      "cnf_sha256": "a1ae2ad46cb6c2bec802043c2bc5dd3f5b055aa3e7bc6dd0b2288fcd6371d5d6",
+      "cnf_bytes": 5204032
+    },
+    {
+      "id": "AA_n5_2_types_7_5_1_orbit_3",
+      "branch": "AA",
+      "name": "n5_2_types_7_5_1_orbit_3",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "7",
+        "5",
+        "1",
+        "--unused-aa-edges",
+        "01",
+        "02",
+        "34"
+      ],
+      "group": 0,
+      "cnf_sha256": "3e3eb0017893fad2d84e835647701fb2f4d0bcbc864f893ca51ea5a883f32cc8",
+      "cnf_bytes": 5204032
+    },
+    {
+      "id": "AA_n5_2_types_8_3_2_orbit_0",
+      "branch": "AA",
+      "name": "n5_2_types_8_3_2_orbit_0",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "8",
+        "3",
+        "2",
+        "--unused-aa-edges",
+        "01",
+        "02"
+      ],
+      "group": 1,
+      "cnf_sha256": "ba1da45ebcb820c7d7594496711b69d5b6862fd50fa68fd6b14f526be39213ff",
+      "cnf_bytes": 5200175
+    },
+    {
+      "id": "AA_n5_2_types_8_3_2_orbit_1",
+      "branch": "AA",
+      "name": "n5_2_types_8_3_2_orbit_1",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "8",
+        "3",
+        "2",
+        "--unused-aa-edges",
+        "01",
+        "23"
+      ],
+      "group": 2,
+      "cnf_sha256": "9c9adc4d13b3c7b73f7251a2f57f08cfc120d663e937c8f36fb39e60ae9c0f9b",
+      "cnf_bytes": 5200175
+    },
+    {
+      "id": "AA_n5_2_types_8_4_1",
+      "branch": "AA",
+      "name": "n5_2_types_8_4_1",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "8",
+        "4",
+        "1"
+      ],
+      "group": 3,
+      "cnf_sha256": "056e42acbcca86a60bf33517aef00741b532462e66318b19b3d82bb272daaf28",
+      "cnf_bytes": 5201701
+    },
+    {
+      "id": "AA_n5_2_types_9_1_3",
+      "branch": "AA",
+      "name": "n5_2_types_9_1_3",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "9",
+        "1",
+        "3"
+      ],
+      "group": 4,
+      "cnf_sha256": "9aa62350d3c74b2f6c5f0f4447c6e0f5d31668456b957e42adc6eb36178476fd",
+      "cnf_bytes": 5195336
+    },
+    {
+      "id": "AA_n5_2_types_9_2_2",
+      "branch": "AA",
+      "name": "n5_2_types_9_2_2",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "9",
+        "2",
+        "2"
+      ],
+      "group": 5,
+      "cnf_sha256": "b95536a78b0217ce37dd8938312ae577e0fa6bae00dae488f06a34737fb0d8d8",
+      "cnf_bytes": 5198457
+    },
+    {
+      "id": "AA_n5_2_types_9_3_1",
+      "branch": "AA",
+      "name": "n5_2_types_9_3_1",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "9",
+        "3",
+        "1"
+      ],
+      "group": 6,
+      "cnf_sha256": "989478057a95e65aa79eb9f5fb6b1c502a5c32b0a0649b5dc361ae17278094f5",
+      "cnf_bytes": 5201496
+    },
+    {
+      "id": "AA_n5_3_b4_17",
+      "branch": "AA",
+      "name": "n5_3_b4_17",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "17"
+      ],
+      "group": 7,
+      "cnf_sha256": "2f8abb9335f5c685248e937868015062e96867910498d96578756ac241b80446",
+      "cnf_bytes": 4575057
+    },
+    {
+      "id": "AA_n5_3_b4_18",
+      "branch": "AA",
+      "name": "n5_3_b4_18",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "18"
+      ],
+      "group": 8,
+      "cnf_sha256": "cf8f2c9001b862e7d8fded12d70e96523907a4bb246ea6a4b18303ddba77793d",
+      "cnf_bytes": 4590054
+    },
+    {
+      "id": "AA_n5_3_b4_19",
+      "branch": "AA",
+      "name": "n5_3_b4_19",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "19"
+      ],
+      "group": 9,
+      "cnf_sha256": "b6978aed71a8c5a78b8fcff05e762d40facb8d797072065a1cf7d976b2825cb6",
+      "cnf_bytes": 4605011
+    },
+    {
+      "id": "AA_n5_3_b4_16_l4_0_L_14",
+      "branch": "AA",
+      "name": "n5_3_b4_16_l4_0_L_14",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "14"
+      ],
+      "group": 10,
+      "cnf_sha256": "c4246092f72325dd351ffaf5ab1f9447aee8fb9313b300e99c7d5b9e503dfa2a",
+      "cnf_bytes": 5176767
+    },
+    {
+      "id": "AA_n5_3_b4_16_l4_0_L_15",
+      "branch": "AA",
+      "name": "n5_3_b4_16_l4_0_L_15",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "15"
+      ],
+      "group": 11,
+      "cnf_sha256": "7b76d318982dc9658e93ca164976e94ecc1c62ff9e7d8c60ec27382024008e7a",
+      "cnf_bytes": 5220932
+    },
+    {
+      "id": "AA_n5_3_b4_16_l4_1_L_13",
+      "branch": "AA",
+      "name": "n5_3_b4_16_l4_1_L_13",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "1",
+        "--num-lines",
+        "13"
+      ],
+      "group": 0,
+      "cnf_sha256": "c3d4a7e412282fb6fa37e18501e3e9f005c994c524047339a796c00dca1f2307",
+      "cnf_bytes": 5144264
+    },
+    {
+      "id": "AA_n5_3_b4_16_l4_1_L_14",
+      "branch": "AA",
+      "name": "n5_3_b4_16_l4_1_L_14",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "1",
+        "--num-lines",
+        "14"
+      ],
+      "group": 1,
+      "cnf_sha256": "adeccb3adab43825e284a7ae7488d88eb9482f3195c217be53494bb70dbb4940",
+      "cnf_bytes": 5188470
+    },
+    {
+      "id": "AA_n5_3_b4_16_l4_2_L_13",
+      "branch": "AA",
+      "name": "n5_3_b4_16_l4_2_L_13",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "2",
+        "--num-lines",
+        "13"
+      ],
+      "group": 2,
+      "cnf_sha256": "6b688ecf4dbe0e03b14aed699a9adcf49f51d060afc99eebc56ec1789a9f0c13",
+      "cnf_bytes": 5160318
+    },
+    {
+      "id": "AA_n5_3_types_5_7_1",
+      "branch": "AA",
+      "name": "n5_3_types_5_7_1",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "5",
+        "7",
+        "1"
+      ],
+      "group": 3,
+      "cnf_sha256": "15f5cd5a72ff5115437e29afc10f4d18898a42d7875351d80592e04b93b27db9",
+      "cnf_bytes": 5175909
+    },
+    {
+      "id": "AA_n5_3_types_6_6_1",
+      "branch": "AA",
+      "name": "n5_3_types_6_6_1",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "6",
+        "6",
+        "1"
+      ],
+      "group": 4,
+      "cnf_sha256": "ed8a486be84103b01429584d41c0907b8a12c86d8703ba365a36ddd2e313a4da",
+      "cnf_bytes": 5175950
+    },
+    {
+      "id": "AA_n5_3_types_7_4_2",
+      "branch": "AA",
+      "name": "n5_3_types_7_4_2",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "7",
+        "4",
+        "2"
+      ],
+      "group": 5,
+      "cnf_sha256": "7f86abb196601c92f97b346f526077909caab3b9ff5538f841f76fc7ec0e7156",
+      "cnf_bytes": 5172952
+    },
+    {
+      "id": "AA_n5_3_types_7_5_1_orbit_0",
+      "branch": "AA",
+      "name": "n5_3_types_7_5_1_orbit_0",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "7",
+        "5",
+        "1",
+        "--unused-aa-edges",
+        "01",
+        "02",
+        "03"
+      ],
+      "group": 6,
+      "cnf_sha256": "6cb4fc24402c6b38d0bf34184117c380114d46f32d80fd8259dc197fc57a0bbb",
+      "cnf_bytes": 5178117
+    },
+    {
+      "id": "AA_n5_3_types_7_5_1_orbit_1",
+      "branch": "AA",
+      "name": "n5_3_types_7_5_1_orbit_1",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "7",
+        "5",
+        "1",
+        "--unused-aa-edges",
+        "01",
+        "02",
+        "12"
+      ],
+      "group": 7,
+      "cnf_sha256": "9ddd987c05b988c4cadc7d0ec7d39fea34737a24761911bddf295751a1d0a7a9",
+      "cnf_bytes": 5178117
+    },
+    {
+      "id": "AA_n5_3_types_7_5_1_orbit_2",
+      "branch": "AA",
+      "name": "n5_3_types_7_5_1_orbit_2",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "7",
+        "5",
+        "1",
+        "--unused-aa-edges",
+        "01",
+        "02",
+        "13"
+      ],
+      "group": 8,
+      "cnf_sha256": "71484240cfdd05694eb65d3c5ace111a6551f6525825c815e680b1fac510fe86",
+      "cnf_bytes": 5178117
+    },
+    {
+      "id": "AA_n5_3_types_7_5_1_orbit_3",
+      "branch": "AA",
+      "name": "n5_3_types_7_5_1_orbit_3",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "7",
+        "5",
+        "1",
+        "--unused-aa-edges",
+        "01",
+        "02",
+        "34"
+      ],
+      "group": 9,
+      "cnf_sha256": "fe9622b0d6cbdb2ed5a0bb1a87f48b768b66e54de810f6b7d983919992c36134",
+      "cnf_bytes": 5178117
+    },
+    {
+      "id": "AA_n5_3_types_8_3_2_orbit_0",
+      "branch": "AA",
+      "name": "n5_3_types_8_3_2_orbit_0",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "8",
+        "3",
+        "2",
+        "--unused-aa-edges",
+        "01",
+        "02"
+      ],
+      "group": 10,
+      "cnf_sha256": "73cc61b43555a0ca7cf9173915d53f0bc0e888302eae7f3c2c76f3e0b333541a",
+      "cnf_bytes": 5174260
+    },
+    {
+      "id": "AA_n5_3_types_8_3_2_orbit_1",
+      "branch": "AA",
+      "name": "n5_3_types_8_3_2_orbit_1",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "8",
+        "3",
+        "2",
+        "--unused-aa-edges",
+        "01",
+        "23"
+      ],
+      "group": 11,
+      "cnf_sha256": "18fa2d0a52aa76b1f26bf746f3d196ce7365ec31fce07f14e28dcb2d4bf440f8",
+      "cnf_bytes": 5174260
+    },
+    {
+      "id": "AA_n5_3_types_8_4_1",
+      "branch": "AA",
+      "name": "n5_3_types_8_4_1",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "8",
+        "4",
+        "1"
+      ],
+      "group": 0,
+      "cnf_sha256": "750dc9510920c658249ab53ad6429dc23f3b370c9b7aa8800b42a192c902b1de",
+      "cnf_bytes": 5175786
+    },
+    {
+      "id": "AA_n5_3_types_9_1_3",
+      "branch": "AA",
+      "name": "n5_3_types_9_1_3",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "9",
+        "1",
+        "3"
+      ],
+      "group": 1,
+      "cnf_sha256": "01cc19f07764659efc36adea79db80e75f225009f5cab6559943c8f1aec052f2",
+      "cnf_bytes": 5169421
+    },
+    {
+      "id": "AA_n5_3_types_9_2_2",
+      "branch": "AA",
+      "name": "n5_3_types_9_2_2",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "9",
+        "2",
+        "2"
+      ],
+      "group": 2,
+      "cnf_sha256": "2df9332afa4538b5bfb2ce3e5fe64e025c26aabaf16c18b0b147b1873d4174a0",
+      "cnf_bytes": 5172542
+    },
+    {
+      "id": "AA_n5_3_types_9_3_1",
+      "branch": "AA",
+      "name": "n5_3_types_9_3_1",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "9",
+        "3",
+        "1"
+      ],
+      "group": 3,
+      "cnf_sha256": "829ca84bdebc31949db69c6596bc06c23bb2ce1d053cd1d40fe4c5e3779deeda",
+      "cnf_bytes": 5175581
+    },
+    {
+      "id": "AA_n5_4_b4_14",
+      "branch": "AA",
+      "name": "n5_4_b4_14",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "14"
+      ],
+      "group": 4,
+      "cnf_sha256": "f5f1e0b8bb1473bdffd2e1708b8ab172b521c5e6ffebb8c8c1ad43f755d6d268",
+      "cnf_bytes": 4548862
+    },
+    {
+      "id": "AA_n5_4_b4_15",
+      "branch": "AA",
+      "name": "n5_4_b4_15",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "15"
+      ],
+      "group": 5,
+      "cnf_sha256": "3bbdc8069d7d0ad563104e321ca46ac99ec3ee7c335b348921509292fc634e78",
+      "cnf_bytes": 4563979
+    },
+    {
+      "id": "AA_n5_4_b4_16",
+      "branch": "AA",
+      "name": "n5_4_b4_16",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "16"
+      ],
+      "group": 6,
+      "cnf_sha256": "30599b7644adc352b98ce52a6cc4fb2396a115b0285b50fbf0e64c4abbbbb734",
+      "cnf_bytes": 4579056
+    },
+    {
+      "id": "AA_n5_4_b4_13_l4_0_L_13",
+      "branch": "AA",
+      "name": "n5_4_b4_13_l4_0_L_13",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "13",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13"
+      ],
+      "group": 7,
+      "cnf_sha256": "2afecbd13560c3d78d645446066364652aa0f12f27abd897f545ac64d904a671",
+      "cnf_bytes": 5106246
+    },
+    {
+      "id": "AA_n5_4_b4_13_l4_0_L_14",
+      "branch": "AA",
+      "name": "n5_4_b4_13_l4_0_L_14",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "13",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "14"
+      ],
+      "group": 8,
+      "cnf_sha256": "f37790e180dd8ba7162689022a353c6c8cabb2058254c36c89601eda654336bd",
+      "cnf_bytes": 5150452
+    },
+    {
+      "id": "AA_n5_4_b4_13_l4_0_L_15",
+      "branch": "AA",
+      "name": "n5_4_b4_13_l4_0_L_15",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "13",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "15"
+      ],
+      "group": 9,
+      "cnf_sha256": "e50431cd389b583c0104209f08c0caae7065aa3a05971105ee696adec815e56c",
+      "cnf_bytes": 5194617
+    },
+    {
+      "id": "AA_n5_4_b4_13_l4_1_L_13",
+      "branch": "AA",
+      "name": "n5_4_b4_13_l4_1_L_13",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "13",
+        "--num-four-lines",
+        "1",
+        "--num-lines",
+        "13"
+      ],
+      "group": 10,
+      "cnf_sha256": "d40858cf590f51fdae0997e4b0fdc16fadc8ddaddea16b017ac3eb1a22c09f18",
+      "cnf_bytes": 5117949
+    },
+    {
+      "id": "AA_n5_4_b4_13_l4_1_L_14",
+      "branch": "AA",
+      "name": "n5_4_b4_13_l4_1_L_14",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "13",
+        "--num-four-lines",
+        "1",
+        "--num-lines",
+        "14"
+      ],
+      "group": 11,
+      "cnf_sha256": "64e9124ade01882f154938c137ed01784f2d1470862c2da64ee1e9dfce12233f",
+      "cnf_bytes": 5162155
+    },
+    {
+      "id": "AA_n5_4_b4_13_l4_2_L_13",
+      "branch": "AA",
+      "name": "n5_4_b4_13_l4_2_L_13",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "13",
+        "--num-four-lines",
+        "2",
+        "--num-lines",
+        "13"
+      ],
+      "group": 0,
+      "cnf_sha256": "9e16cb7ae09b9b417a694a970ed0782c71f4128147323b436389cdf5fa85b4f7",
+      "cnf_bytes": 5134003
+    },
+    {
+      "id": "AA_n5_5",
+      "branch": "AA",
+      "name": "n5_5",
+      "extra": [
+        "--num-five-circles",
+        "5"
+      ],
+      "group": 1,
+      "cnf_sha256": "083e63bc726577c55b43067fdbf8f21c8a691b7e907f1138305df8c559c67549",
+      "cnf_bytes": 4354942
+    },
+    {
+      "id": "AA_n5_6",
+      "branch": "AA",
+      "name": "n5_6",
+      "extra": [
+        "--num-five-circles",
+        "6"
+      ],
+      "group": 2,
+      "cnf_sha256": "337b0dd1ee683501b534213836fcce0e5dad19aed6a14e38f71f09d6e1a0388b",
+      "cnf_bytes": 4373898
+    },
+    {
+      "id": "AA_n5_ge_7",
+      "branch": "AA",
+      "name": "n5_ge_7",
+      "extra": [
+        "--min-five-circles",
+        "7"
+      ],
+      "group": 3,
+      "cnf_sha256": "72529ee078d97ade03b956aeeaea59a90b8ed5968f2bcfcce9f0b5686920c2b6",
+      "cnf_bytes": 4328420
+    },
+    {
+      "id": "AB_n5_1_b4_23",
+      "branch": "AB",
+      "name": "n5_1_b4_23",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "23"
+      ],
+      "group": 4,
+      "cnf_sha256": "dd530cb440a5c4e2993564b477bca7795b4885cbe0dc779fe0ea8a23b0a577ad",
+      "cnf_bytes": 4626247
+    },
+    {
+      "id": "AB_n5_1_b4_24",
+      "branch": "AB",
+      "name": "n5_1_b4_24",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "24"
+      ],
+      "group": 5,
+      "cnf_sha256": "c4c8941940cf97d9c44af74589d54bafda4b7240ed84b944945739db5265acc1",
+      "cnf_bytes": 4641004
+    },
+    {
+      "id": "AB_n5_1_b4_22_l4_0_L_14",
+      "branch": "AB",
+      "name": "n5_1_b4_22_l4_0_L_14",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "22",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "14"
+      ],
+      "group": 6,
+      "cnf_sha256": "e139db2034d00577f8d34b67fad9bd892debd92566566485d19de35b31da7bc6",
+      "cnf_bytes": 5228197
+    },
+    {
+      "id": "AB_n5_1_b4_22_l4_0_L_15",
+      "branch": "AB",
+      "name": "n5_1_b4_22_l4_0_L_15",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "22",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "15"
+      ],
+      "group": 7,
+      "cnf_sha256": "2e8acda74ea9d6a08da1f2b18eeafe200b41fe0b90ce5735fe8e71bc8f8f1b51",
+      "cnf_bytes": 5272362
+    },
+    {
+      "id": "AB_n5_1_b4_22_l4_1_L_13",
+      "branch": "AB",
+      "name": "n5_1_b4_22_l4_1_L_13",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "22",
+        "--num-four-lines",
+        "1",
+        "--num-lines",
+        "13"
+      ],
+      "group": 8,
+      "cnf_sha256": "6df76923a61b9c2d752f4eee9c76800e75f51c88b835f6351c31574c6435d10d",
+      "cnf_bytes": 5195694
+    },
+    {
+      "id": "AB_n5_1_b4_22_l4_1_L_14",
+      "branch": "AB",
+      "name": "n5_1_b4_22_l4_1_L_14",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "22",
+        "--num-four-lines",
+        "1",
+        "--num-lines",
+        "14"
+      ],
+      "group": 9,
+      "cnf_sha256": "1f0d5d0ad8a13cde0583390cfc01191fccc247cf91efd5a181d085556e984157",
+      "cnf_bytes": 5239900
+    },
+    {
+      "id": "AB_n5_1_b4_22_l4_2_L_13",
+      "branch": "AB",
+      "name": "n5_1_b4_22_l4_2_L_13",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "22",
+        "--num-four-lines",
+        "2",
+        "--num-lines",
+        "13"
+      ],
+      "group": 10,
+      "cnf_sha256": "953a7aaccc108e0c1d9587e22b4b47ee2f265e31043b1f506ad31505f8811ccf",
+      "cnf_bytes": 5211748
+    },
+    {
+      "id": "AB_n5_1_types_5_7_1",
+      "branch": "AB",
+      "name": "n5_1_types_5_7_1",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "22",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "5",
+        "7",
+        "1"
+      ],
+      "group": 11,
+      "cnf_sha256": "4e6b1c00f985d02400c969fcd149ed5491011762811efc173ffb41a72c0f474f",
+      "cnf_bytes": 5227339
+    },
+    {
+      "id": "AB_n5_1_types_6_6_1",
+      "branch": "AB",
+      "name": "n5_1_types_6_6_1",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "22",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "6",
+        "6",
+        "1"
+      ],
+      "group": 0,
+      "cnf_sha256": "c0e8770a8f4d7ad5cabc151c80aa83806f40d98985278d5a4c4887887b8c13c7",
+      "cnf_bytes": 5227380
+    },
+    {
+      "id": "AB_n5_1_types_7_4_2",
+      "branch": "AB",
+      "name": "n5_1_types_7_4_2",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "22",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "7",
+        "4",
+        "2"
+      ],
+      "group": 1,
+      "cnf_sha256": "e062c7da1e940f87267a85a74c1d6407115f2b4502723de61ac14e8ecdfd3175",
+      "cnf_bytes": 5224382
+    },
+    {
+      "id": "AB_n5_1_types_7_5_1",
+      "branch": "AB",
+      "name": "n5_1_types_7_5_1",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "22",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "7",
+        "5",
+        "1"
+      ],
+      "group": 2,
+      "cnf_sha256": "8d8359842389cd9984de0a3c7955b577a500e18d1609b4fc976276ca36ea609a",
+      "cnf_bytes": 5227339
+    },
+    {
+      "id": "AB_n5_1_types_8_3_2",
+      "branch": "AB",
+      "name": "n5_1_types_8_3_2",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "22",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "8",
+        "3",
+        "2"
+      ],
+      "group": 3,
+      "cnf_sha256": "e234368a46bfc71c732e1de4c25292e39a4c6ca2778ac3e228f568109d7faccd",
+      "cnf_bytes": 5224218
+    },
+    {
+      "id": "AB_n5_1_types_8_4_1",
+      "branch": "AB",
+      "name": "n5_1_types_8_4_1",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "22",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "8",
+        "4",
+        "1"
+      ],
+      "group": 4,
+      "cnf_sha256": "91fe387499f0723807d3001997dff8fe3eb32450a1b2745bcf844cc3e25c5323",
+      "cnf_bytes": 5227216
+    },
+    {
+      "id": "AB_n5_1_types_9_1_3",
+      "branch": "AB",
+      "name": "n5_1_types_9_1_3",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "22",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "9",
+        "1",
+        "3"
+      ],
+      "group": 5,
+      "cnf_sha256": "c3c4d8b3e705f93aab4d44b4bc62327c585e00fef9c8d4b46b957235f24067f7",
+      "cnf_bytes": 5220851
+    },
+    {
+      "id": "AB_n5_1_types_9_2_2",
+      "branch": "AB",
+      "name": "n5_1_types_9_2_2",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "22",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "9",
+        "2",
+        "2"
+      ],
+      "group": 6,
+      "cnf_sha256": "96a87bb8b0c20ab92a7f91722c2525904eac6e6d4d384ad24e7d387d16a59ae4",
+      "cnf_bytes": 5223972
+    },
+    {
+      "id": "AB_n5_1_types_9_3_1",
+      "branch": "AB",
+      "name": "n5_1_types_9_3_1",
+      "extra": [
+        "--num-five-circles",
+        "1",
+        "--num-four-blocks",
+        "22",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "9",
+        "3",
+        "1"
+      ],
+      "group": 7,
+      "cnf_sha256": "72f2863fa89cc82ed46bc001632571b99b10596045fcbd8ffc09b05a20ede7b9",
+      "cnf_bytes": 5227011
+    },
+    {
+      "id": "AB_n5_2_b4_20",
+      "branch": "AB",
+      "name": "n5_2_b4_20",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "20"
+      ],
+      "group": 8,
+      "cnf_sha256": "6f26879f01611ff56e0f6fce6e58519b4d59c9fd409c600ffc4fe53f18e729ea",
+      "cnf_bytes": 4600852
+    },
+    {
+      "id": "AB_n5_2_b4_21",
+      "branch": "AB",
+      "name": "n5_2_b4_21",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "21"
+      ],
+      "group": 9,
+      "cnf_sha256": "84c55a4b70c140eb4eb25aeee8201f298429bd9ff5889809d1bb40400abce095",
+      "cnf_bytes": 4615729
+    },
+    {
+      "id": "AB_n5_2_b4_19_l4_0_L_14",
+      "branch": "AB",
+      "name": "n5_2_b4_19_l4_0_L_14",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "14"
+      ],
+      "group": 10,
+      "cnf_sha256": "b6b19a16f4179971b67920a68c5e44b27d643e661b3d59300a9526ff7f69ed5e",
+      "cnf_bytes": 5202682
+    },
+    {
+      "id": "AB_n5_2_b4_19_l4_0_L_15",
+      "branch": "AB",
+      "name": "n5_2_b4_19_l4_0_L_15",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "15"
+      ],
+      "group": 11,
+      "cnf_sha256": "e37fb7e5d241eee22447112601b5b70c413489ed381141e4853f2062b2279327",
+      "cnf_bytes": 5246847
+    },
+    {
+      "id": "AB_n5_2_b4_19_l4_1_L_13",
+      "branch": "AB",
+      "name": "n5_2_b4_19_l4_1_L_13",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "1",
+        "--num-lines",
+        "13"
+      ],
+      "group": 0,
+      "cnf_sha256": "c2a474de98e857e34e416dcf27df1dcc373634b4853a0ea0ca07acf4462cc879",
+      "cnf_bytes": 5170179
+    },
+    {
+      "id": "AB_n5_2_b4_19_l4_1_L_14",
+      "branch": "AB",
+      "name": "n5_2_b4_19_l4_1_L_14",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "1",
+        "--num-lines",
+        "14"
+      ],
+      "group": 1,
+      "cnf_sha256": "8a698d605eac38028064d49fc618bbc6adbdeb7058707a582f2438975b17dc4b",
+      "cnf_bytes": 5214385
+    },
+    {
+      "id": "AB_n5_2_b4_19_l4_2_L_13",
+      "branch": "AB",
+      "name": "n5_2_b4_19_l4_2_L_13",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "2",
+        "--num-lines",
+        "13"
+      ],
+      "group": 2,
+      "cnf_sha256": "2ddb0600e36e70f592e09bdb6b7229efb992b52b0d44ed57cd00ccd1fcaf4c23",
+      "cnf_bytes": 5186233
+    },
+    {
+      "id": "AB_n5_2_types_5_7_1",
+      "branch": "AB",
+      "name": "n5_2_types_5_7_1",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "5",
+        "7",
+        "1"
+      ],
+      "group": 3,
+      "cnf_sha256": "9edd992700ed94f36ea8c1b8cffdace9f9e4e2435a04d7a3b4b62ebadd413448",
+      "cnf_bytes": 5201824
+    },
+    {
+      "id": "AB_n5_2_types_6_6_1",
+      "branch": "AB",
+      "name": "n5_2_types_6_6_1",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "6",
+        "6",
+        "1"
+      ],
+      "group": 4,
+      "cnf_sha256": "9037d8062fed9f08233e72f11521a9fef92b31fc2ffb76730864de528cafa2a3",
+      "cnf_bytes": 5201865
+    },
+    {
+      "id": "AB_n5_2_types_7_4_2",
+      "branch": "AB",
+      "name": "n5_2_types_7_4_2",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "7",
+        "4",
+        "2"
+      ],
+      "group": 5,
+      "cnf_sha256": "3ef5ee87ed69031ee5599e748a742eeb883384d4eee582084a0c529657980801",
+      "cnf_bytes": 5198867
+    },
+    {
+      "id": "AB_n5_2_types_8_4_1",
+      "branch": "AB",
+      "name": "n5_2_types_8_4_1",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "8",
+        "4",
+        "1"
+      ],
+      "group": 6,
+      "cnf_sha256": "de4a34d00715ea2a472f0b17ede198bbaf7b029c4db80566799865cfdd6b8e35",
+      "cnf_bytes": 5201701
+    },
+    {
+      "id": "AB_n5_2_types_9_1_3",
+      "branch": "AB",
+      "name": "n5_2_types_9_1_3",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "9",
+        "1",
+        "3"
+      ],
+      "group": 7,
+      "cnf_sha256": "eca50a31975d9bbc44a8e8fc57e1966deebfc579718cd23e90520c133916bf75",
+      "cnf_bytes": 5195336
+    },
+    {
+      "id": "AB_n5_2_types_9_2_2",
+      "branch": "AB",
+      "name": "n5_2_types_9_2_2",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "9",
+        "2",
+        "2"
+      ],
+      "group": 8,
+      "cnf_sha256": "94a0fc81f8ff80b78631c95bcff060ab86dad495c2e140643dbe446ea9c0c52b",
+      "cnf_bytes": 5198457
+    },
+    {
+      "id": "AB_n5_2_types_9_3_1",
+      "branch": "AB",
+      "name": "n5_2_types_9_3_1",
+      "extra": [
+        "--num-five-circles",
+        "2",
+        "--num-four-blocks",
+        "19",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "9",
+        "3",
+        "1"
+      ],
+      "group": 9,
+      "cnf_sha256": "87ddbaa2ce4b519c41eb945bc1329a9fef676a85b5f9d6a2b7be36c4edf8938b",
+      "cnf_bytes": 5201496
+    },
+    {
+      "id": "AB_n5_3_b4_17",
+      "branch": "AB",
+      "name": "n5_3_b4_17",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "17"
+      ],
+      "group": 10,
+      "cnf_sha256": "a792a51ae5587cea406aa46abe5487f44a641fa7ba2ec4f6349594909d0b9e5a",
+      "cnf_bytes": 4575057
+    },
+    {
+      "id": "AB_n5_3_b4_18",
+      "branch": "AB",
+      "name": "n5_3_b4_18",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "18"
+      ],
+      "group": 11,
+      "cnf_sha256": "f51c629207fec1ab9e7c749a8a87758b5e497328ae7002bed3bada46c03294c8",
+      "cnf_bytes": 4590054
+    },
+    {
+      "id": "AB_n5_3_b4_19",
+      "branch": "AB",
+      "name": "n5_3_b4_19",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "19"
+      ],
+      "group": 0,
+      "cnf_sha256": "ab6c6901f749543466e420e6badc75a17fd99018bd11ab8650981e080adda0bd",
+      "cnf_bytes": 4605011
+    },
+    {
+      "id": "AB_n5_3_b4_16_l4_0_L_14",
+      "branch": "AB",
+      "name": "n5_3_b4_16_l4_0_L_14",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "14"
+      ],
+      "group": 1,
+      "cnf_sha256": "7d4c8090279933d40bca30669d277f991141abfc2df4918f99d08a473e054f51",
+      "cnf_bytes": 5176767
+    },
+    {
+      "id": "AB_n5_3_b4_16_l4_0_L_15",
+      "branch": "AB",
+      "name": "n5_3_b4_16_l4_0_L_15",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "15"
+      ],
+      "group": 2,
+      "cnf_sha256": "3c0e9a82a647e1a270a0d3d6af39815012ffbab9ad543d97ef8e71d68dc5edd6",
+      "cnf_bytes": 5220932
+    },
+    {
+      "id": "AB_n5_3_b4_16_l4_1_L_13",
+      "branch": "AB",
+      "name": "n5_3_b4_16_l4_1_L_13",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "1",
+        "--num-lines",
+        "13"
+      ],
+      "group": 3,
+      "cnf_sha256": "b120a105b0ea99b2e7d83dab023d2f12d54909b23a203758ff09fb1a9278b2df",
+      "cnf_bytes": 5144264
+    },
+    {
+      "id": "AB_n5_3_b4_16_l4_1_L_14",
+      "branch": "AB",
+      "name": "n5_3_b4_16_l4_1_L_14",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "1",
+        "--num-lines",
+        "14"
+      ],
+      "group": 4,
+      "cnf_sha256": "82e3f8da2400830cf003839ccd74ee3346beda51ba71cefab400e6e42da928c1",
+      "cnf_bytes": 5188470
+    },
+    {
+      "id": "AB_n5_3_b4_16_l4_2_L_13",
+      "branch": "AB",
+      "name": "n5_3_b4_16_l4_2_L_13",
+      "extra": [
+        "--num-five-circles",
+        "3",
+        "--num-four-blocks",
+        "16",
+        "--num-four-lines",
+        "2",
+        "--num-lines",
+        "13"
+      ],
+      "group": 5,
+      "cnf_sha256": "d5d2bc44ef593d796e638edeed160bab9a744ed1d0aed51bfdf9223382f0c4dd",
+      "cnf_bytes": 5160318
+    },
+    {
+      "id": "AB_n5_4_b4_14",
+      "branch": "AB",
+      "name": "n5_4_b4_14",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "14"
+      ],
+      "group": 6,
+      "cnf_sha256": "53df2d8e289ba81018d9738c16f105b6623b04d11eca391bee405dfb1976f79a",
+      "cnf_bytes": 4548862
+    },
+    {
+      "id": "AB_n5_4_b4_15",
+      "branch": "AB",
+      "name": "n5_4_b4_15",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "15"
+      ],
+      "group": 7,
+      "cnf_sha256": "a838efdfeb4770874bb5579475310f99746cc2e7d8fb4f1775a7270aed950859",
+      "cnf_bytes": 4563979
+    },
+    {
+      "id": "AB_n5_4_b4_16",
+      "branch": "AB",
+      "name": "n5_4_b4_16",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "16"
+      ],
+      "group": 8,
+      "cnf_sha256": "bb5abe04c6b2e77309860dd2b6d890523419d014938ba42ff9c2741e0d556d2b",
+      "cnf_bytes": 4579056
+    },
+    {
+      "id": "AB_n5_4_b4_13_l4_0_L_14",
+      "branch": "AB",
+      "name": "n5_4_b4_13_l4_0_L_14",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "13",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "14"
+      ],
+      "group": 9,
+      "cnf_sha256": "7d4117e74a50f85ca82b66e4b02cfe95cf3b2f1b700421ed0ece3f2389ccc8f7",
+      "cnf_bytes": 5150452
+    },
+    {
+      "id": "AB_n5_4_b4_13_l4_0_L_15",
+      "branch": "AB",
+      "name": "n5_4_b4_13_l4_0_L_15",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "13",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "15"
+      ],
+      "group": 10,
+      "cnf_sha256": "55731331f5a7ca39783fb49ddadc28b98ba6642cb1fde2843eba9750338f22dc",
+      "cnf_bytes": 5194617
+    },
+    {
+      "id": "AB_n5_4_b4_13_l4_1_L_13",
+      "branch": "AB",
+      "name": "n5_4_b4_13_l4_1_L_13",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "13",
+        "--num-four-lines",
+        "1",
+        "--num-lines",
+        "13"
+      ],
+      "group": 11,
+      "cnf_sha256": "ae3c570d5241517f97c5196a8c1763ea01b9837c243913096b529fb5609c4630",
+      "cnf_bytes": 5117949
+    },
+    {
+      "id": "AB_n5_4_b4_13_l4_1_L_14",
+      "branch": "AB",
+      "name": "n5_4_b4_13_l4_1_L_14",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "13",
+        "--num-four-lines",
+        "1",
+        "--num-lines",
+        "14"
+      ],
+      "group": 0,
+      "cnf_sha256": "f93df6b5117b769b2d3661cd7ced00fc5d3dd9d5eacd07b8433fcc4585f9d62b",
+      "cnf_bytes": 5162155
+    },
+    {
+      "id": "AB_n5_4_b4_13_l4_2_L_13",
+      "branch": "AB",
+      "name": "n5_4_b4_13_l4_2_L_13",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "13",
+        "--num-four-lines",
+        "2",
+        "--num-lines",
+        "13"
+      ],
+      "group": 1,
+      "cnf_sha256": "22ae6996907e88880c7f6d52494745011fde8a7c4b3ca0ca3526bc59668da26e",
+      "cnf_bytes": 5134003
+    },
+    {
+      "id": "AB_n5_4_types_5_7_1",
+      "branch": "AB",
+      "name": "n5_4_types_5_7_1",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "13",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "5",
+        "7",
+        "1"
+      ],
+      "group": 2,
+      "cnf_sha256": "75ed6f51b695ff82389cf3d43277e29e3dd1297a2ec39e2d91ff2f3f03056fc6",
+      "cnf_bytes": 5149594
+    },
+    {
+      "id": "AB_n5_4_types_6_6_1",
+      "branch": "AB",
+      "name": "n5_4_types_6_6_1",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "13",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "6",
+        "6",
+        "1"
+      ],
+      "group": 3,
+      "cnf_sha256": "6e67b6c900853a3b54f38707d5a7c61d0b36fd045c6aebb9cb7d4717e021827b",
+      "cnf_bytes": 5149635
+    },
+    {
+      "id": "AB_n5_4_types_7_4_2",
+      "branch": "AB",
+      "name": "n5_4_types_7_4_2",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "13",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "7",
+        "4",
+        "2"
+      ],
+      "group": 4,
+      "cnf_sha256": "88997a0432e3ddd058bdca95fbe7518c9a5c3faba4e79d141d35e5f5c5e0a8a1",
+      "cnf_bytes": 5146637
+    },
+    {
+      "id": "AB_n5_4_types_7_5_1",
+      "branch": "AB",
+      "name": "n5_4_types_7_5_1",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "13",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "7",
+        "5",
+        "1"
+      ],
+      "group": 5,
+      "cnf_sha256": "d37919a98054f84d0d411d84bf538e1c4f462cba0c7ed3bce6332d2fcc423b7f",
+      "cnf_bytes": 5149594
+    },
+    {
+      "id": "AB_n5_4_types_8_3_2",
+      "branch": "AB",
+      "name": "n5_4_types_8_3_2",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "13",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "8",
+        "3",
+        "2"
+      ],
+      "group": 6,
+      "cnf_sha256": "835a178f9b720bac62ec3f78ada5cd9af9ae0a5a406c79675c141a70a3c3279a",
+      "cnf_bytes": 5146473
+    },
+    {
+      "id": "AB_n5_4_types_8_4_1",
+      "branch": "AB",
+      "name": "n5_4_types_8_4_1",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "13",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "8",
+        "4",
+        "1"
+      ],
+      "group": 7,
+      "cnf_sha256": "7bbb14bf48b4ffd4a5ea81897f90aa9d4280df9c3dd7e8b614318a4200c25415",
+      "cnf_bytes": 5149471
+    },
+    {
+      "id": "AB_n5_4_types_9_1_3",
+      "branch": "AB",
+      "name": "n5_4_types_9_1_3",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "13",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "9",
+        "1",
+        "3"
+      ],
+      "group": 8,
+      "cnf_sha256": "a9c9414dd3121d8ed4b45ae6453c49b9f309e61f49c81bc586beaf0fd2e28347",
+      "cnf_bytes": 5143106
+    },
+    {
+      "id": "AB_n5_4_types_9_2_2",
+      "branch": "AB",
+      "name": "n5_4_types_9_2_2",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "13",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "9",
+        "2",
+        "2"
+      ],
+      "group": 9,
+      "cnf_sha256": "3029c1437d2afb4c4df9547c5fa2074ff38f6f5ee47106fdc94771a92a708f9d",
+      "cnf_bytes": 5146227
+    },
+    {
+      "id": "AB_n5_4_types_9_3_1",
+      "branch": "AB",
+      "name": "n5_4_types_9_3_1",
+      "extra": [
+        "--num-five-circles",
+        "4",
+        "--num-four-blocks",
+        "13",
+        "--num-four-lines",
+        "0",
+        "--num-lines",
+        "13",
+        "--line-type-counts",
+        "9",
+        "3",
+        "1"
+      ],
+      "group": 10,
+      "cnf_sha256": "b1f53e641ea0e03650d525f251f420b95b81290021dd71df772aa873bf3f33fa",
+      "cnf_bytes": 5149266
+    },
+    {
+      "id": "AB_n5_5",
+      "branch": "AB",
+      "name": "n5_5",
+      "extra": [
+        "--num-five-circles",
+        "5"
+      ],
+      "group": 11,
+      "cnf_sha256": "d6a8694de7a5efbb70a902506281c8d08d7defb15944ab0cbabb7716cf06170d",
+      "cnf_bytes": 4354942
+    },
+    {
+      "id": "AB_n5_6",
+      "branch": "AB",
+      "name": "n5_6",
+      "extra": [
+        "--num-five-circles",
+        "6"
+      ],
+      "group": 0,
+      "cnf_sha256": "a348cff4328a5e38b632441a3bda4b4c30274194625ccf61714c3102c17f3db2",
+      "cnf_bytes": 4373898
+    },
+    {
+      "id": "AB_n5_ge_7",
+      "branch": "AB",
+      "name": "n5_ge_7",
+      "extra": [
+        "--min-five-circles",
+        "7"
+      ],
+      "group": 1,
+      "cnf_sha256": "6479f21916f57b283eceaa4450203d7abe1e4789b4c30e7091408a49e9e4e5b7",
+      "cnf_bytes": 4328420
+    }
+  ],
+  "runner_source_sha256": "a035ad459f9c0c294d1f643ce459a397f3601852024d1235c53cfa69d2f8e0f4",
+  "ci_source_sha256": "4985efc3058f95de9ca54f5dc79d650928d1822f6b5613c226581674aab3bd62",
+  "binary_sha256": {
+    "cadical": "fed9f411d10765d3065aef2f51f5285cb3b4eee427f16a2ded688930d0c30796",
+    "drat_trim": "890a7f1d66f482265518096a433a07cc949fdfba3595602755a018ca20ce2fdc",
+    "lrat_check": "29e02af756c1f0fc4ccac78e9a908e0d8ef01201786f257f1b27b26603390798"
+  },
+  "tool_sources": {
+    "cadical": {
+      "repository": "https://github.com/arminbiere/cadical.git",
+      "commit": "f13d74439a5b5c963ac5b02d05ce93a8098018b8"
+    },
+    "drat": {
+      "repository": "https://github.com/marijnheule/drat-trim.git",
+      "commit": "2e3b2dc0ecf938addbd779d42877b6ed69d9a985"
+    },
+    "cake": {
+      "repository": "https://github.com/tanyongkiam/cake_lpr.git",
+      "commit": "033aad53d1733bd4b8ca41cf6f1b5fb5d84f8de2"
+    }
+  },
+  "cake_released_sources_sha256": {
+    "Makefile": "5e001c7eafc88afc562f05aea80cbc86bad45a3335a0b57024dbe7c53beb5342",
+    "basis_ffi.c": "bd498883fdc0577d734a771fe8197c5ff571f2abdd769b8dc95d46818db5cbbc",
+    "cake_lpr.S": "d20ceae0d8fe973a03a1ba8db623b2594161721ab9091305ae60cd581dcc78f7",
+    "cake_lpr_arm8.S": "50b63e18facbf1e6a814ab4bd5c9c9175d59ba3eb271286ffaabff5499c4852b"
+  },
+  "compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "build_commands": [
+    {
+      "command": [
+        "git",
+        "clone",
+        "--no-checkout",
+        "--filter=blob:none",
+        "https://github.com/arminbiere/cadical.git",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/source-cadical"
+      ],
+      "returncode": 0,
+      "log": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/bundle/build-logs/cadical-clone.log",
+      "log_sha256": "143328a3a2a48ce17d868819105b804a9240be5ee044feffa8a8af44043adce5"
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/source-cadical",
+        "checkout",
+        "--detach",
+        "f13d74439a5b5c963ac5b02d05ce93a8098018b8"
+      ],
+      "returncode": 0,
+      "log": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/bundle/build-logs/cadical-checkout.log",
+      "log_sha256": "88fd56fe4839227b1e3fb9923470bc09631feb076c7c9294ed9fc38875fb0183"
+    },
+    {
+      "command": [
+        "git",
+        "clone",
+        "--no-checkout",
+        "--filter=blob:none",
+        "https://github.com/marijnheule/drat-trim.git",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/source-drat"
+      ],
+      "returncode": 0,
+      "log": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/bundle/build-logs/drat-clone.log",
+      "log_sha256": "78955c770de7765c2b333126072c364dcc49009955b69115f9dcaac4250c28c0"
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/source-drat",
+        "checkout",
+        "--detach",
+        "2e3b2dc0ecf938addbd779d42877b6ed69d9a985"
+      ],
+      "returncode": 0,
+      "log": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/bundle/build-logs/drat-checkout.log",
+      "log_sha256": "34a0caef0efd1272e56f32d2dcbf86519a0df55569cadcd23bf528612cd9ae58"
+    },
+    {
+      "command": [
+        "git",
+        "clone",
+        "--no-checkout",
+        "--filter=blob:none",
+        "https://github.com/tanyongkiam/cake_lpr.git",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/source-cake"
+      ],
+      "returncode": 0,
+      "log": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/bundle/build-logs/cake-clone.log",
+      "log_sha256": "e6ef78975483d0d01f8a933109964a7b8c401684c70ae4aee9fe5bf367c0df44"
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/source-cake",
+        "checkout",
+        "--detach",
+        "033aad53d1733bd4b8ca41cf6f1b5fb5d84f8de2"
+      ],
+      "returncode": 0,
+      "log": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/bundle/build-logs/cake-checkout.log",
+      "log_sha256": "93cdf86804c95c60ea7b434a58cd5d08c2f797ab0823819a61919232f4db06e6"
+    },
+    {
+      "command": [
+        "./configure"
+      ],
+      "returncode": 0,
+      "log": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/bundle/build-logs/cadical-configure.log",
+      "log_sha256": "44f1c99b8ed17c8298164aba57920f153a7a2a9edcea14d3ca07675c2bed5169"
+    },
+    {
+      "command": [
+        "make",
+        "-j2"
+      ],
+      "returncode": 0,
+      "log": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/bundle/build-logs/cadical-build.log",
+      "log_sha256": "52ac68a5504e0f50d6a7683933ef353b73cc24a361cc2fe40c8bd4d119f4a2db"
+    },
+    {
+      "command": [
+        "gcc",
+        "-D_DEFAULT_SOURCE",
+        "-std=c99",
+        "-O2",
+        "drat-trim.c",
+        "-o",
+        "drat-trim"
+      ],
+      "returncode": 0,
+      "log": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/bundle/build-logs/drat-build.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "gcc",
+        "-D_DEFAULT_SOURCE",
+        "-DLONGTYPE",
+        "-std=c99",
+        "-O2",
+        "lrat-check.c",
+        "-o",
+        "lrat-check"
+      ],
+      "returncode": 0,
+      "log": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/bundle/build-logs/legacy-checker-build.log",
+      "log_sha256": "e8813eb3df0b3de3ac9bd48a981a7cfaf0bce575636211f3e8bcc9dc2c28fa4f"
+    },
+    {
+      "command": [
+        "sha256sum",
+        "-c",
+        "cake_lpr.sha256"
+      ],
+      "returncode": 0,
+      "log": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/bundle/build-logs/cake-checksums.log",
+      "log_sha256": "1bd953ff3b156be99ce209b08e57e6fdeb5f733da94dedc95e985f7cc05f9fad"
+    },
+    {
+      "command": [
+        "make"
+      ],
+      "returncode": 0,
+      "log": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/bundle/build-logs/cake-build.log",
+      "log_sha256": "20756f34e18ec932a8bc2b2e6f62fd0685efc4753d0762b83975712b7332151a"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-I",
+        "-B",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/verification/independent/replay/run_n10_certified.py",
+        "--package",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/bundle/package",
+        "--cadical",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/bundle/tools/cadical",
+        "--drat-trim",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/bundle/tools/drat_trim",
+        "--case",
+        "AA_n5_1_b4_24",
+        "--seed",
+        "1",
+        "--trim-first",
+        "--jobs",
+        "1",
+        "--lrat-check",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/bundle/tools/lrat_check",
+        "--output",
+        "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/bundle/canonical-smoke",
+        "--cake-heap-mib",
+        "1024",
+        "--cake-stack-mib",
+        "128"
+      ],
+      "returncode": 0,
+      "log": "/home/runner/work/erdos-506-circles/erdos-506-circles/ci-work/bundle/build-logs/canonical-smoke.log",
+      "log_sha256": "4b321af0815f711517803952559526d01dab83c24123cb321c09f4e1200d9196"
+    }
+  ],
+  "preflight": {
+    "legacy_rejected_before_cases": true,
+    "fresh_canonical_smoke": "AA_n5_1_b4_24",
+    "omitted_smoke_artifacts": [
+      {
+        "path": "canonical-smoke/AA_n5_1_b4_24/proof.lrat.gz",
+        "sha256": "1a2bfb9b44a3d7e1873ca4db6e4d337f5561d2afaaf3eec493bd5bd2ef1b66a6",
+        "bytes": 12833306
+      },
+      {
+        "path": "canonical-smoke/AA_n5_1_b4_24/instance.cnf",
+        "sha256": "8b17f9d34c08c1b700cf4941225e107a4046ab58b2ad4570ee502fd23d19f961",
+        "bytes": 4641004
+      }
+    ]
+  },
+  "formal_boundary": "Released CakeML assembly checksum-checked and assembled; full HOL4/CakeML development not rebuilt."
+}
