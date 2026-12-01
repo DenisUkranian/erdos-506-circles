@@ -252,6 +252,9 @@ def main():
             "details": details,
         }
         save()
+        if not condition:
+            print("FINITE_CHECK_FAILURE " + name + " " +
+                  json.dumps(details, sort_keys=True)[:12000], flush=True)
         require(condition, name)
 
     def run(name, command, cwd, markers=(), expected_rc=0,
@@ -570,21 +573,46 @@ def main():
             "Erdos 506 h6 D0 all 13 five-family orbit terminals: PASSED",
             "Erdos #506 n=15 one-folder independent audit: PASSED; f(15)=85",
         ))
-        terminal_rows = [
-            tuple(map(int, row)) for row in re.findall(
-                r"^t=(\d+) orbit=(\d+) .* line32=(\d+)$", n15_text, re.M
-            )
-        ]
+        # The authenticated full dispatcher emits this complete terminal block
+        # twice. Validate both complete batches; duplicates must not replace a
+        # missing terminal within either batch.
+        terminal_batches, pending_terminals, malformed_terminal_lines = [], [], []
+        terminal_end = "Erdos 506 h6 D0 all 13 five-family orbit terminals: PASSED"
+        terminal_pattern = re.compile(
+            r"t=(\d+) orbit=(\d+) candidate4=(\d+) exact4pack=(\d+) "
+            r"nodes4=(\d+) nodesL=(\d+) line32=(\d+)"
+        )
+        for line in n15_text.splitlines():
+            match = terminal_pattern.fullmatch(line)
+            if match is not None:
+                pending_terminals.append(tuple(map(int, match.groups())))
+            elif line == terminal_end:
+                terminal_batches.append(pending_terminals)
+                pending_terminals = []
+            elif line.startswith("t="):
+                malformed_terminal_lines.append(line)
         expected_terminal_ids = (
             {(14, index) for index in range(9)}
             | {(15, 0), (16, 0), (16, 1), (17, 0)}
         )
         check("n15_all_13_fresh_terminals", (
-            len(terminal_rows) == 13
-            and {(target, orbit) for target, orbit, _ in terminal_rows}
-            == expected_terminal_ids
-            and all(value == 0 for _, _, value in terminal_rows)
-        ), terminal_rows)
+            len(terminal_batches) == 2
+            and not pending_terminals and not malformed_terminal_lines
+            and all(
+                len(batch) == 13
+                and {(row[0], row[1]) for row in batch} == expected_terminal_ids
+                and all(row[-1] == 0 for row in batch)
+                for batch in terminal_batches
+            )
+        ), {
+            "complete_batches": len(terminal_batches),
+            "distinct_terminals_per_batch": 13,
+            "row_fields": ["t", "orbit", "candidate4", "exact4pack",
+                           "nodes4", "nodesL", "line32"],
+            "batches": terminal_batches,
+            "unclosed_rows": pending_terminals,
+            "malformed_terminal_lines": malformed_terminal_lines,
+        })
 
         d0_script = repo / (REPLAY + "run_n15_d0_census.py")
         d0_work = work / "n15-d0-census"
@@ -822,7 +850,8 @@ def main():
             "The replay covered n=8, n=9, the n=10 dependency-free core, "
             "all three n=11 phases, and a fresh seven-orbit M3 census linked "
             "to this run's phase-2 terminal output. It also covered the full "
-            "five-phase n=15 regeneration, all 13 D0 terminal searches, an "
+            "five-phase n=15 regeneration, all 13 distinct D0 terminal searches "
+            "in each of the dispatcher's two emitted complete batches, an "
             "independent D0 census of 14 supports and 1,080 labelled families "
             "in 13 orbits, the separately compiled strict h6/h7 helpers, "
             "14 malformed-input controls, two test-only forced-survivor "
