@@ -51,19 +51,14 @@ Checking certificates establishes unsatisfiability of the generated formulas. Th
 
 ## Execution status
 
-The original local execution environment became unavailable before the
-replacement canonical sweep was completed. Its last large local check did
-not have an observable final result before the interruption and is not
-counted as a completed check.
+The local environment became unavailable before a complete replacement canonical sweep was observed. That interrupted local attempt is not counted as a completed 122-case result.
 
-The subsequent remote run
-[46702530753](https://github.com/DenisUkranian/erdos-506-circles/actions/runs/46702530753)
-executes the complete pinned 61-AA/61-AB schedule with the mandatory CakeML
-contract. The [repository-wide follow-up](full-recheck/README.md) independently
-authenticated completed group artifacts, reproduced the original checker
-defect, rechecked two real canonical proofs, and exercised semantic aggregate
-rejection controls. Its [time-stamped checkpoint](full-recheck/STATUS.json)
-records exactly which cases have completed. **No complete 122-case CakeML
-result is claimed until every group and the full aggregate are authenticated.**
+The subsequent [fresh remote replay](n10-cake-ci/46702530753-1/REPORT.md) completed **all 122 unique canonical cases: 61 AA and 61 AB**. The independent aggregate validator authenticated the exact case union, canonical CNFs, source and binary identities, actual stdout/stderr, command chains and evidence inventories. All selected cases passed native UNSAT, two DRAT stages and the replacement CakeML check. Every selected group also passed all fourteen positive/negative tool controls.
 
-The [main audit record](README.md) must retain incomplete status until actual final evidence is available. Published source repairs, completed n=12/n=13 evidence and current manuscripts remain accessible. Historical release assets, names, tags, links, original checker identities and previous logs are preserved.
+The preparation used source commit `ba31c66fdf6478f9bfffef8c363429e77dd90cbb`. Earlier CI preparation failures concerned nested-archive extraction and ordinary DRAT carriage-return parsing; both occurred before a canonical sweep and remain failed attempts. The exact CakeML stdout/empty-stderr requirement was not relaxed. The [final inventory](RESULTS.json) preserves attempt identities and their actual outcomes.
+
+The separate [initial finite supplement](finite-ci/46705885601-1/REPORT.md) completed all 42 required command stages. Its first run stopped because the new collector incorrectly expected one terminal-output block instead of the two emitted by the frozen dispatcher. The [expanded 47-stage replay](finite-ci/46710284268-1/REPORT.md) added the previously omitted lower-bound prerequisites and strengthened validation of both complete terminal runs; all stages and additional checks passed. The earlier failed run retains FAILED status.
+
+The [repository-wide follow-up](full-recheck/README.md) independently reproduced the old checker defect, rechecked two actual canonical proofs, and exercised semantic aggregate-rejection controls. Its [status record](full-recheck/STATUS.json) preserves the previous partial checkpoint and now links the separately authenticated full 122-case result.
+
+The [main audit record](README.md) now links the completed evidence and its limits. The corrected n12 replay, fresh n13 searches, standalone arithmetic Lean proofs and manuscript records remain separate. Historical release assets, names, tags, links, original checker identities and previous logs are preserved.

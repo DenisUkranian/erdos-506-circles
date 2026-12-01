@@ -10,11 +10,12 @@ corrected an evidence-archive inventory. These are concrete changes to what
 the automated replay establishes. A previous success marker alone did not
 establish the omitted prerequisites.
 
-The independent ten-point certificate replacement remains a separate gate.
-Its precise, time-stamped completion state is recorded in
-[STATUS.json](STATUS.json). Until all 61 AA and 61 AB cases pass the replacement
-protocol and the full aggregate is authenticated, this report does **not**
-claim a completed all-case computational certification.
+The independent ten-point certificate replacement has now passed its separate
+gate: all 61 AA and 61 AB cases passed, and the full aggregate was authenticated.
+The [completed result](../n10-cake-ci/46702530753-1/REPORT.md) is linked from
+[STATUS.json](STATUS.json), which also preserves the earlier partial checkpoint.
+Completion applies to the documented computational scope and does not turn
+the written geometric reductions into Lean theorems.
 
 The review started from commit
 [`f4218f2`](https://github.com/DenisUkranian/erdos-506-circles/commit/f4218f2986492d3bfc9ef0df3af26cee8788bc57),
@@ -36,8 +37,8 @@ The committed 47-stage run **passed**. All 19 additional validation checks
 passed, all 1,892 original source files remained unchanged, and all 237
 payload files in its retained evidence were independently authenticated.
 The [full CI result and logs](../finite-ci/46710284268-1/REPORT.md) are preserved
-in the repository. This finite result remains separate from the unfinished
-122-case certificate sweep.
+in the repository. This finite result remains separate from the independently
+completed 122-case certificate sweep.
 
 ## New findings and corrections
 
@@ -118,14 +119,20 @@ missing control, nonzero runner status, changed CNF command, extra checker
 stdout, and checker stderr. An incomplete six-group union was also rejected
 by the full aggregator, without producing a complete-result directory.
 
-The continuing native run is
+The completed native run is
 [46702530753](https://github.com/DenisUkranian/erdos-506-circles/actions/runs/46702530753),
 with source commit `ba31c66fdf6478f9bfffef8c363429e77dd90cbb`. Completed groups
 are accepted only after verifying their GitHub artifact digests, complete
 internal file indices, pinned tool bundle, runner commands, controls,
-canonical case inventory and strict checker outputs. The precise authenticated
-union is in `n10/ci-partial-independent.json` inside the evidence archive;
-[STATUS.json](STATUS.json) gives its checkpoint totals.
+canonical case inventory and strict checker outputs. The earlier partial union
+in `n10/ci-partial-independent.json` inside the evidence archive remains an
+unchanged historical observation. The [full published union](../n10-cake-ci/46702530753-1/RESULTS.json)
+contains all 122 cases; [STATUS.json](STATUS.json) records both the completed
+result and the earlier checkpoint. The final group logs and aggregate passed
+on 1 December 2026; the aggregate marker was emitted at 19:09:18 UTC.
+The [original 18:13 UTC status](https://github.com/DenisUkranian/erdos-506-circles/blob/b59da3f5d83fe0f1bacaa3273138ffa3be1e4b88/verification/audit/2026-12-01/full-recheck/STATUS.json)
+remains available at its immutable commit. Its 80-case observation has not
+been relabelled as a complete result.
 
 The optional new common-pole verifier uses exact arithmetic in
 `Q(zeta_10)[r]`. For every one of 72 actual families/states, its selected
@@ -162,10 +169,10 @@ original source; canonical inputs and mathematical programs were unchanged.
 Its exact executed driver, failure receipt and logs are preserved in the
 evidence. This observation is not relabelled as an overall successful replay.
 
-The final isolated 47-stage CI runs from the committed source:
+The final isolated 47-stage CI ran from the committed source:
 [46710284268](https://github.com/DenisUkranian/erdos-506-circles/actions/runs/46710284268).
 Its actual completion and authentication result are recorded in
-[STATUS.json](STATUS.json), independently of the still separate n10 run.
+[STATUS.json](STATUS.json), independently of the separate n10 run.
 
 The committed protocol suite has 21 tests, including authentic census and
 terminal outputs and malformed/missing/duplicate/positive-survivor cases.
@@ -225,6 +232,15 @@ source ZIPs match the current `paper/` sources. Thirteen root Markdown files,
 46 relative-link occurrences and their inspected heading fragments passed.
 The full observations and hashes are in `math/surface-check.json` in the
 evidence bundle.
+
+The final n10 publication required one metadata correction: its generated
+`SHA256SUMS` initially contained a stale hash of its own previous contents.
+The [checksum-only forward commit](https://github.com/DenisUkranian/erdos-506-circles/commit/eb24ec2d6cbba33197091c7d4180181febf4e6d9)
+removes that self-entry; all proof archives, case records and other evidence
+files are byte-identical. The original publication commit remains available.
+The publisher and repeat-pack helper now exclude their own pre-existing
+checksum/index files. The actual fresh proof groups were each packaged once,
+so the repeat-pack defect did not affect this run.
 
 The evidence bundle preserves source hashes, fresh logs, audit notes,
 independent review receipts and the real failed local replay. A complete

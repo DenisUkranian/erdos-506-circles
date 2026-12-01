@@ -29,11 +29,28 @@ of its immutable release, including its external formal comparison.
 
 ### Fresh native n10 certificates and n13 searches
 
-The [checker correction](verification/audit/2026-12-01/LRAT_CHECKER_CORRECTION.md) supersedes the previous C LRAT gate. Its old success messages are insufficient independent validation. Every canonical case now requires a successful CakeML check in addition to authenticated native/DRAT evidence. Full replacement verification remains incomplete.
+The [checker correction](verification/audit/2026-12-01/LRAT_CHECKER_CORRECTION.md) supersedes the previous C LRAT gate. Its old success messages are insufficient independent validation. The [completed replacement replay](verification/audit/2026-12-01/n10-cake-ci/46702530753-1/REPORT.md) checks all 122 canonical cases with native UNSAT, two DRAT stages and exact CakeML acceptance. The CI preparation and independent aggregate validator authenticate the sources, binaries, formulas, commands, logs and complete case inventory.
 
 The [n10/n11 replay guide](verification/independent/replay/CERTIFIED_REPLAY.md)
 provides pinned native solver/checker builds, geometric and case-coverage notes,
 the complete 122-case certificate replay, and the M3 support regeneration.
+
+The expanded [finite replay report](verification/audit/2026-12-01/finite-ci/46710284268-1/REPORT.md) records 47 fresh command stages and all 19 additional validation checks. It adds the complete eight-point leave census, the eleven-point B49--B54 domain, and the B51 membership census to the earlier successful [42-stage replay](verification/audit/2026-12-01/finite-ci/46705885601-1/REPORT.md). To reproduce the current supplement from the repository root, use new work and output directories:
+
+```bash
+python3 -I -B verification/independent/replay/run_finite_reaudit_ci.py \
+  --work /tmp/erdos506-finite-work \
+  --output /tmp/erdos506-finite-results --repo .
+```
+
+This command downloads and authenticates the immutable release, runs n8, n9,
+the non-SAT n10 core, the three n11 phases and M3 linkage, full n15 regeneration,
+the independent D0 census, strict h6/h7 checks and rejection controls, n16 and
+the uniform tail. It records source integrity and preserves failed observations.
+It does not repeat the separate n10 SAT sweep, n12, n13 or Lean checks.
+The two dedicated workflows are `.github/workflows/n10-certificates.yml` and
+`.github/workflows/finite-replay.yml`. Their publication steps prepare new review
+branches; they do not overwrite main or historical release assets.
 
 For all B80--B83 and local-v63 n13 searches, run from the repository root:
 

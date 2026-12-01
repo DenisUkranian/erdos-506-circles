@@ -1,0 +1,136 @@
+{
+  "status": "VALIDATED_EVIDENCE_PREPARED",
+  "source_commit": "ba31c66fdf6478f9bfffef8c363429e77dd90cbb",
+  "run_id": "46702530753",
+  "run_attempt": "1",
+  "review_branch": "audit/n10-ci-46702530753-1",
+  "workflow_url": "https://github.com/DenisUkranian/erdos-506-circles/actions/runs/46702530753",
+  "archive": {
+    "name": "n10-ci-evidence.zip",
+    "bytes": 63872768,
+    "sha256": "1957c7ccbffd1e564e98f0d226a1a163dcd0e38f8296bb3d57252175413f952a"
+  },
+  "group_artifacts": [
+    {
+      "path": "groups/n10-group-0-46702530753-1/group-00.zip",
+      "bytes": 9595274,
+      "sha256": "98c26e95cbcadc8c8cb743a47de887176b9330dc21ed1b2f9e344f3532383b63"
+    },
+    {
+      "path": "groups/n10-group-0-46702530753-1/group-00.zip.sha256",
+      "bytes": 79,
+      "sha256": "6f35a6fcb564918320dfeabe7d146b6dc8470d46017d187f5ac8fe78de3d7684"
+    },
+    {
+      "path": "groups/n10-group-1-46702530753-1/group-01.zip",
+      "bytes": 9631203,
+      "sha256": "cb6dbd7ed7e9bc5f51a1d671ed807d2c9fc756f07b0d144b68bebaddbbe32745"
+    },
+    {
+      "path": "groups/n10-group-1-46702530753-1/group-01.zip.sha256",
+      "bytes": 79,
+      "sha256": "b8fe71c30aefeb4327c5c2e1bec33ff91e703d20f70a8b13820cfab7eff60399"
+    },
+    {
+      "path": "groups/n10-group-10-46702530753-1/group-10.zip",
+      "bytes": 8935165,
+      "sha256": "9903f27e238bc5190a8b56d1d6dd2ff03915df6c87d70e9e6baa1f2bb3c923d0"
+    },
+    {
+      "path": "groups/n10-group-10-46702530753-1/group-10.zip.sha256",
+      "bytes": 79,
+      "sha256": "053a4c33075154f7146ef200e6b63f1ab4573bf63d0185a1d47e1ace72baf48b"
+    },
+    {
+      "path": "groups/n10-group-11-46702530753-1/group-11.zip",
+      "bytes": 8673440,
+      "sha256": "0cf354776ad1e6356b49bee75684c89de0075a9981012290d868f9520b7b0f7e"
+    },
+    {
+      "path": "groups/n10-group-11-46702530753-1/group-11.zip.sha256",
+      "bytes": 79,
+      "sha256": "cef3e2de6e30cb4248b128dc193e5c121aef077b2cf4acb637123d07c20e718d"
+    },
+    {
+      "path": "groups/n10-group-2-46702530753-1/group-02.zip",
+      "bytes": 8917203,
+      "sha256": "ff32bcb7981fa3dcf3916dca0bfc5045fef86d8b30e68ebb37ca10fad29e390d"
+    },
+    {
+      "path": "groups/n10-group-2-46702530753-1/group-02.zip.sha256",
+      "bytes": 79,
+      "sha256": "23fdceb5b4cc7b0187745004bddc3e01afddefbe2c217700f437c75316f06c79"
+    },
+    {
+      "path": "groups/n10-group-3-46702530753-1/group-03.zip",
+      "bytes": 8772096,
+      "sha256": "27bf5e391c6082930b5d3c58e988dab6a9de5912ab8f2a52fb3a9d9e8b0ba9bc"
+    },
+    {
+      "path": "groups/n10-group-3-46702530753-1/group-03.zip.sha256",
+      "bytes": 79,
+      "sha256": "8c68e990943ec0b79a2d3e4b9de33e5ac702312e62f9ddc9343c0d533e876f58"
+    },
+    {
+      "path": "groups/n10-group-4-46702530753-1/group-04.zip",
+      "bytes": 8710924,
+      "sha256": "96fb9fb62b1f0eb6fa8d61a6cdc1481930cf09794009232edcda3d707bf23ac3"
+    },
+    {
+      "path": "groups/n10-group-4-46702530753-1/group-04.zip.sha256",
+      "bytes": 79,
+      "sha256": "42dcd994e8eff1179b772dbbd349bd479632acbc61568ff808535ae61471e27f"
+    },
+    {
+      "path": "groups/n10-group-5-46702530753-1/group-05.zip",
+      "bytes": 8826562,
+      "sha256": "196a209c3ac307a6c1f2cde55490c9614689023d3907e5ece9233fc459885d80"
+    },
+    {
+      "path": "groups/n10-group-5-46702530753-1/group-05.zip.sha256",
+      "bytes": 79,
+      "sha256": "13406a3ceb4b242346afcfbc6c1d087b28029f8d66ecfe60b644eb4cb918b3f6"
+    },
+    {
+      "path": "groups/n10-group-6-46702530753-1/group-06.zip",
+      "bytes": 8841495,
+      "sha256": "6fa1c888f016df4e7facf34033c9fdc4a730b15f3fb8ae4e6f5bc7ea3644c742"
+    },
+    {
+      "path": "groups/n10-group-6-46702530753-1/group-06.zip.sha256",
+      "bytes": 79,
+      "sha256": "b95a7667426e9242791d99593f79008f1571c813547feaa1eecbf2ed256f8652"
+    },
+    {
+      "path": "groups/n10-group-7-46702530753-1/group-07.zip",
+      "bytes": 8826265,
+      "sha256": "4a232f3c5f9a53725f5f2da287de7a920cd000ddf97b6e2657d4baa3751e509a"
+    },
+    {
+      "path": "groups/n10-group-7-46702530753-1/group-07.zip.sha256",
+      "bytes": 79,
+      "sha256": "e6909723328677828d450ff2d792b79bc8656a2b7a9cd346d547ab0b097beb2e"
+    },
+    {
+      "path": "groups/n10-group-8-46702530753-1/group-08.zip",
+      "bytes": 8712871,
+      "sha256": "0e57c5af04bf6f598b8c63954f1717def3e5bb6e31e8207b37f9783aee604b34"
+    },
+    {
+      "path": "groups/n10-group-8-46702530753-1/group-08.zip.sha256",
+      "bytes": 79,
+      "sha256": "79dc71debf4452b269cfc345125cea45b80cadff500b02666ac1690339a27228"
+    },
+    {
+      "path": "groups/n10-group-9-46702530753-1/group-09.zip",
+      "bytes": 8846203,
+      "sha256": "434213b58ca84450f9553e2abef2e551ce06bfa63489a7d5ec40c49ad4e7a215"
+    },
+    {
+      "path": "groups/n10-group-9-46702530753-1/group-09.zip.sha256",
+      "bytes": 79,
+      "sha256": "e0972e2a5698688f41cfab5b17fe29e7044108fbdccf88e603a8a5918ef880f6"
+    }
+  ],
+  "scope": "Fresh canonical n10 evidence only; not final completion of the whole project audit."
+}

@@ -56,7 +56,8 @@ def main():
             'group_artifacts':entries,
             'scope':'Fresh canonical n10 evidence only; not final completion of the whole project audit.'}
     (target/'PUBLICATION.json').write_text(json.dumps(record,indent=2)+'\n')
-    paths=[x for x in sorted(target.rglob('*')) if x.is_file()]
+    # The imported aggregate manifest must not hash its own previous contents.
+    paths=[x for x in sorted(target.rglob('*')) if x.is_file() and x != target/'SHA256SUMS']
     (target/'SHA256SUMS').write_text(''.join(sha(x)+'  '+str(x.relative_to(target))+'\n' for x in paths))
     commands=[
         ['git','diff','--exit-code','HEAD'],

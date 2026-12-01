@@ -15,8 +15,8 @@ python3 -I -B verification/independent/replay/run_finite_reaudit_ci.py \
 ```
 
 The command needs Python 3.10+, a C++17 compiler, Bash, unzip, sha256sum,
-and access to the pinned release download. Python dependencies are installed
-from the authenticated vendored wheels. A successful receipt is scoped to
+and access to the pinned release download. Python dependencies are loaded
+from the authenticated vendored Python directory. A successful receipt is scoped to
 this supplement; it does not certify the separate 122 SAT cases or constitute
 a complete Lean formalization.
 

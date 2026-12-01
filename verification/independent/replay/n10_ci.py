@@ -344,6 +344,8 @@ def pack_group(root, destination, group):
         if not p.is_file() or p.is_symlink():
             continue
         rel = str(p.relative_to(out))
+        if rel == 'PACKAGE_INDEX.json':
+            continue
         row = {'path': rel, 'bytes': p.stat().st_size, 'sha256': digest(p)}
         small_fixture = p.suffix in {'.drat','.lrat'} and p.stat().st_size <= 4096
         sample = p.name == 'proof.lrat.gz' and p.parent.name in sample_ids and p.stat().st_size <= 2 * (1 << 20)

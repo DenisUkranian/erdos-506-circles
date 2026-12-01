@@ -2,15 +2,14 @@
 
 **Later follow-up:** [the repository-wide recheck](full-recheck/README.md)
 adds three finite-replay coverage repairs and independent verification of the
-replacement-checker protocol. It distinguishes its fresh computations from
-this record's preserved earlier runs. Its [time-stamped status](full-recheck/STATUS.json)
-is the current checkpoint for the 47-stage finite run and the separately
-continuing 122-case ten-point sweep.
+replacement-checker protocol. Its expanded 47-stage finite run passed. The
+separate 122-case ten-point sweep and final aggregate also passed. The
+[time-stamped status](full-recheck/STATUS.json) preserves the earlier partial
+checkpoint and links the completed evidence.
 
-**Working status: final computational stages are still running. This record is
-being prepared and must not yet be cited as a completed all-case replay.**
+**Completed within the documented scope.** The final inventory links the actual fresh n10 certificate replay, finite-case computations, n12 and n13 evidence, arithmetic Lean checks, optional external comparison, and document/release checks. Historical exclusions and the boundaries below remain explicit.
 
-**Checker correction and interruption:** the original C LRAT checker falsely accepted invalid proofs. Its success outputs are no longer counted as a reliable independent gate. Every canonical n=10 case must pass the replacement CakeML checker. The local environment became unavailable before that full replacement sweep completed; no completed 122-case result is claimed. [Reproducer, consequences and current protocol](LRAT_CHECKER_CORRECTION.md).
+**Checker correction:** the original C LRAT checker falsely accepted invalid proofs. Its previous success messages are superseded. After the local execution interruption, all 61 AA and all 61 AB canonical n10 cases were regenerated and checked again with the replacement CakeML checker in the recorded remote run. The failed and interrupted attempts retain their actual status. See [the defect, reproducer and current protocol](LRAT_CHECKER_CORRECTION.md).
 
 ## Scope and repository restoration
 
@@ -74,9 +73,17 @@ independent geometric proof of `n=4,...,7`.
 
 ## Fresh computation coverage
 
-The final machine-readable run inventory and evidence bundle will accompany
-the completed version of this record. The following entries distinguish actual
-fresh work from preserved historical material.
+The machine-readable [completed inventory](RESULTS.json) links the following durable evidence:
+
+- [Fresh n10 native/DRAT/CakeML union](n10-cake-ci/46702530753-1/REPORT.md), including all 122 per-case records and their canonical CNFs.
+- [Expanded finite replay](finite-ci/46710284268-1/REPORT.md): all 47 required command stages and 19 additional checks, including the complete eight-point leave census, eleven-point B49--B54 domain and B51 membership linkage. The full M3 census, both thirteen-terminal D0 runs, the D0 census and strict h6/h7 controls passed; all 1,892 original sources remained unchanged.
+- [Earlier finite replay](finite-ci/46705885601-1/REPORT.md): the successful 42-stage predecessor remains preserved with its original scope. It did not execute the five commands later added for those three coverage repairs.
+- [Complete n13 replay](n13/N13_FRESH_AUDIT.md), its [result inventory](n13/RESULT_INVENTORY.json), and its checksummed evidence archive. The archive contains 1,989 payload files plus one embedded manifest, or 1,990 total ZIP members; the [archive metadata](n13/EVIDENCE_ARCHIVE.json) distinguishes both scopes.
+- [Root evidence archive](ROOT_EVIDENCE.json), containing the complete corrected n12 run, independent arithmetic/Lean checks, structural regressions, document/release checks and the separately completed optional external formal replay.
+
+Every component keeps its actual source revision, commands, scope and execution results. The n10 and finite CI evidence was checked after publication before being incorporated into the main branch. Historical material is not relabelled as a fresh execution.
+
+The following entries distinguish actual fresh work from preserved historical material.
 
 | Component | Fresh execution and result |
 |---|---|
@@ -84,7 +91,7 @@ fresh work from preserved historical material.
 | `n=8` | Exact construction and finite checks passed. |
 | `n=9` | All ten DFS branches passed. |
 | `n=10`, non-SAT core | Fresh core replay passed. |
-| `n=10`, canonical SAT cases | **Still running:** all 61 AA and 61 AB cases are being regenerated and checked with native UNSAT proofs, DRAT-trim and a separate LRAT checker. No overall PASS is claimed yet. |
+| `n=10`, canonical SAT cases | **Passed: all 61 AA and 61 AB cases**, with fresh canonical CNFs, native UNSAT proofs, two DRAT stages and exact CakeML acceptance. The independent aggregate validator checked the complete unique union. |
 | `n=11` | All three supported phase replays passed; the missing M3 precursor was independently regenerated, and new B54 replacements cover the identified old completeness gaps. |
 | `n=12` | Full corrected replay passed, including the 31,923-family B66 census, eight terminal inputs, 74 completions, independent line-clique checks, local classification and the exact upper bound 51. |
 | `n=13`, B80 residual | All 695 branches passed: 5,829,152,493 five-block search nodes, no survivor. |
@@ -98,48 +105,28 @@ fresh work from preserved historical material.
 
 ### SAT certificate scope
 
-**The following describes the initial native protocol and its retained observations. Its C LRAT gate is superseded by the mandatory CakeML replacement described above; previous success markers alone are insufficient for final acceptance.**
+The [completed n10 CI report](n10-cake-ci/46702530753-1/REPORT.md) records **122 unique canonical cases: 61 AA and 61 AB**. All formulas were regenerated from the archived, checksum-pinned generator and the two canonical schedules. The preparation job recorded their hashes before the separate group jobs ran; every accepted group reproduced those same bytes.
 
-The native ten-point replay uses the same pinned canonical generator and case
-inventories as the archived WASM path. Completed overlapping inputs were
-compared byte for byte. The native solver is CaDiCaL 2.1.3 at immutable official
-source commit `f13d74439a5b5c963ac5b02d05ce93a8098018b8`. DRAT-trim and the separate
-LRAT checker use official source commit `2e3b2dc0ecf938addbd779d42877b6ed69d9a985`.
+Each accepted case completed five ordered stages: CNF generation, native CaDiCaL UNSAT with a proof, DRAT proof reduction/validation, a second DRAT check that produced LRAT, and CakeML LRAT checking. Every proof check used the complete original CNF. CakeML acceptance required exit code zero, exactly `s VERIFIED UNSAT\n` on stdout, and empty stderr. Exit code zero alone is insufficient for this checker.
 
-A case is accepted only after the solver, DRAT checker and LRAT checker complete
-successfully against the same generated CNF. Positive and negative tool
-controls include satisfiable formulas and fabricated empty-clause proofs. A
-solver status alone is not accepted as a checked certificate. The original
-WASM sweeps were explicitly superseded after native validation; their partial
-execution is not counted as a completed original sweep.
+The native solver is CaDiCaL 2.1.3 at official commit `f13d74439a5b5c963ac5b02d05ce93a8098018b8`; DRAT-trim is pinned to `2e3b2dc0ecf938addbd779d42877b6ed69d9a985`; the replacement checker is official cake_lpr at `033aad53d1733bd4b8ca41cf6f1b5fb5d84f8de2`. The preparation manifest records the actual binary hashes. The released CakeML assembly and supporting source checksums were verified and the assembly was built; the full upstream HOL4/CakeML proof development was not rebuilt.
 
-The revised portable runner can first verify and reduce a DRAT proof, then
-verify the reduced proof while producing LRAT, and finally run the separate
-LRAT checker. Every pass uses the same complete original CNF. A shared lock
-serializes certificate checks, and optional solver seeds are recorded without
-changing the generated inputs. The new path passed its real-case and fabricated-
-proof controls. An additional [injected checker-failure control](evidence/n10-retention-control.json)
-confirmed a nonzero exit, no successful case marker and preservation of the
-actual solver trace; this control is not counted as a mathematical certificate.
+All fourteen tool controls passed in every selected group. They include satisfiable formulas, valid proofs, fabricated empty-clause proofs, and the counterexamples that exposed the old C LRAT checker. The independent aggregate validator checked the exact canonical union, source and binary identities, command chains, log hashes, actual stdout/stderr, original CNFs, proof metadata and packaged-file inventories. A partial run cannot receive the complete 122-case marker.
 
-For accepted cases, large proof traces are removed after both checks and after
-recording their hashes, sizes and exact regeneration commands. Small compressed
-samples are retained. Two large DRAT-check attempts ended with signal 9 and are
-not accepted certificates. The initial runner's temporary-directory cleanup
-removed one failed attempt's original DRAT trace; its failed command log is
-preserved and a fresh attempt is required. The other trace was checkpointed for
-a separate proof-check retry. Failed attempts remain distinct from successful
-retries. The audit logs and recipes do not claim that every large certificate
-is stored in this repository. Certificate validation establishes that the
-generated CNFs are unsatisfiable; the geometric-to-CNF reduction remains a
-separate reviewed mathematical obligation.
+Large proof traces were removed only after successful checks and after recording their hashes, sizes and regeneration commands. The evidence retains all canonical CNFs and execution logs, plus bounded compressed proof samples; it does not distribute every large proof. Included compressed samples were fully decompressed and checked against their recorded hashes and lengths.
+
+The earlier C LRAT success messages are superseded, and interrupted or failed attempts remain historical observations. The initial signal-9 failures and the earlier trace-retention defect are not counted as certificates. The [checker correction](LRAT_CHECKER_CORRECTION.md) explains the defect and the replacement. The separately preserved [injected checker-failure control](evidence/n10-retention-control.json) established rejection and trace retention, not a mathematical result.
+
+Certificate checking establishes unsatisfiability of the generated CNFs. The geometric translation and completeness of the finite case split remain separate reviewed mathematical obligations; this computation is not a complete Lean formalization of the geometry.
 
 ## Additional defects found and their treatment
 
 | Finding | Why it matters | Treatment |
 |---|---|---|
+| The initial C LRAT checker accepted invalid empty-clause proofs for a satisfiable formula. | Its success messages could not establish an independent proof check. | All 122 canonical cases regenerated and checked with the official pinned CakeML replacement; invalid-proof controls, exact acceptance and full evidence authentication required. The old outputs remain superseded. |
 | An old n11 M6 search stops at the first incidence completion. | A single witness does not prove that every completion falls under the coordinate obstructions in the accompanying note. | Replaced by the independent residue/parity argument. The old universal inference is not rehabilitated. |
 | Missing producers for parts of the n11 B54 support census. | Rerunning the phase script did not regenerate the universality claims. | M3 fully regenerated; M4--M7 given the separate replacements above. |
+| The first finite driver omitted the n8 leave census, n11 B51 membership reduction and explicit B49--B54 profile-domain verification. | Its success did not establish these lower-bound prerequisites. | Five commands were added; the expanded 47-stage run regenerated all three components and linked the three B51 survivors to the executed geometric branches. |
 | B81 aggregate documentation claimed full count regeneration. | The released aggregate mainly reads retained exact outputs. | Wording corrected; a separate authenticated fresh replay is supplied. |
 | Old B81 lower runner used an absolute `/mnt/data` engine path and cached JSON. | A replay on another machine could fail or silently reuse an earlier result. | Portable runner requires explicit fresh execution and validates every emitted family. |
 | Old B81 terminal could accept a missing input as zero processed systems. | A vacuous search could look successful at the lower-level entry point. | Separate strict wrappers validate inputs, processed counts and output contracts. |
@@ -147,6 +134,7 @@ separate reviewed mathematical obligation.
 | Old n13 k13 `line_nodes` repeatedly added a cumulative counter. | The reported work total was inflated, although the search decision was unaffected. | Separate counter correction, checked on a case with actual complete four-families. |
 | Repository wrapper forwarded relative Lean paths after changing directories. | Valid user paths resolved against the temporary extraction instead of the caller's directory. | Paths are normalized before internal directory changes; isolated forwarding regressions cover the behavior. |
 | The project site's main archive link still selected `v1.0.2`. | Readers following the primary link received the withdrawn proof version. | Changed the primary link to `v1.0.3` and published an explicit erratum notice; the successful deployment and live page bytes were checked. The page address and all historical assets are preserved. |
+| Two new packaging paths could include an older copy of their own checksum/index file. | Publication could emit a stale self-checksum; manually repacking an existing group could create a recursive index and duplicate ZIP entry. | The self-entries are excluded. This run's final publication removes only the stale checksum-list self-entry; actual proof archives, CNFs and case results are unchanged. Current groups were each packed once from new output directories. |
 
 The strict replay changes are kept in `verification/independent/overrides/`.
 The n13 replay and strict B81 wrappers are packaged with their self-contained
@@ -190,13 +178,19 @@ The current manuscript and supplement were compiled through three passes and
 rendered for visual review. The current draft has 13 and 11 pages, respectively;
 the published `v1.0.3` PDFs remain the original ten-page documents. No historical
 PDF filename or download target was overwritten. Final source/build/render
-hashes are recorded with the completed audit.
+hashes are recorded in the [current manuscript manifest](evidence/current-manuscript-assets.json) and [PDF review record](evidence/final-pdf-qa.json).
 
 Existing workflows and citation metadata were inspected. The old manual full
 workflow checks the frozen release and an externally prepared Lean checkout;
 it is not CI coverage of the new independent source files. Workflows named
 `frozen-v100` are historical reproducers and can reproduce withdrawn success
 markers. Those markers are not current mathematical certificates.
+
+The new dedicated n10 and finite workflows are separate, authenticated fresh
+replays. Their completed evidence records retain the source revision and all
+actual commands. Initial preparation and log-inventory errors were corrected;
+the failed attempts keep their failure status in [the final inventory](RESULTS.json).
+No failed attempt was promoted to a mathematical certificate.
 
 ## Reproduction and interpretation
 

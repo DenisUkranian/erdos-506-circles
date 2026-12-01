@@ -8,9 +8,7 @@ This repository accompanies the preprint **“The Minimum Number of Circles Dete
 
 **Fresh audit dated 1 December 2026:** the recently imported full Wrona development and its integration workflow have been removed, restoring the preceding repository structure. The corrected twelve-point proof, individual checks, error history, filenames, tags and release links are preserved. New [independent finite-case arguments and checks](verification/independent/README.md) supply complete conventional proofs for `n=13,14,15` and repair specific eleven-point terminals. Their small Lean file checks the explicit arithmetic consequences; it is not a formalization of all the geometry. The [fresh audit](verification/audit/2026-12-01/README.md) distinguishes regenerated searches, repaired proof coverage, and historical evidence.
 
-**Computation in progress:** the fresh 122-case `n=10` certificate sweep is still
-running. The dated audit is not yet a completed all-case replay report; completed
-components and the remaining scope are identified explicitly.
+**Completed computational re-audit:** the complete 122-case `n=10` sweep passed fresh native UNSAT, DRAT-trim and CakeML checks. The expanded finite replay passed all 47 required command stages, including the additional lower-bound coverage checks. The [dated audit](verification/audit/2026-12-01/README.md) and its machine-readable inventory link the actual results and state the mathematical and formalization boundaries.
 
 **Repository-wide follow-up:** the [second audit](verification/audit/2026-12-01/full-recheck/README.md)
 adds the omitted eight-point lower-bound census, complete eleven-point profile
@@ -19,7 +17,7 @@ runs. The finite workflow now requires 47 stages. Its observed result, the
 independent nine-theorem Lean check and the exact ten-point certificate
 checkpoint are recorded with their separate scopes in the audit.
 
-**Certificate-checker correction:** the previously used C LRAT checker accepted invalid proofs. Its old success messages are not sufficient independent verification. All canonical n=10 cases now require replacement CakeML checks; full completion is not yet established. See the [reproducer, consequences and execution status](verification/audit/2026-12-01/LRAT_CHECKER_CORRECTION.md).
+**Certificate-checker correction:** the earlier C LRAT checker accepted invalid proofs. Its old success messages remain superseded. Every canonical n=10 case has now passed the replacement CakeML protocol; see the [reproducer, consequences and completed replay](verification/audit/2026-12-01/LRAT_CHECKER_CORRECTION.md).
 
 **Correction dated 30 November 2026:** the audit found substantive defects in the previous twelve-point proof and the previous fourteen-point computational certificate. Version `v1.0.3` supplies a replacement twelve-point proof and withdraws the defective fourteen-point certificate from the active verification path. The mathematical values are unchanged. A separately authored full Lean proof by Rafał Wrona was compiled and checked against literal Euclidean statements. Read [ERRATA.md](ERRATA.md) for the errors, witnesses, repair, and verification boundaries.
 

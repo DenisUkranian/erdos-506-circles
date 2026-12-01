@@ -1,10 +1,10 @@
 {
   "schema": "erdos506-repository-followup-status-v1",
-  "checkpoint_utc": "2026-12-01T18:13:22.760468+00:00",
+  "checkpoint_utc": "2026-12-01T19:20:08+00:00",
   "initial_source_commit": "f4218f2986492d3bfc9ef0df3af26cee8788bc57",
   "fixed_proof_source_commit": "7348f3cc4932a47a8c84ea34c480a10b287a523c",
   "mathematical_review": "No new false theorem or numerical counterexample established in the reviewed current supported proof paths.",
-  "overall_computational_certification": "INCOMPLETE_N10_REPLACEMENT_SWEEP",
+  "overall_computational_certification": "COMPLETED_DOCUMENTED_SCOPE",
   "finite_replay": {
     "status": "PASSED",
     "run_id": "46710284268",
@@ -26,17 +26,21 @@
     "evidence_path": "verification/audit/2026-12-01/finite-ci/46710284268-1/"
   },
   "n10_replacement_sweep": {
-    "status": "IN_PROGRESS",
+    "status": "PASSED",
     "source_commit": "ba31c66fdf6478f9bfffef8c363429e77dd90cbb",
     "run_id": "46702530753",
-    "authenticated_at_utc": "2026-12-01T18:07:28.695118+00:00",
-    "authenticated_cases": 80,
+    "aggregate_created_utc": "2026-12-01T19:09:18.374930+00:00",
+    "authenticated_at_utc": "2026-12-01T19:16:44+00:00",
+    "authenticated_cases": 122,
     "required_cases": 122,
-    "AA": 41,
-    "AB": 39,
+    "AA": 61,
+    "AB": 61,
     "required_AA": 61,
     "required_AB": 61,
     "authenticated_groups": [
+      0,
+      1,
+      2,
       3,
       4,
       5,
@@ -44,16 +48,20 @@
       7,
       8,
       9,
-      10
-    ],
-    "pending_groups": [
-      0,
-      1,
-      2,
+      10,
       11
     ],
-    "full_aggregate_pass_claimed": false,
-    "workflow_url": "https://github.com/DenisUkranian/erdos-506-circles/actions/runs/46702530753"
+    "pending_groups": [],
+    "full_aggregate_pass_claimed": true,
+    "workflow_url": "https://github.com/DenisUkranian/erdos-506-circles/actions/runs/46702530753",
+    "evidence_path": "verification/audit/2026-12-01/n10-cake-ci/46702530753-1/",
+    "raw_evidence_commit": "3d42d8c9755e1f152585a14b4c0ce902d8427b9d",
+    "checksum_corrected_evidence_commit": "eb24ec2d6cbba33197091c7d4180181febf4e6d9",
+    "archive_bytes": 63872768,
+    "archive_sha256": "1957c7ccbffd1e564e98f0d226a1a163dcd0e38f8296bb3d57252175413f952a",
+    "results_sha256": "7e962b650e4f722e5729ae1c074e4c701dcecc68c71e2578f5cfc1ad330d0567",
+    "scope": "Exact 122-case CNF certificate union; the complete written geometric reduction remains a separately reviewed mathematical obligation.",
+    "publication_correction": "Removed only a stale SHA256SUMS self-entry; no proof archive, CNF or case record was changed."
   },
   "separate_fresh_results": {
     "repository_quick_gate": "PASSED",
@@ -91,6 +99,45 @@
     "zip_members_including_index": 1549,
     "payload_uncompressed_bytes": 7195696,
     "embedded_index_bytes": 324068,
-    "omitted_canonical_cnfs": 80
-  }
+    "omitted_canonical_cnfs": 80,
+    "scope": "Original follow-up checkpoint archive, unchanged. Final n10 evidence is stored separately at n10_replacement_sweep.evidence_path."
+  },
+  "previous_checkpoint_utc": "2026-12-01T18:13:22.760468+00:00",
+  "previous_n10_checkpoint": {
+    "status": "IN_PROGRESS",
+    "source_commit": "ba31c66fdf6478f9bfffef8c363429e77dd90cbb",
+    "run_id": "46702530753",
+    "authenticated_at_utc": "2026-12-01T18:07:28.695118+00:00",
+    "authenticated_cases": 80,
+    "required_cases": 122,
+    "AA": 41,
+    "AB": 39,
+    "required_AA": 61,
+    "required_AB": 61,
+    "authenticated_groups": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "pending_groups": [
+      0,
+      1,
+      2,
+      11
+    ],
+    "full_aggregate_pass_claimed": false,
+    "workflow_url": "https://github.com/DenisUkranian/erdos-506-circles/actions/runs/46702530753"
+  },
+  "original_checkpoint_record": {
+    "commit": "b59da3f5d83fe0f1bacaa3273138ffa3be1e4b88",
+    "path": "verification/audit/2026-12-01/full-recheck/STATUS.json",
+    "sha256": "6959c172d212359b0eae7df76dfb1873348ab81a1f47b1f339e41eeac05c1572",
+    "url": "https://github.com/DenisUkranian/erdos-506-circles/blob/b59da3f5d83fe0f1bacaa3273138ffa3be1e4b88/verification/audit/2026-12-01/full-recheck/STATUS.json"
+  },
+  "completion_scope": "All computational gates stated for the current supported proof paths are complete. Fresh replays and authenticated retained historical searches keep their separately documented scopes."
 }

@@ -1,0 +1,318 @@
+{
+  "schema": "erdos506-project-reaudit-2026-12-01-v1",
+  "status": "COMPLETED_DOCUMENTED_SCOPE",
+  "repository": "DenisUkranian/erdos-506-circles",
+  "restoration": {
+    "commit": "ca4b7c301ff0c5daa46d18bb07afc858c3fad533",
+    "pre_integration_commit": "47c99a5b049dd8e448f5840a2f8d1d9396e73106",
+    "identical_tree": "4d31563401d948288e8c8a9784c3c6526aef8234",
+    "removed": [
+      "formalization/",
+      ".github/workflows/lean-complete.yml"
+    ],
+    "history_rewritten": false,
+    "historical_paths_preserved": true,
+    "optional_previous_external_wrappers_retained": true
+  },
+  "release": {
+    "tag": "v1.0.3",
+    "archive": "Erdos506.zip",
+    "bytes": 14134351,
+    "sha256": "851dbe38d070b2df1f877a4409eefb5a2933d586a7fa8511f58083c9851536fd",
+    "assets_overwritten": false
+  },
+  "completed_components": {
+    "root": {
+      "archive": "root-evidence.zip",
+      "bytes": 97434,
+      "sha256": "d51d1b087f4f24ee0b93296c4362bce9340c3a335fe5ec359d08f8c3f3137f82",
+      "files": 77,
+      "scope": "Fresh root checks, complete new arithmetic/Lean run, document QA, release downloads, separately completed optional external Lean replay, and an injected n10 checker-failure/trace-retention control",
+      "n10_retention_control": "Actual small native solve followed by an intentionally failing checker; no mathematical certificate is counted. The preserved 13,103,025-byte trace is not included; its hash and retention checks are recorded.",
+      "record": "ROOT_EVIDENCE.json"
+    },
+    "n12": {
+      "status": "PASSED",
+      "evidence_archive": "root-evidence.zip",
+      "log": "root/repository-quick.log",
+      "log_sha256": "507a1a0ed6b15245c3d095abbf003af164b0cb84adc6def9590451d7ce45acec",
+      "domain_reductions": [
+        920,
+        42,
+        13,
+        2
+      ],
+      "B66_initial_families": 31923,
+      "B66_terminal_inputs": 8,
+      "B66_completions": 74,
+      "attaining_circle_count": 51
+    },
+    "n13": {
+      "status": "PASSED",
+      "record": "n13/RESULT_INVENTORY.json",
+      "archive": {
+        "archive": "n13-fresh-audit-evidence.zip",
+        "bytes": 2700339,
+        "sha256": "9d19f38c623ef5dfbe712b5da67c3357aff602720514e18ae6f0a836f6e0f7ff",
+        "files": 1990,
+        "uncompressed_bytes": 16547564,
+        "payload_files": 1989,
+        "payload_uncompressed_bytes": 16217764,
+        "embedded_manifest_bytes": 329800,
+        "counting_scope": "files and uncompressed_bytes include the embedded FILE_MANIFEST.json; payload counts exclude that manifest."
+      },
+      "B80_branches": 695,
+      "B81_five_systems": 49595,
+      "local_rooted_jobs": 1560,
+      "local_timeouts": 0,
+      "commands": 735,
+      "original_source_files_unchanged": 111
+    },
+    "independent_arithmetic": {
+      "status": "PASSED",
+      "record": "evidence/independent-checks.json",
+      "lean_version": "4.30.0",
+      "lean_theorems": 9,
+      "transitive_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "full_geometric_formalization": false
+    },
+    "optional_external_lean": {
+      "status": "completed",
+      "record": "evidence/optional-external-lean.json",
+      "source_commit": "f647646e77e48c10cf7928d5203214b520537506",
+      "endpoints": 11,
+      "fresh_kernel_replay_exit": 0,
+      "original_proof_bodies_changed": false,
+      "source_vendored": false,
+      "independent_finite_proof_premise": false
+    },
+    "documents": {
+      "directory": "../../../publication/2026-12-01",
+      "record": "evidence/current-manuscript-assets.json",
+      "current_pdf_pages": [
+        13,
+        11
+      ],
+      "historical_release_pdf_pages": [
+        10,
+        10
+      ],
+      "historical_titles_preserved": true
+    },
+    "finite_ci": {
+      "status": "PASSED",
+      "workflow_run": 46710284268,
+      "source_commit": "7348f3cc4932a47a8c84ea34c480a10b287a523c",
+      "evidence_commit": "a211ac813d0c26f5c1303cbdc17c463200bfb8e6",
+      "record": "finite-ci/46710284268-1/RESULTS.json",
+      "archive": "finite-ci/46710284268-1/finite-ci-evidence.zip",
+      "archive_bytes": 362123,
+      "archive_sha256": "b16485a5dbe0599fb0199144ccaca01abe19e95e41135fdd53c5b08bbd22d882",
+      "results_sha256": "8dc08178a65d9484607669f72d8e90554b226e87770f9c981e98269982efc8da",
+      "required_stages": 47,
+      "additional_validation_checks": 19,
+      "protocol_tests": 21,
+      "malformed_controls": 14,
+      "forced_survivor_controls": 2,
+      "source_files_unchanged": 1892,
+      "retained_files": 237,
+      "added_coverage": [
+        "Complete n8 leave census (1855 labelled leaves in three classes)",
+        "Complete n11 B49--B54 profile domain (88 local rows; 3,5,4,6,8,10 profiles)",
+        "Complete n11 B51 degree and membership census (10 degree sequences; 32 systems; 29 exclusions; three survivors linked to executed geometric branches)"
+      ],
+      "n15_complete_terminal_runs": 2,
+      "n15_distinct_terminals_per_run": 13
+    },
+    "mathematical_review": {
+      "status": "REVIEWED",
+      "record": "MATHEMATICAL_REVIEW.md",
+      "scope": "Independent finite route from n=8 onward, the corrected n12 domain, n10 geometric-to-CNF clauses and case coverage, new n11 replacements, and new n13/n14/n15 arguments.",
+      "finding": "Identified gaps were repaired through the stated independent routes; no additional concrete gap was identified in the reviewed chains.",
+      "formalization_boundary": "The geometric premises and exhaustive-domain correspondence are reviewed mathematics, not completely formalized Lean theorems.",
+      "external_inputs": [
+        "Melchior's inequality",
+        "Langer's inequality under its stated hypotheses",
+        "The specifically identified Cuntz classification rows",
+        "Named orchard/projective inputs where used"
+      ]
+    },
+    "finite_ci_previous_42_stage": {
+      "status": "PASSED",
+      "workflow_run": 46705885601,
+      "source_commit": "b89b8b7b26ed052ea1548a2b00135573c40b5365",
+      "evidence_commit": "2c55fb185f9ce33ae289804c48f4ba81793b39db",
+      "record": "finite-ci/46705885601-1/RESULTS.json",
+      "archive": "finite-ci/46705885601-1/finite-ci-evidence.zip",
+      "archive_bytes": 356493,
+      "archive_sha256": "d0ce7e68d5c17bc41e78e8b3231aebf5d5e96ca1fcd02f56c124dc0dd4454a94",
+      "results_sha256": "d95de28c6f5c39e7c0aee91da540640f5eebaf29a23568fdf3abf8b355b6a5e9",
+      "required_stages": 42,
+      "malformed_controls": 14,
+      "forced_survivor_controls": 2,
+      "source_files_unchanged": 1891
+    },
+    "n10_cake_ci": {
+      "status": "PASSED",
+      "workflow_run": 46702530753,
+      "source_commit": "ba31c66fdf6478f9bfffef8c363429e77dd90cbb",
+      "aggregate_created_utc": "2026-12-01T19:09:18.374930+00:00",
+      "raw_evidence_commit": "3d42d8c9755e1f152585a14b4c0ce902d8427b9d",
+      "checksum_corrected_evidence_commit": "eb24ec2d6cbba33197091c7d4180181febf4e6d9",
+      "record": "n10-cake-ci/46702530753-1/RESULTS.json",
+      "manifest": "n10-cake-ci/46702530753-1/manifest.json",
+      "archive": "n10-cake-ci/46702530753-1/n10-ci-evidence.zip",
+      "archive_bytes": 63872768,
+      "archive_sha256": "1957c7ccbffd1e564e98f0d226a1a163dcd0e38f8296bb3d57252175413f952a",
+      "results_sha256": "7e962b650e4f722e5729ae1c074e4c701dcecc68c71e2578f5cfc1ad330d0567",
+      "manifest_sha256": "c63001616f3add563f146712c089d64a8e3d3a87ef047f56a10addad1a04285d",
+      "bundle_sha256": "36904dcf1f9e8badd5748afddd42ac4c2ec23cab593fed6385ee0345c658ffce",
+      "canonical_cases": 122,
+      "AA": 61,
+      "AB": 61,
+      "groups": 12,
+      "controls_per_group": 14,
+      "ordered_stages": [
+        "generate",
+        "solve",
+        "drat_trim_core",
+        "drat_check",
+        "lrat_check"
+      ],
+      "expected_returncodes": [
+        0,
+        20,
+        0,
+        0,
+        0
+      ],
+      "cake_acceptance": {
+        "returncode": 0,
+        "stdout_exact": "s VERIFIED UNSAT\n",
+        "stderr_exact": ""
+      },
+      "binary_sha256": {
+        "cadical": "fed9f411d10765d3065aef2f51f5285cb3b4eee427f16a2ded688930d0c30796",
+        "drat_trim": "890a7f1d66f482265518096a433a07cc949fdfba3595602755a018ca20ce2fdc",
+        "lrat_check": "29e02af756c1f0fc4ccac78e9a908e0d8ef01201786f257f1b27b26603390798"
+      },
+      "full_upstream_HOL4_CakeML_development_rebuilt": false,
+      "all_large_proof_traces_retained": false,
+      "scope": "All canonical CNFs were regenerated and separately certified; the mathematical geometry-to-CNF correspondence remains a reviewed written proof."
+    },
+    "repository_followup": {
+      "status": "COMPLETED_DOCUMENTED_SCOPE",
+      "implementation_commit": "7348f3cc4932a47a8c84ea34c480a10b287a523c",
+      "original_report_commit": "b59da3f5d83fe0f1bacaa3273138ffa3be1e4b88",
+      "record": "full-recheck/STATUS.json",
+      "report": "full-recheck/README.md",
+      "archive": "full-recheck/followup-evidence.zip",
+      "archive_bytes": 1705293,
+      "archive_sha256": "f471441591e35b10f1233b91cf7055b7857802f4c8767b2c31f030a359a75a1f",
+      "payload_files": 1548,
+      "total_zip_members": 1549,
+      "original_partial_n10_checkpoint_retained": true,
+      "exact_common_pole_cases": 72,
+      "note": "Fresh follow-up computations and authenticated earlier heavy n13 records are distinguished in the report. This record incorporates the separately completed final n10 union."
+    }
+  },
+  "pending_components": [],
+  "boundaries": [
+    "The written geometric reductions and exhaustive-search correspondences were reviewed, not completely formalized in Lean.",
+    "Named external mathematical theorems remain inputs.",
+    "Historical n13 B<=79 terminal engines were not rerun; the new independent short proof replaces that dependency.",
+    "Withdrawn n12/n14 arguments and the unsound C LRAT gate remain historical evidence, not current certificates.",
+    "Large n10 proof traces are regenerated from recorded commands and authenticated CNFs; not all raw traces are distributed.",
+    "No numerical correctness probability, journal peer review, or priority adjudication is claimed."
+  ],
+  "attempt_history": [
+    {
+      "kind": "local_execution_interruption",
+      "status": "INTERRUPTED",
+      "explanation": "The local environment became unavailable before a complete replacement n10 CakeML sweep was observed; no completed local 122-case result is counted."
+    },
+    {
+      "workflow_run": 46698554117,
+      "status": "FAILED",
+      "scope": "n10 preparation",
+      "reason": "The new CI wrapper initially searched the outer release ZIP before extracting its nested base archive.",
+      "canonical_cases_completed": 0
+    },
+    {
+      "workflow_run": 46699206060,
+      "status": "FAILED",
+      "scope": "n10 preparation",
+      "reason": "The new ordinary DRAT status parser did not normalize the leading carriage return on an otherwise valid test-proof response.",
+      "canonical_cases_completed": 0
+    },
+    {
+      "workflow_run": 46702530753,
+      "status": "PASSED",
+      "scope": "complete n10 native/DRAT/CakeML replacement",
+      "source_commit": "ba31c66fdf6478f9bfffef8c363429e77dd90cbb",
+      "canonical_cases_completed": 122,
+      "final_aggregate": "PASSED"
+    },
+    {
+      "workflow_run": 46703683414,
+      "status": "FAILED",
+      "scope": "finite supplement",
+      "reason": "The new terminal-log inventory expected one block of 13 n15 terminals; the frozen dispatcher emitted two complete blocks. The new collector now verifies both separately."
+    },
+    {
+      "workflow_run": 46705885601,
+      "status": "PASSED",
+      "scope": "finite supplement",
+      "source_commit": "b89b8b7b26ed052ea1548a2b00135573c40b5365",
+      "required_stages": 42
+    },
+    {
+      "kind": "local_initial_42_stage_followup_replay",
+      "status": "FAILED",
+      "passed_command_stages": 42,
+      "reason": "The source-integrity guard detected the audit driver being edited during execution; mathematical sources were unchanged. The failure is preserved."
+    },
+    {
+      "workflow_run": 46710284268,
+      "status": "PASSED",
+      "scope": "expanded finite supplement",
+      "source_commit": "7348f3cc4932a47a8c84ea34c480a10b287a523c",
+      "required_stages": 47,
+      "additional_checks": 19
+    }
+  ],
+  "repository_path_review": {
+    "checked_commit": "ba31c66fdf6478f9bfffef8c363429e77dd90cbb",
+    "baseline_tree": "4d31563401d948288e8c8a9784c3c6526aef8234",
+    "baseline_paths": 648,
+    "baseline_paths_removed": 0,
+    "text_files_inspected": 170,
+    "relative_file_or_directory_links_checked": 114,
+    "missing_relative_targets": 0,
+    "formalization_directory_present": false,
+    "lean_complete_workflow_present": false,
+    "concurrent_changes_preserved_through": "b59da3f5d83fe0f1bacaa3273138ffa3be1e4b88",
+    "concurrent_baseline_paths_removed": 0
+  },
+  "publication_manifest_correction": {
+    "status": "APPLIED",
+    "affected_component": "n10-cake-ci",
+    "issue": "The publisher imported an existing checksum manifest and included its old content hash in its replacement.",
+    "repair": "Exclude the checksum file itself when regenerating the manifest; remove only the stale self-entry from this run's published list.",
+    "proof_artifacts_changed": false,
+    "case_results_changed": false,
+    "full_mathematical_replay_required": false,
+    "repacking_repair": "Exclude the pre-existing root PACKAGE_INDEX.json before rebuilding a group index and ZIP, preventing recursive hashes and duplicate ZIP entries on repacking.",
+    "current_fresh_groups_affected_by_repacking_issue": false,
+    "raw_evidence_commit": "3d42d8c9755e1f152585a14b4c0ce902d8427b9d",
+    "checksum_only_commit": "eb24ec2d6cbba33197091c7d4180181febf4e6d9",
+    "final_checksum_sha256": "eb09e7fc78874a2055b7d9e737e2d51568dda3fc285c2ec69c3c1046f27adfb5",
+    "source_fix_scope": "Packaging metadata only. The completed mathematical run remains pinned to ba31c66fdf6478f9bfffef8c363429e77dd90cbb; its code, proof files and case records are not relabelled as a run of the later helper changes."
+  },
+  "completed_utc": "2026-12-01T19:20:08+00:00",
+  "integrated_base_commit": "b59da3f5d83fe0f1bacaa3273138ffa3be1e4b88"
+}
