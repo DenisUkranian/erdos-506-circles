@@ -1,0 +1,140 @@
+name: Independent n10 certificate replay
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/n10-certificates.yml
+      - verification/independent/replay/run_n10_certified.py
+      - verification/independent/replay/n10_ci.py
+      - verification/independent/replay/merge_n10_ci.py
+      - verification/independent/replay/n10_ci_publish.py
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: n10-certificates-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    outputs:
+      matrix: ${{ steps.prepare.outputs.matrix }}
+      bundle_sha256: ${{ steps.prepare.outputs.bundle_sha256 }}
+      bundle_artifact_name: ${{ steps.prepare.outputs.bundle_artifact_name }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Check Python syntax
+        run: python3 -m py_compile verification/independent/replay/run_n10_certified.py verification/independent/replay/n10_ci.py verification/independent/replay/merge_n10_ci.py verification/independent/replay/n10_ci_publish.py
+      - name: Build pinned tools and exercise the real checking path
+        id: prepare
+        run: python3 -I -B verification/independent/replay/n10_ci.py prepare --root ci-work
+      - name: Upload authenticated same-run tools
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: ${{ steps.prepare.outputs.bundle_artifact_name }}
+          path: ci-work/dist/*
+          if-no-files-found: error
+          retention-days: 14
+      - name: Preserve preparation diagnostics
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: n10-prepare-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ci-work/bundle/build-logs/
+            ci-work/bundle/manifest.json
+            ci-work/bundle/legacy-rejection-control/
+            ci-work/bundle/canonical-smoke/**/*.json
+            ci-work/bundle/canonical-smoke/**/*.log
+          if-no-files-found: warn
+          retention-days: 30
+
+  proof:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: ${{ needs.prepare.outputs.bundle_artifact_name }}
+          path: ci-download
+      - name: Fresh native, DRAT and CakeML checks
+        timeout-minutes: 320
+        env:
+          BUNDLE_SHA256: ${{ needs.prepare.outputs.bundle_sha256 }}
+          N10_GROUP: ${{ matrix.group }}
+        run: >-
+          python3 -I -B verification/independent/replay/n10_ci.py run
+          --root ci-work --download ci-download
+          --bundle-sha256 "$BUNDLE_SHA256" --group "$N10_GROUP"
+      - name: Package successful or failed observations
+        if: always()
+        env:
+          N10_GROUP: ${{ matrix.group }}
+        run: >-
+          python3 -I -B verification/independent/replay/n10_ci.py pack
+          --root ci-work --destination ci-evidence --group "$N10_GROUP"
+      - name: Preserve group evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: n10-group-${{ matrix.group }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ci-evidence/*
+          if-no-files-found: error
+          retention-days: 30
+
+  aggregate:
+    needs: [prepare, proof]
+    if: always() && needs.prepare.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: ${{ needs.prepare.outputs.bundle_artifact_name }}
+          path: ci-download
+      - name: Authenticate the preparation bundle
+        env:
+          BUNDLE_SHA256: ${{ needs.prepare.outputs.bundle_sha256 }}
+        run: >-
+          python3 -I -B verification/independent/replay/n10_ci.py unpack
+          --root ci-tools --download ci-download --bundle-sha256 "$BUNDLE_SHA256"
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          pattern: n10-group-*-${{ github.run_id }}-*
+          path: ci-groups
+          merge-multiple: false
+      - name: Independently validate exact coverage and every checking record
+        env:
+          BUNDLE_SHA256: ${{ needs.prepare.outputs.bundle_sha256 }}
+        run: >-
+          python3 -I -B verification/independent/replay/merge_n10_ci.py
+          --manifest ci-tools/bundle/manifest.json --archives ci-groups
+          --bundle-sha256 "$BUNDLE_SHA256" --output ci-final
+      - name: Preserve complete validated evidence
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: n10-final-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ci-final/
+          if-no-files-found: error
+          retention-days: 90
+      - name: Publish evidence to a new review branch
+        run: |
+          python3 -I -B verification/independent/replay/n10_ci_publish.py --evidence ci-final --groups ci-groups --manifest ci-tools/bundle/manifest.json

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Portable canonical n=10 sweep with native DRAT and independent LRAT checks.
+"""Portable canonical n=10 sweep with native DRAT and CakeML LRAT checks.
 
 The three mathematical input sources are pinned by SHA-256. The supplied
 native tool binaries are recorded by SHA-256 and tested with positive and
@@ -36,8 +36,17 @@ BUILD_REFERENCES = {
     'cadical': {'repository': 'https://github.com/arminbiere/cadical',
                 'commit': 'f13d74439a5b5c963ac5b02d05ce93a8098018b8', 'version': '2.1.3'},
     'proof_checkers': {'repository': 'https://github.com/marijnheule/drat-trim',
-                       'commit': '2e3b2dc0ecf938addbd779d42877b6ed69d9a985'},
+                       'commit': '2e3b2dc0ecf938addbd779d42877b6ed69d9a985',
+                       'role': 'DRAT validation and LRAT conversion only'},
+    'cake_lpr': {'repository': 'https://github.com/tanyongkiam/cake_lpr',
+                 'commit': '033aad53d1733bd4b8ca41cf6f1b5fb5d84f8de2',
+                 'HOL4': '9783a49979c94c401ff8c0e51b2eefae7ea95ae3',
+                 'CakeML': '665f9b21712ad093e10a404ccc2f78e64a34aeef'},
 }
+CAKE_SUCCESS = b's VERIFIED UNSAT\n'
+CAKE_REJECTION_PREFIXES = (b'c Checking failed at line:',
+                           b'c empty clause not derived at end of proof',
+                           b'c Input file:')
 
 def digest(path: Path) -> str:
     h = hashlib.sha256()
@@ -68,7 +77,10 @@ def main() -> int:
                         help='The extracted n=10/01_COMPLETE_WORKING_PACKAGE directory')
     parser.add_argument('--cadical', type=Path, required=True)
     parser.add_argument('--drat-trim', type=Path, required=True)
-    parser.add_argument('--lrat-check', type=Path, required=True)
+    parser.add_argument('--lrat-check', type=Path, required=True,
+                        help='Official cake_lpr executable; option name retained for compatibility')
+    parser.add_argument('--cake-heap-mib', type=int, default=512)
+    parser.add_argument('--cake-stack-mib', type=int, default=128)
     parser.add_argument('--output', type=Path, required=True, help='A new, nonexistent output directory')
     parser.add_argument('--jobs', type=int, default=1)
     parser.add_argument('--seed', type=int, help='Optional CaDiCaL seed; omitted preserves its default')
@@ -83,6 +95,8 @@ def main() -> int:
     output = args.output.resolve()
     if args.jobs < 1:
         parser.error('--jobs must be positive')
+    if args.cake_heap_mib < 1 or args.cake_stack_mib < 1:
+        parser.error('CakeML heap and stack limits must be positive')
     if args.seed is not None and not 0 <= args.seed <= 2_000_000_000:
         parser.error('--seed must lie in the pinned CaDiCaL range 0..2000000000')
     if output.exists():
@@ -117,6 +131,8 @@ def main() -> int:
     proof_lock = args.proof_lock.resolve() if args.proof_lock else output/'proof-check.lock'
     proof_lock.parent.mkdir(parents=True, exist_ok=True)
     solver_options = [] if args.seed is None else ['--seed='+str(args.seed)]
+    cake_options = ['--CML_HEAP_SIZE='+str(args.cake_heap_mib),
+                    '--CML_STACK_SIZE='+str(args.cake_stack_mib)]
     environment = os.environ.copy()
     environment.pop('PYTHONOPTIMIZE', None)
     environment.update(PYTHONNOUSERSITE='1', PYTHONDONTWRITEBYTECODE='1')
@@ -127,6 +143,9 @@ def main() -> int:
              'binary_sha256': {name: digest(path) for name, path in binaries.items()},
              'binary_paths': {name: str(path) for name, path in binaries.items()},
              'jobs': args.jobs, 'solver_case_options': solver_options, 'trim_first': args.trim_first,
+             'lrat_checker_kind': 'cake_lpr', 'lrat_checker_options': cake_options,
+             'lrat_acceptance_contract': {'returncode': 0, 'stdout_exact': CAKE_SUCCESS.decode(),
+                                          'stderr_empty': True},
              'proof_lock_path': str(proof_lock),
              'failed_proof_retention': 'preserved in the case proof-work directory; never auto-cleaned on failure',
              'expected_case_count': len(selected), 'expected_cases': selected,
@@ -142,20 +161,38 @@ def main() -> int:
             state['cases'][item['id']] = copy.deepcopy(item)
             save()
 
-    def command(name, argv, work, expected_code, marker):
+    def command(name, argv, work, expected_code, marker, *, cake_expect=None):
         started = time.monotonic()
         log = work / (name + '.log')
-        with log.open('wb') as stream:
+        error_log = work / (name + '.stderr.log')
+        with log.open('wb') as stream, error_log.open('wb') as errors:
             result = subprocess.run(list(map(str, argv)), cwd=package, env=environment,
-                                    stdout=stream, stderr=subprocess.STDOUT)
-        contents = log.read_text(errors='replace')
+                                    stdout=stream, stderr=errors)
+        stdout, stderr = log.read_bytes(), error_log.read_bytes()
+        contents = stdout.decode(errors='replace')
         ok = result.returncode == expected_code and (marker is None or
              re.search('^' + re.escape(marker) + '$', contents, re.M) is not None)
-        return {'name': name, 'command': list(map(str, argv)), 'returncode': result.returncode,
-                'expected_returncode': expected_code, 'required_marker': marker,
-                'status': 'PASSED' if ok else 'FAILED',
-                'elapsed_seconds': round(time.monotonic() - started, 4),
-                'log': str(log.relative_to(output)), 'log_sha256': digest(log)}
+        cake_accepted = result.returncode == 0 and stdout == CAKE_SUCCESS and not stderr
+        if cake_expect is True:
+            ok = cake_accepted
+        elif cake_expect is False:
+            # Zero also means rejection for this executable. Require its actual
+            # diagnostic; a crash or resource error is not a passing control.
+            ok = result.returncode == 0 and not stdout and stderr.startswith(CAKE_REJECTION_PREFIXES)
+            ok = ok and CAKE_SUCCESS.strip() not in stderr
+        record = {'name': name, 'command': list(map(str, argv)), 'returncode': result.returncode,
+                  'expected_returncode': expected_code, 'required_marker': marker,
+                  'status': 'PASSED' if ok else 'FAILED',
+                  'elapsed_seconds': round(time.monotonic() - started, 4),
+                  'log': str(log.relative_to(output)), 'log_sha256': digest(log),
+                  'stdout_log': str(log.relative_to(output)), 'stdout_sha256': digest(log),
+                  'stderr_log': str(error_log.relative_to(output)), 'stderr_sha256': digest(error_log)}
+        if cake_expect is not None:
+            record.update(checker_kind='cake_lpr', expected_acceptance=cake_expect,
+                          accepted=cake_accepted,
+                          stdout_exact_required=CAKE_SUCCESS.decode() if cake_expect else '',
+                          stderr_empty_required=cake_expect)
+        return record
 
     save()
     control = output / 'controls'
@@ -164,21 +201,30 @@ def main() -> int:
     (control / 'unsat.cnf').write_text('p cnf 1 2\n1 0\n-1 0\n')
     (control / 'bad.drat').write_text('0\n')
     (control / 'bad.lrat').write_text('3 0 1 2 0\n')
+    (control / 'duplicate-unit-sat.cnf').write_text('p cnf 1 2\n1 0\n1 0\n')
+    (control / 'false-empty-one-hint.lrat').write_text('3 0 1 0\n')
+    (control / 'false-empty-no-hint.lrat').write_text('3 0 0\n')
+    (control / 'false-prefix-epoch.lrat').write_text('3 1 0 1 -2 0\n4 0 1 0\n')
     sat, drat, lrat = binaries['cadical'], binaries['drat_trim'], binaries['lrat_check']
+    cake = [lrat, *cake_options]
     controls = [
-        ('solver_sat', [sat, control/'sat.cnf'], 10, 's SATISFIABLE'),
-        ('solver_unsat', [sat, control/'unsat.cnf', control/'valid.drat'], 20, 's UNSATISFIABLE'),
-        ('drat_valid', [drat, control/'unsat.cnf', control/'valid.drat', '-L', control/'valid.lrat'], 0, 's VERIFIED'),
-        ('lrat_valid', [lrat, control/'unsat.cnf', control/'valid.lrat'], 0, 'c VERIFIED'),
-        ('drat_rejects_fabrication', [drat, control/'sat.cnf', control/'bad.drat'], 1, 's NOT VERIFIED'),
-        ('lrat_rejects_fabrication', [lrat, control/'sat.cnf', control/'bad.lrat'], 1, 'c NOT VERIFIED'),
-        ('trim_valid', [drat, control/'unsat.cnf', control/'valid.drat', '-l', control/'valid.core.drat', '-C'], 0, 's VERIFIED'),
-        ('trim_core_to_lrat', [drat, control/'unsat.cnf', control/'valid.core.drat', '-L', control/'core.lrat'], 0, 's VERIFIED'),
-        ('lrat_core_valid', [lrat, control/'unsat.cnf', control/'core.lrat'], 0, 'c VERIFIED'),
-        ('trim_rejects_fabrication', [drat, control/'sat.cnf', control/'bad.drat', '-l', control/'bad.core.drat', '-C'], 1, 's NOT VERIFIED'),
+        ('solver_sat', [sat, control/'sat.cnf'], 10, 's SATISFIABLE', None),
+        ('solver_duplicate_unit_sat', [sat, control/'duplicate-unit-sat.cnf'], 10, 's SATISFIABLE', None),
+        ('solver_unsat', [sat, control/'unsat.cnf', control/'valid.drat'], 20, 's UNSATISFIABLE', None),
+        ('drat_valid', [drat, control/'unsat.cnf', control/'valid.drat', '-L', control/'valid.lrat'], 0, 's VERIFIED', None),
+        ('lrat_valid', [*cake, control/'unsat.cnf', control/'valid.lrat'], 0, 's VERIFIED UNSAT', True),
+        ('drat_rejects_fabrication', [drat, control/'sat.cnf', control/'bad.drat'], 1, 's NOT VERIFIED', None),
+        ('lrat_rejects_fabrication', [*cake, control/'sat.cnf', control/'bad.lrat'], 0, None, False),
+        ('lrat_rejects_false_empty_one_hint', [*cake, control/'duplicate-unit-sat.cnf', control/'false-empty-one-hint.lrat'], 0, None, False),
+        ('lrat_rejects_false_empty_no_hint', [*cake, control/'duplicate-unit-sat.cnf', control/'false-empty-no-hint.lrat'], 0, None, False),
+        ('lrat_rejects_prefix_epoch', [*cake, control/'duplicate-unit-sat.cnf', control/'false-prefix-epoch.lrat'], 0, None, False),
+        ('trim_valid', [drat, control/'unsat.cnf', control/'valid.drat', '-l', control/'valid.core.drat', '-C'], 0, 's VERIFIED', None),
+        ('trim_core_to_lrat', [drat, control/'unsat.cnf', control/'valid.core.drat', '-L', control/'core.lrat'], 0, 's VERIFIED', None),
+        ('lrat_core_valid', [*cake, control/'unsat.cnf', control/'core.lrat'], 0, 's VERIFIED UNSAT', True),
+        ('trim_rejects_fabrication', [drat, control/'sat.cnf', control/'bad.drat', '-l', control/'bad.core.drat', '-C'], 1, 's NOT VERIFIED', None),
     ]
-    for name, argv, code, marker in controls:
-        record = command(name, argv, control, code, marker)
+    for name, argv, code, marker, expectation in controls:
+        record = command(name, argv, control, code, marker, cake_expect=expectation)
         state['controls'].append(record)
         save()
         if record['status'] != 'PASSED':
@@ -196,8 +242,8 @@ def main() -> int:
         publish(item)
         started = time.monotonic()
 
-        def checked(step, argv, code, marker):
-            record = command(step, argv, work, code, marker)
+        def checked(step, argv, code, marker, *, cake_expect=None):
+            record = command(step, argv, work, code, marker, cake_expect=cake_expect)
             item['steps'].append(record)
             publish(item)
             if record['status'] != 'PASSED':
@@ -227,7 +273,7 @@ def main() -> int:
                         checked('drat_check', [drat, cnf, core, '-L', certificate], 0, 's VERIFIED')
                     else:
                         checked('drat_check', [drat, cnf, proof, '-L', certificate], 0, 's VERIFIED')
-                    checked('lrat_check', [lrat, cnf, certificate], 0, 'c VERIFIED')
+                    checked('lrat_check', [*cake, cnf, certificate], 0, 's VERIFIED UNSAT', cake_expect=True)
                 item['drat'] = {'sha256': digest(proof), 'bytes': proof.stat().st_size,
                                 'retention': 'verified then removed; regenerate with this canonical case'}
                 item['lrat'] = {'sha256': digest(certificate), 'bytes': certificate.stat().st_size}

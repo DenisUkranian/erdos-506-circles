@@ -21,19 +21,37 @@ python3 -I -B verify_n10_case_coverage.py \
 ## n=10: all 122 canonical SAT cases with checked certificates
 
 `run_n10_certified.py` needs Python 3 on a POSIX system with `fcntl`, a native
-CaDiCaL executable, DRAT-trim, and the separate LRAT checker. It regenerates every DIMACS input with the
+CaDiCaL executable, DRAT-trim, and the official pinned CakeML `cake_lpr`
+checker. The existing `--lrat-check` option name is retained; its argument must
+now point to `cake_lpr`. It regenerates every DIMACS input with the
 original canonical generator: 61 AA ordinary-pair cases and 61 AB cases.
 For each case, success requires all of the following:
 
 1. The canonical generator exits successfully.
 2. CaDiCaL returns exit 20 and `s UNSATISFIABLE`.
 3. DRAT-trim validates the proof and produces an LRAT certificate.
-4. The separate LRAT checker validates that certificate against the same CNF.
+4. CakeML validates that certificate against the same complete original CNF:
+   return code 0, stdout exactly `s VERIFIED UNSAT` followed by one newline,
+   and completely empty stderr.
 
-Before the finite sweep, small satisfiable/unsatisfiable controls check the
-tool interfaces. Both proof checkers must reject a fabricated proof of an
-empty clause for a satisfiable formula. Tool paths, binary SHA-256 values,
-commands, return codes, timings, input/proof hashes and logs are recorded.
+**Exit code zero alone is insufficient.** This CakeML release also returns zero
+when it rejects a proof and reports a diagnostic on stderr. The runner requires
+the complete positive contract above. Missing success output, extra stdout,
+any stderr output, resource exhaustion and interrupted checks fail the gate.
+
+Fourteen sequential controls run before any canonical case. They include native
+SAT/UNSAT, valid DRAT and LRAT paths, trim-first conversion, and fabricated SAT
+proof rejection. The three additional regression proofs are `3 0 1 0`, `3 0 0`,
+and the two-step sequence `3 1 0 1 -2 0` then `4 0 1 0`, each against two copies
+of the satisfiable unit clause 1. Negative CakeML controls require zero exit,
+empty stdout and a recognized rejection diagnostic without a success marker.
+
+The former C `lrat-check` falsely accepted these examples and is no longer the
+final checker. Its old success messages are not relabelled as having passed
+CakeML. See the [diagnosis and consequences](../../audit/2026-12-01/LRAT_CHECKER_CORRECTION.md).
+The positive CakeML preflight also rejects that old binary before canonical
+work starts. Tool paths, hashes, commands, return codes, timings and separate
+stdout/stderr logs are recorded.
 
 ### Build the reference native tools
 
@@ -43,7 +61,8 @@ immutable commits:
 | Tool | Official source | Commit |
 |---|---|---|
 | CaDiCaL 2.1.3 | <https://github.com/arminbiere/cadical> | `f13d74439a5b5c963ac5b02d05ce93a8098018b8` |
-| DRAT-trim and LRAT checker | <https://github.com/marijnheule/drat-trim> | `2e3b2dc0ecf938addbd779d42877b6ed69d9a985` |
+| DRAT-trim, for DRAT validation and LRAT conversion | <https://github.com/marijnheule/drat-trim> | `2e3b2dc0ecf938addbd779d42877b6ed69d9a985` |
+| CakeML `cake_lpr`, final LRAT checker | <https://github.com/tanyongkiam/cake_lpr> | `033aad53d1733bd4b8ca41cf6f1b5fb5d84f8de2` |
 
 On GNU/Linux with GCC/G++ and make, run these commands from a working
 directory outside the frozen package:
@@ -59,7 +78,12 @@ cd ..
 git clone https://github.com/marijnheule/drat-trim.git drat-trim
 git -C drat-trim checkout --detach 2e3b2dc0ecf938addbd779d42877b6ed69d9a985
 gcc -D_DEFAULT_SOURCE -std=c99 -O2 drat-trim/drat-trim.c -o drat-trim/drat-trim
-gcc -D_DEFAULT_SOURCE -DLONGTYPE -std=c99 -O2 drat-trim/lrat-check.c -o drat-trim/lrat-check
+git clone https://github.com/tanyongkiam/cake_lpr.git cake-lpr
+git -C cake-lpr checkout --detach 033aad53d1733bd4b8ca41cf6f1b5fb5d84f8de2
+cd cake-lpr
+sha256sum -c cake_lpr.sha256
+make
+cd ..
 ```
 
 `_DEFAULT_SOURCE` exposes the POSIX `getc_unlocked` declaration with current
@@ -78,7 +102,7 @@ python3 -I -B run_n10_certified.py \
   --package /absolute/path/to/n=10/01_COMPLETE_WORKING_PACKAGE \
   --cadical ./cadical/build/cadical \
   --drat-trim ./drat-trim/drat-trim \
-  --lrat-check ./drat-trim/lrat-check \
+  --lrat-check ./cake-lpr/cake_lpr \
   --output ./n10-certified-new \
   --jobs 2 --trim-first
 ```
@@ -93,8 +117,13 @@ is verified again while producing LRAT. The separate LRAT checker still checks
 against the **complete original CNF**. Both DRAT passes and the LRAT pass must
 succeed. This reduces the memory needed for LRAT generation in difficult cases;
 it does not guarantee a fixed memory bound. Omitting the option uses the direct
-DRAT-to-LRAT route. Ten small tool controls test both routes and reject fabricated
-proofs before any case is counted.
+DRAT-to-LRAT route. Fourteen small tool controls test both routes and reject
+fabricated proofs before any case is counted.
+
+The runner defaults to a 512 MiB CakeML heap and 128 MiB stack. Options
+`--cake-heap-mib` and `--cake-stack-mib` pass the corresponding `--CML_HEAP_SIZE`
+and `--CML_STACK_SIZE` flags. The CI replay uses 1024/128 MiB. Memory exhaustion
+is a failed check, never a successful certificate.
 
 The optional `--seed 1` changes CaDiCaL's search order, leaving the canonical
 CNF unchanged; the exact option is recorded. Omit it to preserve the solver's
@@ -122,8 +151,8 @@ explicitly lists all 122 cases. It cannot produce the complete-sweep marker.
 ### Evidence and storage
 
 `status.json` records the actual scope and every case. Each case directory
-contains the freshly generated CNF, the generator/solver/checker logs, and
-`result.json`. Accepted DRAT traces are removed after all required checks and
+contains the freshly generated CNF, the generator/solver/checker stdout logs,
+separate stderr logs, and `result.json`. Both streams have recorded hashes. Accepted DRAT traces are removed after all required checks and
 hash/size recording. With `--trim-first`, the intermediate DRAT hash and size
 are recorded as well. LRAT certificates are compressed reproducibly; samples up to
 20 MiB compressed are retained, and larger ones are removed with explicit
@@ -142,6 +171,36 @@ Certificate validation establishes that the generated CNFs are unsatisfiable.
 The mathematical argument linking the geometric problem to these exhaustive
 CNF cases must still be checked separately. These native computations are
 not Lean kernel proofs.
+
+The CakeML release identifies HOL4 revision
+`9783a49979c94c401ff8c0e51b2eefae7ea95ae3` and CakeML revision
+`665f9b21712ad093e10a404ccc2f78e64a34aeef`. This build checks the released
+assembly and wrapper checksums, then assembles and links them. It does not
+rebuild the complete HOL4/CakeML proof development. The formal assurance has
+the upstream machine/FFI boundary; assembler, linker, operating environment
+and hardware remain execution assumptions. The checker does not formalize
+the geometric reduction or the canonical generator.
+
+### Fresh CI replay
+
+The `n10-certificates.yml` workflow builds the pinned tools once and sends an
+authenticated same-run bundle to twelve groups. Every group regenerates its
+canonical CNFs, repeats the fourteen controls, and performs native UNSAT,
+DRAT and CakeML checks. The three largest known cases are placed in separate
+groups. No historical case output is a substitute for this execution.
+
+`merge_n10_ci.py` independently imports the pinned schedules and validates
+exact 61+61 coverage, source and binary identities, generated CNF hashes,
+ordered proof stages, command links, and actual stdout/stderr bytes. Successful
+jobs alone do not establish the full result. Failed attempts remain separately
+recorded. Complete validated evidence is published on a new review branch;
+this does not automatically mark the whole project audit complete.
+
+CI artifacts contain all JSON, logs and canonical CNFs plus bounded small
+proof samples. Large traces are explicitly excluded with hashes and sizes.
+Failure retention in a runner's temporary disk is not a claim that every large
+failed trace is distributed. Archive metadata and the dated audit state the
+actual retained scope.
 
 ## n=11 M3: regenerate all seven supports
 
