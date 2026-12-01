@@ -1,6 +1,0 @@
-/workspace/scratch/29bd2341b9b2/formal506/negative-controls/WrongTwelve.lean:4:2: error: Type mismatch
-  Erdos506.Complete.minimumTwelve
-has type
-  IsLeast (Erdos506.Complete.attainableCounts 12) 51
-but is expected to have type
-  IsLeast (Erdos506.Complete.attainableCounts 12) 52

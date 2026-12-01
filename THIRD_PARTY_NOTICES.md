@@ -8,9 +8,7 @@ Rafał Wrona’s [erdos506-review-package-2026-08-16](https://github.com/rafalwr
 
 The disclosed patch changes imports in eight upstream files; no original proof body or theorem statement is changed. The small audit wrappers make the real Euclidean statement and numerical formula explicit and use Wrona’s independently developed proof. They do not imply that the original computational archive was formalized or independently certified by its author.
 
-The complete canonical dependency chain is also vendored in [`formalization/`](formalization/README.md). Its 419 upstream Lean modules are selected by import closure from the frozen commit above, not reattributed as original code by this repository's author. Eight import-modified files carry prominent modification notices; all original theorem statements and proof bodies are preserved. The public endpoint, axiom audit, verifier, proof map, and integration metadata are new additions. The entire `formalization/` subtree is distributed under its included [Apache 2.0 license](formalization/LICENSE); this scope is independent of the root MIT license. A historical Fano LRAT file is preserved as an unused upstream artifact, not an assumed certificate.
-
-The Lean toolchain and Mathlib dependencies are fetched separately using pinned versions, and their own licenses apply. See [`formalization/PROVENANCE.md`](formalization/PROVENANCE.md) for the vendored source inventory and [`verification/lean/README.md`](verification/lean/README.md) for the unchanged historical reproduction bundle.
+The full upstream repository, Lean toolchain, and Mathlib dependencies are fetched separately using pinned versions. Their own licenses apply. See `verification/lean/README.md` for exact provenance.
 
 ## Vendored computational dependencies
 
