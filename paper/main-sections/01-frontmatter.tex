@@ -4,7 +4,12 @@ We determine the minimum number of proper Euclidean circles containing at least 
  f(n)=1+\binom{n-1}{2}-\left\lfloor\frac{n-1}{2}\right\rfloor
  \qquad(n\ge 9).
 \]
-The previously unresolved finite cases are $f(12)=51$ and $f(13)=61$. The proof combines generalized-circle block partitions, inversion, line-arrangement inequalities, exact rational certificates and exhaustive finite searches. The corrected archive supplies source code, finite inputs, manifests and replay commands. The twelve-point proof uses a complete restored-centre Melchior reduction. The 1 December audit supplies independent restored-centre proofs for thirteen, fourteen and fifteen points, and repairs specific eleven-point terminal coverage. The defective earlier fourteen-point computation remains withdrawn. Small Lean proofs check explicit arithmetic consequences of the new arguments; the geometric reductions and external incidence theorems are stated separately. A separately authored all-$n$ formalization is retained as an optional external comparison.
+For twelve points, exact enumeration and two terminal exclusions give
+$f(12)=51$. For thirteen points a restored-centre incidence argument leaves
+two profiles and excludes both, giving $f(13)=61$. The revised proof also
+repairs eleven-point terminal coverage and replaces the withdrawn
+fourteen-point computation. The archive supplies code and inputs. A small
+Lean development checks arithmetic consequences under stated hypotheses.
 \end{abstract}
 
 \subjclass[2020]{Primary 52C10, 52C30; Secondary 05B35, 68V20}

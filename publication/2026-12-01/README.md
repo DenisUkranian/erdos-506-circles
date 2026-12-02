@@ -1,6 +1,6 @@
 # Manuscript files accompanying the 1 December 2026 audit
 
-These files are built from the current manuscript sources. They include the
+The [2 December revision](../2026-12-02/README.md) is available. The files below were built from the 1 December sources. They include the
 independent restored-centre proofs for thirteen, fourteen and fifteen points,
 the eleven-point coverage repairs, and the clarified verification boundaries.
 They are later revisions than the immutable `v1.0.3` release documents.

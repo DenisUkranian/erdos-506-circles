@@ -198,8 +198,7 @@ jobs alone do not establish the full result. Failed attempts remain separately
 recorded. Complete validated evidence is published on a new review branch;
 this does not automatically mark the whole project audit complete.
 
-CI artifacts contain all JSON, logs and canonical CNFs plus bounded small
-proof samples. Large traces are explicitly excluded with hashes and sizes.
+CI artifacts contain all JSON, logs and canonical CNFs. The packer allows canonical proof samples for two named IDs up to 2 MiB. In run 46702530753 neither met that filter. The runner had kept 57 temporary samples, all listed as excluded in the group indices. Two real samples from an earlier run are available in the [sample archive](../../audit/2026-12-01/finite/n10_certificate_samples.tar.gz). Large traces are explicitly excluded with hashes and sizes.
 Failure retention in a runner's temporary disk is not a claim that every large
 failed trace is distributed. Archive metadata and the dated audit state the
 actual retained scope.

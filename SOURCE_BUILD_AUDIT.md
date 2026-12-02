@@ -1,6 +1,10 @@
 # Clean source-build audit
 
-## Current source revision — 1 December 2026
+## Source revision — 2 December 2026
+
+The [current build](publication/2026-12-02/README.md) includes both PDFs, their matching TeX sources and SHA-256 manifest.
+
+## Source revision — 1 December 2026
 
 The current manuscript and supplement were rebuilt after the independent
 finite-case repairs. Their reviewed files are in

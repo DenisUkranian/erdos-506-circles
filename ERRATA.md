@@ -2,6 +2,8 @@
 
 Date: 30 November 2026. Corrected version: `v1.0.3`.
 
+**2 December 2026.** The [manuscript revision](publication/2026-12-02/README.md) corrects the attribution of the finite cases, the description of the n=17,18 endpoint calculations and the scope of the n=10 and historical n=13 certificates. The [audit](verification/audit/2026-12-02/README.md) documents the evidence and replay limits.
+
 **Follow-up, 1 December 2026:** the full formalization recently imported into
 `formalization/` has been removed, restoring the preceding repository structure.
 The historical error record, corrected `n=12` proof, earlier individual checks

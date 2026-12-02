@@ -1,5 +1,9 @@
 # Publication status
 
+## Current repository edition — 2 December 2026
+
+The [current solo manuscript](publication/2026-12-02/README.md) distinguishes Paliy’s contribution, the joint arXiv paper, the external Lean result and the available SAT proof traces. The existing tagged release is v1.0.3.
+
 ## Fresh checks and later source revision — 1 December 2026
 
 All nine public `v1.0.3` assets were independently downloaded into the fresh
@@ -8,7 +12,7 @@ integrity checks also passed. This successful consumer-download check is later
 than the blocked workspace attempt recorded below; the earlier record remains
 as a dated event.
 
-The [current manuscript files](publication/2026-12-01/README.md) include the
+The [1 December manuscript files](publication/2026-12-01/README.md) include the
 independent finite-case repairs from the [new audit](verification/audit/2026-12-01/README.md).
 They have their own checksums and do not overwrite any release asset. The
 historical publication receipt below continues to describe the frozen release,

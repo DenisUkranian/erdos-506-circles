@@ -12,7 +12,9 @@ $\lfloor(n-1)/2\rfloor$ disjoint pairs of carrier points on secants through $p$.
  f(n)\le F(n):=1+\binom{n-1}{2}-\left\lfloor\frac{n-1}{2}\right\rfloor.
 \end{equation}
 
-Purdy and Smith proved the corresponding lower bound for sufficiently large $n$ \cite{purdysmith2010}.  The purpose of this paper and its verification supplement is to remove the remaining threshold and settle the finite exceptional range.
+Elliott's argument, as corrected by Purdy and Smith, gives equality in
+\cref{eq:construction} for $n\ge394$ \cite{elliott1967,purdysmith2010}.
+This manuscript presents a computer-assisted proof for $n\ge8$.
 
 \begin{theorem}[Main theorem]\label{thm:main}
 Under the nondegeneracy convention above,
@@ -26,10 +28,22 @@ and for every $n\ge9$,
 In particular, $f(12)=51$ and $f(13)=61$.
 \end{theorem}
 
-The small admissible cases below eight are elementary and are not the computational content of the present work.  The proof of \cref{thm:main} has three qualitatively different parts:
-\begin{enumerate}
-\item exact finite proofs for $8\le n\le16$;
-\item a uniform incidence-theoretic proof for $n\ge17$;
-\item especially detailed terminal classifications for the two formerly open cases $n=12,13$.
-\end{enumerate}
+For context, $f(4)=3$, $f(5)=5$, $f(6)=8$ and $f(7)=11$.
+Jucovi\v{c} proved the values through six and the lower bound $f(7)\ge10$
+\cite{jucovic1967}. For the exact seven-point case and its sources see
+\cite[Section 1]{short2026}. These cases are outside \cref{thm:main}.
 
+\paragraph{Contribution and parallel work.}
+This manuscript and Paliy's accompanying archive develop an exact finite-case
+approach, including the twelve-point enumeration and the thirteen-point block
+searches. The current thirteen-point proof below uses a shorter incidence
+argument. The 122 SAT certificates discussed here belong to the ten-point
+case. The infinite range uses a written incidence argument.
+
+Wang gives a parallel all-$n$ treatment \cite{wang2026}. Cambie, Paliy and
+Wrona give joint short proofs for $n=8$ and $n\ge15$ \cite{short2026}.
+Their paper cites other work for $n=7$ and $9\le n\le14$; its reference to
+Paliy's archive identifies version 1.0.2, which predates the corrections
+described here. It also records the parallel work of Wrona, Wang, Cambie,
+Paliy and the forum contributor mzn. Wrona authored the separate full
+Lean development \cite{wronaformal2026}. No priority ordering is asserted.

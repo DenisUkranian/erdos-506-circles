@@ -11,7 +11,7 @@
 \newcommand{\bin}[2]{\binom{#1}{#2}}
 \title{Computational Supplement and Verification Manual\\for Erd\H{o}s Problem 506}
 \author{Denis Paliy}
-\date{21 August 2026; corrected 30 November; re-audited 1 December 2026}
+\date{21 August 2026; corrected 30 November; revised 2 December 2026}
 \begin{document}
 \maketitle
 
@@ -176,13 +176,13 @@ The driver checks source and dependency pins, applies only the disclosed
 import changes in an isolated worktree, builds the formal endpoints and
 literal wrappers, and checks their transitive axioms.  It then runs the
 active computational packages.  The withdrawn fourteen-point computational
-runner is not called.  Omitting \texttt{--lean-source} is an error, not a
+runner is not called.  Omitting both \texttt{--lean-source} and the environment fallback is an error, not a
 reduced ``full'' proof.
 Expected final marker:
 \begin{verbatim}
 ERDOS506_FULL_REPLAY=PASSED
 \end{verbatim}
-The computational stages require Python, GNU C++20, Bash,
+The computational stages require Python, GNU C++20, Bash, Node.js,
 \texttt{sha256sum} and ZIP utilities; their Python computer-algebra
 dependencies are vendored.  The formal stage additionally requires Git,
 Lean 4.30.0 and the pinned Mathlib project.  Downloading those dependencies
@@ -362,7 +362,12 @@ and completing $f(12)=51$.
 
 \section{Finite ledger for thirteen points}
 
-Under $q\le60$, the inherited package gives $B\ge80$.  The $B=83$ package proves $L\le23$, hence $B\le83$.  The four levels are independently terminal.
+The historical computation used an inherited reduction to $B\ge80$ under
+$q\le60$, and $L\le23$ gives $B\le83$. The 1 December B80--B83 replay
+did not rerun the inherited $B\le79$ terminal chain. The current proof starts
+from the triple count and the inversion inequalities. It gives $B=78$ and
+excludes both surviving profiles by their six-block intersections. The four
+higher-level searches below are supplementary.
 
 \subsection{The level \texorpdfstring{$B=80$}{B=80}}
 
@@ -559,13 +564,18 @@ values through its own proof route.
 For the fresh ten-point audit,
 \path{verification/independent/replay/run_n10_certified.py}
 regenerates the same 122 canonical inputs with pinned original sources,
-uses native CaDiCaL, and requires both DRAT-trim and a separate LRAT
-checker to accept each proof. Explicit partial runs cannot emit the
+uses native CaDiCaL, and requires DRAT-trim and the pinned CakeML
+\texttt{cake\_lpr} checker. The earlier C LRAT checker accepted invalid
+proofs. The replacement completed all 61 AA and 61 AB cases in GitHub
+Actions run 46702530753. CakeML acceptance requires exit code zero,
+the exact success line and empty standard error. Explicit partial runs cannot emit the
 full-sweep success marker. Positive and negative controls, source and
 certificate hashes, exact commands and per-case logs are recorded.
 The accompanying metric-packet note separately justifies the geometric
-cuts. Large checked proof traces need not be retained; their hashes and
-regeneration recipes are preserved with their stated retention status.
+cuts. The final twelve group ZIPs contain all 122 CNFs and the checker
+logs. Of the 122 canonical LRAT traces, 65 were removed by the runner
+and 57 were excluded at packaging. Two earlier sample traces are distributed
+separately in \path{verification/audit/2026-12-01/finite/}.
 
 \section{Recommended independent checks}
 

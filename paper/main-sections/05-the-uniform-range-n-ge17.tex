@@ -11,5 +11,12 @@ In the complementary small-carrier regime, inversion at every selected point, th
 \begin{equation}\label{eq:globalq}
  q(S)\ge \frac{(N+1)(N^3+54)}{18(2N+3)},\qquad N=n-1.
 \end{equation}
-Direct polynomial comparison closes $n\ge19$; the boundary values $n=17,18$ are handled by retaining the exact integral carrier cap rather than the relaxed bound.  Together with the construction \cref{eq:construction}, this proves $f(n)=F(n)$ for every $n\ge17$.  The complete algebraic comparison and exact arithmetic checker are included in the archive \cite{verificationarchive}.
+For $N\ge18$, subtracting $1+\binom N2$ from the right hand side and
+multiplying by $18(2N+3)$ gives $N(N^3-17N^2-9N+45)$.
+The cubic is 207 at $N=18$ and has positive derivative thereafter.
+At $n=18$, \cref{eq:globalq} gives $4967/37>129=F(18)$.
+At $n=17$, use $R=10$ in \cref{eq:weightedLM}. The radial lines through a
+centre use disjoint sets of inverted points, and $1/(j+1)\le j/6$ for $j\ge2$.
+Removing radial weight therefore costs at most $16/6$ per centre.
+Summing gives $q(S)\ge3706/33>112$, hence $q(S)\ge113=F(17)$.  Together with the construction \cref{eq:construction}, this proves $f(n)=F(n)$ for every $n\ge17$.  The complete algebraic comparison and exact arithmetic checker are included in the archive \cite{verificationarchive}.
 

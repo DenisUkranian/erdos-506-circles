@@ -1,5 +1,9 @@
 # Reproducibility protocol
 
+## Available ten-point proof data
+
+The 1 December run checked all 122 canonical cases. Its twelve group ZIPs contain all formulas, case records and checker logs. The runner removed 65 large LRAT traces. Its per-case records mark the other 57 as retained locally, but the packaging filter excluded all 57. Two earlier samples with the original formulas and LRAT bytes are available in the [sample archive](verification/audit/2026-12-01/finite/n10_certificate_samples.tar.gz). The [2 December audit](verification/audit/2026-12-02/README.md) records which checks were repeated.
+
 ## 1 December independent checks
 
 The recently vendored full formalization has been removed. The corrected earlier

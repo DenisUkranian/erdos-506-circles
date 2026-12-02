@@ -32,7 +32,10 @@ gives explicit chord-product, chord-sum and collinearity derivations for
 the first three packets and identifies the retained antipodal
 radical-axis proof for the fourth. A separate native replay regenerates
 all 61 AA and 61 AB inputs and requires both DRAT and LRAT certificate
-checks. These are computational certificates, not Lean proof terms.
+checks. Run 46702530753 checked all 122 canonical CNFs with CaDiCaL,
+DRAT-trim and the CakeML \texttt{cake\_lpr} checker. The earlier C LRAT
+checker accepted invalid proofs and its success messages are superseded.
+The CNF certificates establish unsatisfiability after the geometric reduction.
 
 \paragraph{Eleven-point terminal coverage.}
 The fresh audit found that the archived phase runner did not regenerate
