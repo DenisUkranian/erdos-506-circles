@@ -1,11 +1,15 @@
-# Audit evidence for the v1.0.3 correction
+<a name="audit-evidence-for-the-v103-correction"></a>
 
-This directory separates evidence by its actual scope. See ../../FINAL_RELEASE_AUDIT.md and ../../ERRATA.md for the conclusions.
+# Audit records
 
-- `n14/`: exact model audit and a separately checked positive pseudoline trace, which refutes an old intermediate exclusion but is not asserted to be straight-line realizable.
-- `remaining/`: fresh continuation logs for the unchanged finite cases; the n14 execution is expressly noncertifying.
-- `operational/`: actual-data runs and negative controls for failure handling and orbit-file completeness.
-- `independent/`: independent rational geometry and small encoding checks from the initial audit. Some diagnostic scripts retain their original workspace-relative input locations; their JSON/log results identify the precise limited claims checked. These are not the supported release entrypoints.
-- `historical/`: the predecessor audit report, retained as a dated historical record and superseded wherever the current errata identify invalid proof steps.
+These records identify the inputs, outputs and scope of individual checks. [Current proof for each case](../../README.md#proofs-by-case) · [Reproduction commands](../../REPRODUCIBILITY.md)
 
-The complete n12 repair has its own manifest and fresh transcript in ../n12/. The independent Lean replay and successful axiom logs are in ../lean/. The complete ten-point SAT coverage, with the initial40 AA and remaining82 cases distinguished, is in n10/.
+| Record | What it checks |
+|---|---|
+| [4 December verification](2026-12-04/README.md) | Re-execution of selected proofs and checks while verifying the current result index. |
+| [2 December claim audit](2026-12-02/README.md) | Mathematical attribution, manuscript checksums, available SAT evidence, recomputed cases and limits of that run. |
+| [Ten-point certificate run](2026-12-01/n10-cake-ci/46702530753-1/REPORT.md) | Recorded native solver, DRAT and CakeML results for all 122 canonical CNFs. The [file inventory](2026-12-02/README.md#what-is-actually-downloadable-for-ten-points) identifies the downloadable proof bytes. |
+| [47-stage finite run](2026-12-01/finite-ci/46710284268-1/REPORT.md) | Case inventory, terminal and input checks, with the separate SAT sweep documented above. |
+| [Thirteen-point search record](2026-12-01/n13/N13_FRESH_AUDIT.md) | Supplementary enumeration of $B=80,81,82,83$. The [current incidence proof](../independent/n13-restored-centre-proof.md) closes the case directly. |
+
+The [project history](../../history/README.md) identifies the older `n10/` execution records, the withdrawn fourteen-point search, its counterexample and the frozen package audits.

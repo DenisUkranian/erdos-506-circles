@@ -1,12 +1,14 @@
 # Clean source-build audit
 
+These are build records for specific editions. [Current manuscript and downloads](PUBLICATION_STATUS.md) · [Edition history](history/README.md)
+
 ## Source revision — 2 December 2026
 
-The [current build](publication/2026-12-02/README.md) includes both PDFs, their matching TeX sources and SHA-256 manifest.
+The [2 December build](publication/2026-12-02/README.md) includes both PDFs, their matching TeX sources and SHA-256 manifest.
 
 ## Source revision — 1 December 2026
 
-The current manuscript and supplement were rebuilt after the independent
+The 1 December manuscript and supplement were rebuilt after the independent
 finite-case repairs. Their reviewed files are in
 [publication/2026-12-01/](publication/2026-12-01/README.md), with the existing
 manuscript titles and standard filenames preserved.
@@ -25,7 +27,7 @@ warnings; the supplement has no warnings.
 
 The source, format, engine, PDF and rendered-page hashes, final build commands
 and logs are preserved in the [dated audit](verification/audit/2026-12-01/README.md).
-The deterministic current source ZIPs have new checksums, listed beside these
+The deterministic source ZIPs for that edition have checksums listed beside these
 files. The public `v1.0.3` source ZIPs were separately reconstructed from commit
 `ca4b7c301ff0c5daa46d18bb07afc858c3fad533` and matched their historical checksums.
 
@@ -44,7 +46,7 @@ All 20 pages were rendered and visually reviewed. After the final source/checksu
 
 Both PDFs contain the final archive SHA-256 `851dbe38d070b2df1f877a4409eefb5a2933d586a7fa8511f58083c9851536fd`. Engine, format, source, PDF, and rendered-page hashes are recorded in [`verification/audit/pdf/final_pdf_qa.json`](verification/audit/pdf/final_pdf_qa.json), alongside the final build logs.
 
-The reviewed PDF bytes are committed under `publication/v1.0.3/` and uploaded unchanged by the release workflow. Source archives are deterministically generated from the committed files with `tools/make_deterministic_zip.py`; their exact hashes are in `ASSET_SHA256SUMS.txt`. A different TeX installation may produce different PDF bytes, so the source reconstruction and the identity of the reviewed PDFs are separate checks.
+The reviewed PDF bytes are available as [v1.0.3 release assets](https://github.com/DenisUkranian/erdos-506-circles/releases/tag/v1.0.3). The deterministic source archives and the reviewed PDFs are identified by the [release manifest](ASSET_SHA256SUMS.txt). A different TeX installation may produce different PDF bytes.
 
 Standard source build commands, run repeatedly until references are stable:
 

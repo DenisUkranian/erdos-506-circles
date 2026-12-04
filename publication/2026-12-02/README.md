@@ -1,10 +1,12 @@
 # Solo manuscript and computational supplement, 2 December 2026
 
-| Document by Denis Paliy | Matching TeX sources |
+Denis Paliy, *The Minimum Number of Circles Determined by Planar Point Sets under the Elliott–Purdy–Smith Convention*.
+
+| Document | Matching TeX sources |
 |---|---|
-| [Manuscript, 13 pages](erdos506_preprint.pdf) | [arxiv-source.zip](arxiv-source.zip) |
-| [Computational supplement, 11 pages](erdos506_computational_supplement.pdf) | [supplement-source.zip](supplement-source.zip) |
+| [Manuscript, 13 pages](erdos506_preprint.pdf) | [Manuscript sources](arxiv-source.zip) |
+| [Computational supplement, 11 pages](erdos506_computational_supplement.pdf) | [Supplement source](supplement-source.zip) |
 
-The introduction identifies the solo work, the parallel investigations and the scope of the joint arXiv paper. The uniform proof now shows the separate calculations for 17 and 18 points. The supplement identifies the accepted ten-point checker and the proof bytes available to readers. Both documents were built from the matching sources with three pdfLaTeX passes. All references resolved. [Checksums](SHA256SUMS.txt) · [Audit and replay evidence](../../verification/audit/2026-12-02/README.md)
+Both PDFs were built with three pdfLaTeX passes and all references resolved. The checksums identify these four files. [SHA-256 manifest](SHA256SUMS.txt) · [Build the source ZIPs](../../paper/README.md) · [Evidence for this edition](../../verification/audit/2026-12-02/README.md)
 
-The [1 December edition](../2026-12-01/README.md) and [tagged v1.0.3 release](https://github.com/DenisUkranian/erdos-506-circles/releases/tag/v1.0.3) have their own source archives and PDFs. The separate paper by Stijn Cambie, Denis Paliy and Rafał Wrona is [arXiv:2610.18918](https://arxiv.org/abs/2610.18918).
+[Theorem and proofs by case](../../README.md#proofs-by-case) · [Publication and citation](../../PUBLICATION_STATUS.md) · [Edition history](../../history/README.md)

@@ -1,21 +1,16 @@
-# Verification archive
+<a name="verification-archive"></a>
 
-Download `Erdos506.zip` from [release v1.0.3](https://github.com/DenisUkranian/erdos-506-circles/releases/tag/v1.0.3) to `verification/Erdos506.zip`.
+# Verification
 
-```text
-851dbe38d070b2df1f877a4409eefb5a2933d586a7fa8511f58083c9851536fd  Erdos506.zip
-```
+Choose a check by the part of the proof you want to inspect. [Commands and prerequisites](../REPRODUCIBILITY.md) · [Theorem and case table](../README.md#proofs-by-case)
 
-From the repository root, `bash verify_repository.sh` checks integrity and structure. The new [independent finite-case checks](independent/README.md) and [fresh audit](audit/2026-12-01/README.md) supplement the frozen release. They do not require the removed full formalization.
+| Question | Entry point |
+|---|---|
+| How are the two remaining twelve-point cases excluded and the upper bound attained? | [Complete proof and runnable package](n12/README.md) |
+| How are the eleven-point terminal profiles and the thirteen-, fourteen- and fifteen-point incidence bounds checked? | [Individual proofs and arithmetic checks](independent/README.md) |
+| How are the eight-, nine-, ten-, eleven-, fifteen- and sixteen-point computations and the uniform bound reproduced? | [Finite replay and case coverage](independent/replay/FINITE_REPLAY.md) |
+| Which ten-point instances enter SAT, and how are their proofs checked? | [Case coverage](independent/replay/N10_CASE_COVERAGE.md) · [Native SAT and certificate replay](independent/replay/CERTIFIED_REPLAY.md) |
+| Which statements did Lean check? | [Local arithmetic theorems](independent/RestoredCentreArithmetic.lean) · [External Euclidean formalization](lean/README.md) |
+| Where are the outputs of individual runs? | [Audit records](audit/README.md) |
 
-For the historical full `v1.0.3` protocol, prepare the [pinned external Lean project](lean/README.md) and run:
-
-```bash
-bash verify_repository.sh --full --lean-source /path/to/lean506-review
-```
-
-See [REPRODUCIBILITY.md](../REPRODUCIBILITY.md) for dependencies and exact scope.
-
-The existing archive and source names are retained. `n12/` contains the corrected complete twelve-point proof. `independent/` contains the new separate arguments, conditional Lean arithmetic, fresh replay tools and strict overrides. `lean/` contains the optional external formal replay. `audit/` contains defect witnesses, negative controls, and coverage records. `base-overrides/` and `archive-overrides/` remain the frozen inputs to the deterministic `v1.0.3` archive builder.
-
-The old twelve-point exclusion and fourteen-point computational certificate are superseded, as explained in [ERRATA.md](../ERRATA.md). Historical files are evidence of prior versions, not active proof certificates.
+The tagged archive used as input is [Erdos506.zip from v1.0.3](https://github.com/DenisUkranian/erdos-506-circles/releases/download/v1.0.3/Erdos506.zip). Its expected digest is in [Erdos506.zip.sha256](Erdos506.zip.sha256). The archive builder’s inputs and instructions are listed with the [release records](../history/README.md#replaying-an-earlier-version).

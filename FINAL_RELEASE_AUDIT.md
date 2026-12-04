@@ -1,5 +1,7 @@
 # Final release audit — v1.0.3
 
+This record describes the tagged release. The [case table](README.md#proofs-by-case) identifies the proofs used by the current manuscript.
+
 Date: 30 November 2026. The corrected archive is `Erdos506.zip`, SHA-256 `851dbe38d070b2df1f877a4409eefb5a2933d586a7fa8511f58083c9851536fd`.
 
 ## Conclusion and correction boundary

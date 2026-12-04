@@ -1,5 +1,7 @@
 # Correction of the twelve- and fourteen-point proof paths
 
+For the proof now used for each value, see the [current case table](README.md#proofs-by-case). The dated corrections and their witnesses follow below.
+
 Date: 30 November 2026. Corrected version: `v1.0.3`.
 
 **2 December 2026.** The [manuscript revision](publication/2026-12-02/README.md) corrects the attribution of the finite cases, the description of the n=17,18 endpoint calculations and the scope of the n=10 and historical n=13 certificates. The [audit](verification/audit/2026-12-02/README.md) documents the evidence and replay limits.
